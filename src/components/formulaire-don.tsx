@@ -18,7 +18,7 @@ export function FormulaireDon() {
     { etat: "inactif" },
   );
   const [montant, setMontant] = useState(50);
-  const [mensuel, setMensuel] = useState(false);
+  const [mensuel, setMensuel] = useState(true);
 
   return (
     <form action={action} className="space-y-6">
@@ -37,6 +37,7 @@ export function FormulaireDon() {
             key={String(valeur)}
             type="button"
             onClick={() => setMensuel(valeur)}
+            aria-pressed={mensuel === valeur}
             className={`rounded-md px-4 py-2.5 text-sm font-semibold transition ${
               mensuel === valeur
                 ? "bg-marine text-white"

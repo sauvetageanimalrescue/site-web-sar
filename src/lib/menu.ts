@@ -70,8 +70,8 @@ export const MENU: SectionMenu[] = [
       { cle: "dons", href: "/dons" },
       { cle: "loterie", href: "/loterie" },
       { cle: "partenariat", href: "/partenariat" },
-      { cle: "recrutement", href: "/recrutement" },
       { cle: "stages", href: "/stages" },
+      { cle: "recrutement", href: "/recrutement" },
     ],
   },
   {

@@ -6,7 +6,6 @@ import {
   IconChevronDown,
   IconMenu2,
   IconX,
-  IconAlertTriangleFilled,
 } from "@tabler/icons-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { Logo } from "@/components/logo";
@@ -78,22 +77,19 @@ export function EnteteSite() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-surface/95 backdrop-blur">
-      {/* Rangée blanche: logo, signaler, connexion, langue. Toujours là, peu
+      {/* Rangée blanche: logo, don, connexion, langue. Toujours là, peu
           importe la taille d'écran ; c'est la rangée du dessous, le menu, qui
           change de forme selon la place disponible. */}
       <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3">
         <Logo />
 
         <div className="ml-auto flex items-center gap-2">
-          {/* Icône seule sous sm, faute de place à côté du logo et du
-              hamburger ; le texte complet revient dès qu'il y a de la place. */}
           <Link
-            href="/signalement"
-            aria-label={t("signalerBouton")}
+            href="/dons"
+            aria-label={t("dons")}
             className="flex items-center gap-2 rounded-md bg-urgence p-2.5 text-sm font-semibold text-white transition hover:bg-urgence/90 sm:px-4 sm:py-2"
           >
-            <IconAlertTriangleFilled className="size-4 shrink-0" aria-hidden />
-            <span className="hidden sm:inline">{t("signalerBouton")}</span>
+            <span>{t("dons")}</span>
           </Link>
 
           {/* Connexion : à côté du sélecteur de langue plutôt que dans le

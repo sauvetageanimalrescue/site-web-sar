@@ -7,7 +7,6 @@ import {
   IconBrandYoutube,
   IconBrandPatreon,
   IconMail,
-  IconAlertTriangleFilled,
 } from "@tabler/icons-react";
 import { Link } from "@/i18n/navigation";
 import { MENU } from "@/lib/menu";
@@ -237,14 +236,11 @@ export function PiedSite() {
                 </a>
               </li>
               <li>
-                {/* Signaler reste accessible depuis n'importe quelle page,
-                    même une fois le héros de l'accueil loin derrière. */}
                 <Link
-                  href="/signalement"
+                  href="/dons"
                   className="mt-7 flex w-fit items-center gap-2 rounded-md bg-urgence px-4 py-2 text-sm font-semibold text-white transition hover:bg-urgence/90"
                 >
-                  <IconAlertTriangleFilled className="size-4 shrink-0" aria-hidden />
-                  {p("signalerBouton")}
+                  {t("dons")}
                 </Link>
               </li>
               <li className="pt-5">

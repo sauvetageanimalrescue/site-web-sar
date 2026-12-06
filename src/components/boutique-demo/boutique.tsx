@@ -1,0 +1,99 @@
+"use client";
+
+import { createContext, useContext, useState, type ReactNode } from "react";
+import Image from "next/image";
+import { useLocale, useTranslations } from "next-intl";
+import { Link, useRouter } from "@/i18n/navigation";
+import { Section } from "@/components/ui";
+import { CATEGORIES_DEMO, PRODUITS_DEMO } from "@/lib/boutique-demo";
+
+type Panier = Record<string, number>;
+const Contexte = createContext<{ panier: Panier; modifier: (id: string, quantite: number) => void; vider: () => void } | null>(null);
+const BOUTON = "inline-flex items-center justify-center rounded-md bg-ciel px-5 py-3 font-semibold text-white transition hover:bg-marine disabled:opacity-50";
+const LIEN = "rounded-md border border-border px-4 py-3 text-marine transition hover:bg-surface-2";
+
+export function ContexteBoutiqueDemo({ children }: { children: ReactNode }) {
+  // État éphémère uniquement: aucune API, aucun stockage ni paiement.
+  const [panier, setPanier] = useState<Panier>({});
+  function modifier(id: string, quantite: number) {
+    if (!PRODUITS_DEMO.some(p => p.id === id)) return;
+    setPanier(ancien => ({ ...ancien, [id]: Math.max(0, Math.min(99, Math.trunc(quantite) || 0)) }));
+  }
+  return <Contexte.Provider value={{ panier, modifier, vider: () => setPanier({}) }}>{children}</Contexte.Provider>;
+}
+
+export function BoutiqueDemo({ route }: { route: string }) {
+  const t = useTranslations("boutiqueDemo");
+  const locale = useLocale();
+  const router = useRouter();
+  const contexte = useContext(Contexte);
+  if (!contexte) throw new Error("Contexte de démonstration absent");
+  const { panier, modifier, vider } = contexte;
+  const [quantite, setQuantite] = useState(1);
+  const [vue, setVue] = useState(0);
+  const [ajoute, setAjoute] = useState(false);
+  const [termine, setTermine] = useState(false);
+  const produit = PRODUITS_DEMO.find(p => route === `produit/${p.id}`);
+  const categorie = route.startsWith("categorie/") ? route.split("/")[1] : "";
+  const lignes = PRODUITS_DEMO.filter(p => panier[p.id] > 0);
+  const nombre = lignes.reduce((s, p) => s + panier[p.id], 0);
+  const total = lignes.reduce((s, p) => s + panier[p.id] * p.prix, 0);
+  const prix = (valeur: number) => new Intl.NumberFormat(locale, { style: "currency", currency: "CAD", currencyDisplay: "code" }).format(valeur);
+  const caisse = route === "caisse";
+  const commande = caisse || route === "panier";
+  const titre = produit ? t(`produits.${produit.id}.nom`) : commande ? t(caisse ? "caisse" : "panier") : t(categorie ? `categories.${categorie}` : "tous");
+
+  return <Section largeur="pleine">
+    <div className="mb-7 rounded-md border border-ciel bg-surface-2 p-4" role="note">
+      <p className="font-semibold text-marine">{t("titre")}</p>
+      <p className="mt-1 text-sm">{t("avertissement")}</p>
+    </div>
+    <nav aria-label={t("navigation")} className="mb-8 flex flex-wrap items-center gap-3">
+      <Link href="/boutique" className={LIEN}>{t("tous")}</Link>
+      {CATEGORIES_DEMO.map(c => <Link key={c} href={`/boutique/categorie/${c}`} aria-current={categorie === c ? "page" : undefined} className={LIEN}>{t(`categories.${c}`)}</Link>)}
+      <Link href="/boutique/panier" className={BOUTON}>{t("panierNombre", { nombre })}</Link>
+    </nav>
+
+    {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
+      <div>
+        <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={t("photo", { nom: titre, numero: vue + 1 })} width={800} height={800} priority className="aspect-square w-full rounded-lg object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
+        {produit.images.length > 1 && <div className="mt-3 flex gap-3">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={t("photo", { nom: titre, numero: i + 1 })} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={72} height={72} /></button>)}</div>}
+      </div>
+      <div className="space-y-5">
+        <p className="text-sm font-semibold text-muted">{t(`categories.${produit.categorie}`)}</p>
+        <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
+        <p className="text-2xl font-semibold">{prix(produit.prix)}</p>
+        <p className="paragraphe">{t(`produits.${produit.id}.description`)}</p>
+        <p className="text-sm text-muted">{t("fictif")}</p>
+        <label className="flex items-center gap-3">{t("quantite")}<select aria-label={t("quantite")} value={quantite} onChange={e => { setQuantite(Number(e.target.value)); setAjoute(false); }} className="rounded-md border border-border bg-white p-3">{[1,2,3,4,5].map(n => <option key={n} value={n}>{n}</option>)}</select></label>
+        <div className="flex flex-wrap gap-3">
+          <button type="button" className={BOUTON} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); setAjoute(true); }}>{t("ajouter")}</button>
+          <button type="button" className={LIEN} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); router.push("/boutique/caisse"); }}>{t("allerCaisse")}</button>
+        </div>
+        <p role="status" className="text-marine">{ajoute ? t("ajoute") : ""}</p>
+      </div>
+    </div> : commande ? <div className="max-w-2xl">
+      <h1 className="mb-6 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine">{titre}</h1>
+      {termine ? <div role="status" className="space-y-4"><h2 className="text-xl font-semibold">{t("termine")}</h2><p className="paragraphe">{t("aucuneCommande")}</p><Link href="/boutique" className={BOUTON}>{t("continuer")}</Link></div> : <>
+        {!lignes.length ? <p>{t("vide")}</p> : <>
+          <ul className="divide-y divide-border">{lignes.map(p => <li key={p.id} className="flex flex-wrap items-center justify-between gap-4 py-5">
+            <div><Link href={`/boutique/produit/${p.id}`} className="font-semibold text-marine underline">{t(`produits.${p.id}.nom`)}</Link><p className="mt-1">{panier[p.id]} × {prix(p.prix)} = {prix(panier[p.id] * p.prix)}</p></div>
+            {!caisse && <div className="flex items-center gap-3"><label className="text-sm">{t("quantite")}<input aria-label={t("quantiteProduit", { nom: t(`produits.${p.id}.nom`) })} type="number" min={0} max={99} value={panier[p.id]} onChange={e => modifier(p.id, Number(e.target.value))} className="ml-2 w-20 rounded-md border border-border p-2" /></label><button type="button" className="text-sm text-ciel underline" onClick={() => modifier(p.id, 0)}>{t("retirer")}</button></div>}
+          </li>)}</ul>
+          <p className="my-6 text-xl font-semibold">{t("total")}: {prix(total)}</p>
+          <p className="mb-5 text-sm text-muted">{t("simulation")}</p>
+          <div className="flex flex-wrap gap-3">{caisse ? <><button type="button" className={BOUTON} onClick={() => { vider(); setTermine(true); }}>{t("simuler")}</button><Link href="/boutique/panier" className={LIEN}>{t("panier")}</Link></> : <><Link href="/boutique/caisse" className={BOUTON}>{t("allerCaisse")}</Link><button type="button" className={LIEN} onClick={vider}>{t("vider")}</button></>}</div>
+        </>}
+        <Link href="/boutique" className="mt-6 inline-block text-ciel underline">{t("continuer")}</Link>
+      </>}
+    </div> : <>
+      <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
+          <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-cover" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(`categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{t("fictif")}</p></div>
+        </Link>)}
+      </div>
+    </>}
+  </Section>;
+}

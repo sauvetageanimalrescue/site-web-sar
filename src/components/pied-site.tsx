@@ -167,7 +167,7 @@ export function PiedSite() {
               sections plus courtes s'empilent sous Organisation pour
               équilibrer la hauteur des deux colonnes. */}
           <div className="grid grid-cols-2 gap-8 lg:col-span-2">
-            <ColonneMenu cles={["organisation", "contribuer", "formations", "fiches"]} />
+            <ColonneMenu cles={["organisation", "contribuer", "formations", "fiches", "boutique"]} />
             <div className="space-y-8">
               <ColonneMenu cles={["services", "solutions"]} />
               <LiensUtiles />

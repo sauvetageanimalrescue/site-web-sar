@@ -1,4 +1,48 @@
 {
+  "boutiqueDemo": {
+    "titre": "SAR Shop · Demo",
+    "avertissement": "Temporary public test. Fictional products, photos and prices. No purchase, payment, shipping or personal information collection. The cart clears when the page is reloaded.",
+    "navigation": "Demo shop navigation",
+    "tous": "All products",
+    "categories": {
+      "autocollants": "Stickers",
+      "chandails": "T-shirts",
+      "sacs": "Bags"
+    },
+    "panier": "Demo cart",
+    "panierNombre": "Cart ({nombre})",
+    "caisse": "Demo checkout",
+    "photo": "Sample photo of {nom}, view {numero}",
+    "fictif": "Fictional product and price · Not for sale",
+    "quantite": "Quantity",
+    "quantiteProduit": "Quantity of {nom}",
+    "ajouter": "Add to cart",
+    "allerCaisse": "Go to demo checkout",
+    "ajoute": "Added to the demo cart.",
+    "termine": "Simulation complete",
+    "aucuneCommande": "No order was created. No payment was made and no product will be shipped. Thank you for trying the shop.",
+    "continuer": "Back to catalogue",
+    "vide": "Your demo cart is empty.",
+    "retirer": "Remove",
+    "total": "Fictional total in Canadian dollars",
+    "simulation": "This summary is fictional: no charge, tax or shipping fees. No personal or payment information is requested.",
+    "simuler": "Finish simulation · No payment",
+    "vider": "Empty cart",
+    "produits": {
+      "autocollants-sar": {
+        "nom": "SAR sticker set",
+        "description": "Sample black and white SAR sticker set. Fictional imagery to test the shop; actual designs will be presented later."
+      },
+      "chandail-noir-sar": {
+        "nom": "Black SAR T-shirt",
+        "description": "Sample black short-sleeved T-shirt with a SAR design on the front. Fictional product, with no real size, stock or order."
+      },
+      "sac-en-toile-sar": {
+        "nom": "SAR canvas bag",
+        "description": "Sample reusable black canvas bag with long handles and a SAR design on the front. Explore three views and try the simulated cart."
+      }
+    }
+  },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",
     "code": "You can enter your discount code on the Stripe payment page. The final amount will appear before you pay.",
@@ -17,6 +61,10 @@
     "action": "Report now"
   },
   "nav": {
+    "boutiqueTous": "All products",
+    "boutiqueAutocollants": "Stickers",
+    "boutiqueChandails": "T-shirts",
+    "boutiqueSacs": "Bags",
     "accueil": "Home",
     "signalement": "Report an animal",
     "signaler": "Report",

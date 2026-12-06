@@ -4,6 +4,8 @@
 
 // href absent : le lien n'existe pas encore (page à venir), il s'affiche
 // dans le menu mais ne mène nulle part.
+import { BOUTIQUE_DEMO_ACTIVE } from "@/lib/boutique-demo";
+
 export type LienMenu = { cle: string; href?: string };
 // Une section porte soit une liste de liens, qui devient un menu déroulant,
 // soit une adresse, et elle est alors un lien direct dans la barre.
@@ -97,12 +99,17 @@ export const MENU: SectionMenu[] = [
       { cle: "animalAutoroute", href: "/informations/animal-autoroute" },
     ],
   },
+  ...(BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique", liens: [
+    { cle: "boutiqueTous", href: "/boutique" },
+    { cle: "boutiqueAutocollants", href: "/boutique/categorie/autocollants" },
+    { cle: "boutiqueChandails", href: "/boutique/categorie/chandails" },
+    { cle: "boutiqueSacs", href: "/boutique/categorie/sacs" },
+  ] }] : []),
 ];
 
 // Liens de premier niveau, hors menus déroulants.
 export const LIENS_DIRECTS: LienMenu[] = [
-  // Pas encore de boutique en ligne : le mot apparaît, sans lien.
-  { cle: "boutique" },
+  ...(!BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique" }] : []),
 ];
 
 // Connexion : trois portes distinctes, parce que ce ne sont ni les mêmes

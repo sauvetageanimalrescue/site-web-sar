@@ -1,4 +1,48 @@
 {
+  "boutiqueDemo": {
+    "titre": "Boutique SAR · Démonstration",
+    "avertissement": "Test public temporaire. Produits, photos et tarifs fictifs. Aucun achat, paiement, livraison ou collecte de renseignements personnels. Le panier est effacé au rechargement de la page.",
+    "navigation": "Navigation de la boutique de démonstration",
+    "tous": "Tous les produits",
+    "categories": {
+      "autocollants": "Autocollants",
+      "chandails": "Chandails",
+      "sacs": "Sacs"
+    },
+    "panier": "Panier de démonstration",
+    "panierNombre": "Panier ({nombre})",
+    "caisse": "Caisse de démonstration",
+    "photo": "Photo d’exemple de {nom}, vue {numero}",
+    "fictif": "Produit et prix fictifs · Aucune vente",
+    "quantite": "Quantité",
+    "quantiteProduit": "Quantité de {nom}",
+    "ajouter": "Ajouter au panier",
+    "allerCaisse": "Passer à la caisse simulée",
+    "ajoute": "Ajouté au panier de démonstration.",
+    "termine": "Simulation terminée",
+    "aucuneCommande": "Aucune commande n’a été créée. Aucun paiement n’a été effectué et aucun produit ne sera livré. Merci d’avoir essayé la boutique.",
+    "continuer": "Retour au catalogue",
+    "vide": "Votre panier de démonstration est vide.",
+    "retirer": "Retirer",
+    "total": "Total fictif en dollars canadiens",
+    "simulation": "Ce récapitulatif est fictif: aucun débit, aucune taxe ni livraison facturés. Aucune information personnelle ou bancaire n’est demandée.",
+    "simuler": "Terminer la simulation · Aucun paiement",
+    "vider": "Vider le panier",
+    "produits": {
+      "autocollants-sar": {
+        "nom": "Ensemble d’autocollants SAR",
+        "description": "Exemple d’un ensemble d’autocollants noir et blanc aux couleurs de SAR. Visuel fictif pour tester la boutique; les véritables modèles seront présentés plus tard."
+      },
+      "chandail-noir-sar": {
+        "nom": "Chandail noir SAR",
+        "description": "Exemple d’un chandail noir à manches courtes avec un motif SAR sur le devant. Produit fictif, sans taille, stock ou commande réelle."
+      },
+      "sac-en-toile-sar": {
+        "nom": "Sac en toile SAR",
+        "description": "Exemple d’un sac réutilisable en toile noire avec de longues anses et un motif SAR sur le devant. Explorez les trois vues puis essayez le panier simulé."
+      }
+    }
+  },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",
     "code": "Vous pourrez saisir votre code de rabais sur la page de paiement Stripe. Le montant final y sera affiché avant de payer.",
@@ -17,6 +61,10 @@
     "action": "Signaler maintenant"
   },
   "nav": {
+    "boutiqueTous": "Tous les produits",
+    "boutiqueAutocollants": "Autocollants",
+    "boutiqueChandails": "Chandails",
+    "boutiqueSacs": "Sacs",
     "accueil": "Accueil",
     "signalement": "Signaler un animal",
     "signaler": "Signaler",

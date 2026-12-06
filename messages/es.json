@@ -1,4 +1,48 @@
 {
+  "boutiqueDemo": {
+    "titre": "Tienda SAR · Demostración",
+    "avertissement": "Prueba pública temporal. Productos, fotos y precios ficticios. Sin compras, pagos, envíos ni recopilación de datos personales. El carrito se vacía al recargar la página.",
+    "navigation": "Navegación de la tienda de demostración",
+    "tous": "Todos los productos",
+    "categories": {
+      "autocollants": "Pegatinas",
+      "chandails": "Camisetas",
+      "sacs": "Bolsas"
+    },
+    "panier": "Carrito de demostración",
+    "panierNombre": "Carrito ({nombre})",
+    "caisse": "Caja de demostración",
+    "photo": "Foto de ejemplo de {nom}, vista {numero}",
+    "fictif": "Producto y precio ficticios · No se vende",
+    "quantite": "Cantidad",
+    "quantiteProduit": "Cantidad de {nom}",
+    "ajouter": "Añadir al carrito",
+    "allerCaisse": "Ir a la caja simulada",
+    "ajoute": "Añadido al carrito de demostración.",
+    "termine": "Simulación terminada",
+    "aucuneCommande": "No se creó ningún pedido ni se realizó ningún pago. No se enviará ningún producto. Gracias por probar la tienda.",
+    "continuer": "Volver al catálogo",
+    "vide": "El carrito de demostración está vacío.",
+    "retirer": "Eliminar",
+    "total": "Total ficticio en dólares canadienses",
+    "simulation": "Resumen ficticio: no hay cargos, impuestos ni gastos de envío. No se solicitan datos personales ni bancarios.",
+    "simuler": "Terminar simulación · Sin pago",
+    "vider": "Vaciar carrito",
+    "produits": {
+      "autocollants-sar": {
+        "nom": "Juego de pegatinas SAR",
+        "description": "Ejemplo de pegatinas SAR en blanco y negro. Imágenes ficticias para probar la tienda; los diseños reales se presentarán más adelante."
+      },
+      "chandail-noir-sar": {
+        "nom": "Camiseta negra SAR",
+        "description": "Ejemplo de camiseta negra de manga corta con un diseño SAR. Producto ficticio, sin talla, existencias ni pedido real."
+      },
+      "sac-en-toile-sar": {
+        "nom": "Bolsa de lona SAR",
+        "description": "Ejemplo de bolsa reutilizable de lona negra con asas largas y diseño SAR. Explore las tres vistas y pruebe el carrito simulado."
+      }
+    }
+  },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",
     "code": "Podrá introducir su código de descuento en la página de pago de Stripe. El importe final se mostrará antes de pagar.",
@@ -17,6 +61,10 @@
     "action": "Avisar ahora"
   },
   "nav": {
+    "boutiqueTous": "Todos los productos",
+    "boutiqueAutocollants": "Pegatinas",
+    "boutiqueChandails": "Camisetas",
+    "boutiqueSacs": "Bolsas",
     "accueil": "Inicio",
     "signalement": "Reportar un animal",
     "signaler": "Reportar",

@@ -191,8 +191,7 @@
     },
     "achatIndisponible": "Not available for purchase yet.",
     "collectionMalAimes": "Escouade Mal-Aimés",
-    "dimensionsMalAimes": "Approximate width: 95 mm (3.74 in). Height: 120 mm (4.72 in).",
-    "largeurMalAimesEstimee": "Width estimated from the artwork outline, to be confirmed when the sample arrives."
+    "dimensionsMalAimes": "Height: 120 mm (4.72 in). Width: 96 mm (3.78 in)."
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",

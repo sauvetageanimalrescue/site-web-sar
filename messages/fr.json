@@ -191,8 +191,7 @@
     },
     "achatIndisponible": "Achat indisponible pour le moment.",
     "collectionMalAimes": "Escouade Mal-Aimés",
-    "dimensionsMalAimes": "Largeur approximative de 95 mm (3,74 po), hauteur de 120 mm (4,72 po).",
-    "largeurMalAimesEstimee": "Largeur estimée à partir du contour du visuel, à confirmer à la réception de l’échantillon."
+    "dimensionsMalAimes": "Hauteur de 120 mm (4,72 po), largeur de 96 mm (3,78 po)."
   },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",

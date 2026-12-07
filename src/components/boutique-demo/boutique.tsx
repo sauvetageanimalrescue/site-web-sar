@@ -111,7 +111,6 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
           <h2 className="mb-3 text-lg font-semibold text-marine">{t("caracteristiquesTitre")}</h2>
           <ul className="list-disc space-y-2 pl-5">
             <li>{t(produit.malaimes ? "dimensionsMalAimes" : produit.ensemble ? "hauteurEnsemble" : "hauteurInsigne")}</li>
-            {produit.malaimes && <li>{t("largeurMalAimesEstimee")}</li>}
             {(t.raw("caracteristiquesInsignes") as string[]).map(texte => <li key={texte}>{texte}</li>)}
           </ul>
         </div>}

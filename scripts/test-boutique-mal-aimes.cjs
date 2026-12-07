@@ -10,7 +10,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    assert.equal(await p.getByRole('button',{name:t.ajouter,exact:true}).count(),0);
    assert.equal(await p.locator('main select').count(),0);
    assert.equal(await p.locator('main').getByText(t.dimensionsMalAimes,{exact:true}).count(),1);
-   assert.equal(await p.locator('main').getByText(t.largeurMalAimesEstimee,{exact:true}).count(),1);
+   assert(!/95 mm|estimée|estimated|estimado|échantillon|sample|muestra/.test(await p.locator('main').innerText()));
    for(const feature of t.caracteristiquesInsignes)assert.equal(await p.locator('main').getByText(feature,{exact:true}).count(),1);
    const img=p.locator('main img').first();assert(decodeURIComponent(await img.getAttribute('src')).includes(`mal-aimes/0${index+1}.png`));await img.evaluate(i=>i.decode());
    const related=p.locator('section[aria-labelledby="produits-apparentes"]');assert.equal(await related.locator('a').count(),3);
@@ -21,6 +21,6 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   await p.evaluate(duos=>sessionStorage.setItem('sar-panier-boutique',JSON.stringify(Object.fromEntries([...duos.map(d=>[`escouade-mal-aimes-${d}`,1]),['insigne-enfants-chat',1]]))),duos);
   await p.goto(`${base}/${lang}/boutique/panier`);await p.locator('main dd').filter({hasText:/11[,.]00/}).waitFor();assert.equal(await p.locator('main li').count(),1);
  }
- console.log('OK: 4 fiches FR/EN/ES, duos et images, dimensions estimées, caractéristiques, aucun achat, suggestions et panier préservé, mobile/ordinateur.');
+ console.log('OK: 4 fiches FR/EN/ES, dimensions confirmées 120 × 96 mm, aucune mention estimation, caractéristiques, aucun achat, suggestions et panier préservé, mobile/ordinateur.');
  }finally{await b.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

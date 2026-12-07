@@ -191,8 +191,7 @@
     },
     "achatIndisponible": "La compra aún no está disponible.",
     "collectionMalAimes": "Escouade Mal-Aimés",
-    "dimensionsMalAimes": "Ancho aproximado de 95 mm (3,74 pulg), altura de 120 mm (4,72 pulg).",
-    "largeurMalAimesEstimee": "Ancho estimado a partir del contorno de la ilustración, pendiente de confirmar al recibir la muestra."
+    "dimensionsMalAimes": "Altura de 120 mm (4,72 pulg), ancho de 96 mm (3,78 pulg)."
   },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",

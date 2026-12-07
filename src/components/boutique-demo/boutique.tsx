@@ -22,7 +22,7 @@ export function ContexteBoutiqueDemo({ children, persister = false }: { children
       try {
         const ancien = JSON.parse(sessionStorage.getItem("sar-panier-boutique") ?? "{}");
         const propre: Panier = {};
-        for (const p of PRODUITS_DEMO) if (Number.isInteger(ancien?.[p.id]) && ancien[p.id] > 0 && ancien[p.id] <= 99) propre[p.id] = ancien[p.id];
+        for (const p of PRODUITS_DEMO) if (p.prix !== null && Number.isInteger(ancien?.[p.id]) && ancien[p.id] > 0 && ancien[p.id] <= 99) propre[p.id] = ancien[p.id];
         setPanier(propre);
       } catch { /* Le panier reste utilisable si le stockage est désactivé. */ }
     }
@@ -114,7 +114,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
             {(t.raw("caracteristiquesInsignes") as string[]).map(texte => <li key={texte}>{texte}</li>)}
           </ul>
         </div>}
-        <p className="text-sm text-muted">{produit.insigne ? libelle("insigneAvis") : t("fictif")}</p>
+        <p className="text-sm text-muted">{produit.prix === null ? t("achatIndisponible") : produit.insigne ? libelle("insigneAvis") : t("fictif")}</p>
         {produit.prix !== null && <>
         <label className="flex items-center gap-3">{t("quantite")}<select aria-label={t("quantite")} value={quantite} onChange={e => { setQuantite(Number(e.target.value)); setAjoute(false); }} className="rounded-md border border-border bg-white p-3">{[1,2,3,4,5].map(n => <option key={n} value={n}>{n}</option>)}</select></label>
         <div className="flex flex-wrap gap-3">
@@ -160,11 +160,11 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
           <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
-          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.insigne ? libelle("insigneAvis") : t("fictif")}</p></div>
+          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : p.insigne ? libelle("insigneAvis") : t("fictif")}</p></div>
         </Link>)}
       </div>
     </>}
-    {produit && <section aria-labelledby="produits-apparentes" className="mt-12 border-t border-border pt-8">
+    {produit?.insigne && <section aria-labelledby="produits-apparentes" className="mt-12 border-t border-border pt-8">
       <h2 id="produits-apparentes" className="mb-6 text-xl font-semibold text-marine">{t("produitsApparentes")}</h2>
       <div className="grid gap-4 sm:grid-cols-3">{produitsApparentes(produit.id).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="flex items-center gap-4 rounded-lg border border-border bg-white p-3 hover:border-ciel sm:block">
         <Image src={`/images/boutique-demo/${p.images[0]}`} alt="" width={240} height={240} className="h-24 w-20 shrink-0 object-contain sm:h-44 sm:w-full" sizes="(max-width: 640px) 80px, 240px" />

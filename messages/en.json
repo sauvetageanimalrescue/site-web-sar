@@ -35,7 +35,8 @@
     "categories": {
       "autocollants": "Stickers",
       "chandails": "T-shirts",
-      "sacs": "Bags"
+      "sacs": "Bags",
+      "maison": "Home"
     },
     "panier": "Demo cart",
     "panierNombre": "Cart ({nombre})",
@@ -132,6 +133,10 @@
       "insigne-enfants-renard": {
         "nom": "Badge sticker · Fox",
         "description": "The “Fox” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
+      },
+      "insigne-sar-socle-acrylique": {
+        "nom": "SAR acrylic badge with stand",
+        "description": "The Sauvetage Animal Rescue badge is printed in colour beneath clear acrylic, protecting the design and giving it a glossy finish. The lightweight piece is cut to the outline of the badge. An acrylic base is included for display on a desk, shelf or table. Dimensions: 76 × 102 mm (2.99 × 4.02 in)."
       }
     },
     "collection": "Children’s badge stickers",
@@ -167,7 +172,8 @@
       "pigeon": "Pigeon",
       "raton": "Raccoon",
       "renard": "Fox"
-    }
+    },
+    "achatIndisponible": "Not available for purchase yet."
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",
@@ -264,7 +270,8 @@
     "cimetieres": "Cemeteries",
     "faq": "FAQ",
     "localisateurRefuges": "Wildlife centre locator",
-    "declarationPrimaute": "Declaration of Primacy"
+    "declarationPrimaute": "Declaration of Primacy",
+    "boutiqueMaison": "Home"
   },
   "loterie": {
     "surtitre": "Lottery",

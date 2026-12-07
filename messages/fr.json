@@ -35,7 +35,8 @@
     "categories": {
       "autocollants": "Autocollants",
       "chandails": "Chandails",
-      "sacs": "Sacs"
+      "sacs": "Sacs",
+      "maison": "Maison"
     },
     "panier": "Panier de démonstration",
     "panierNombre": "Panier ({nombre})",
@@ -132,6 +133,10 @@
       "insigne-enfants-renard": {
         "nom": "Autocollant insigne · Renard",
         "description": "Le modèle « Renard » fait partie de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Un petit insigne pour afficher votre soutien au sauvetage animal."
+      },
+      "insigne-sar-socle-acrylique": {
+        "nom": "Insigne SAR sur socle en acrylique",
+        "description": "L’insigne de Sauvetage Animal Rescue est imprimé en couleurs sous l’acrylique transparent, ce qui protège le motif et lui donne un fini brillant. La pièce légère est découpée au contour de l’insigne. Le socle en acrylique est inclus pour l’exposer sur un bureau, une tablette ou une table. Dimensions: 76 × 102 mm (2,99 × 4,02 po)."
       }
     },
     "collection": "Autocollants insignes enfants",
@@ -167,7 +172,8 @@
       "pigeon": "Pigeon",
       "raton": "Raton laveur",
       "renard": "Renard"
-    }
+    },
+    "achatIndisponible": "Achat indisponible pour le moment."
   },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",
@@ -264,7 +270,8 @@
     "cimetieres": "Cimetières",
     "faq": "Foire aux questions",
     "localisateurRefuges": "Localisateur de refuges",
-    "declarationPrimaute": "Déclaration de primauté"
+    "declarationPrimaute": "Déclaration de primauté",
+    "boutiqueMaison": "Maison"
   },
   "loterie": {
     "surtitre": "Loterie",

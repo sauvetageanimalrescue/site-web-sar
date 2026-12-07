@@ -102,6 +102,7 @@ export const MENU: SectionMenu[] = [
   ...(BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique", liens: [
     { cle: "boutiqueTous", href: "/boutique" },
     { cle: "boutiqueAutocollants", href: "/boutique/categorie/autocollants" },
+    { cle: "boutiqueMaison", href: "/boutique/categorie/maison" },
   ] }] : []),
 ];
 

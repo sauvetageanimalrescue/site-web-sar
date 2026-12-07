@@ -22,6 +22,8 @@ function charger(fichier, mocks = {}, cache = {}) {
 module.exports = { charger };
 if (require.main === module) (async () => {
   const { validerPanierBoutique: valider, totalPanierBoutique: total, EXPEDITION_BOUTIQUE_CENTS: frais } = charger('src/lib/boutique-panier.ts');
+  assert.throws(() => valider([{ id: 'insigne-sar-socle-acrylique', quantite: 1 }]), /produit_fictif/);
+  assert.throws(() => valider([{ id: 'insigne-enfants-chat', quantite: 1 }, { id: 'insigne-sar-socle-acrylique', quantite: 1 }]), /produit_fictif/);
   const article = { id: 'insigne-enfants-chat', quantite: 2 };
   assert.equal(total(valider([article, { id: 'ensemble-15-insignes-enfants', quantite: 1 }])) + frais, 11700);
   for (const invalide of [[], null, [article, article], [{ ...article, prix: 1 }], [{ ...article, quantite: 0 }], [{ ...article, quantite: 1.2 }], [{ ...article, quantite: 100 }], [{ id: 'chandail-noir-sar', quantite: 1 }]]) assert.throws(() => valider(invalide));

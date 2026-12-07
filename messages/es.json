@@ -35,7 +35,8 @@
     "categories": {
       "autocollants": "Pegatinas",
       "chandails": "Camisetas",
-      "sacs": "Bolsas"
+      "sacs": "Bolsas",
+      "maison": "Hogar"
     },
     "panier": "Carrito de demostración",
     "panierNombre": "Carrito ({nombre})",
@@ -132,6 +133,10 @@
       "insigne-enfants-renard": {
         "nom": "Pegatina de insignia · Zorro",
         "description": "El diseño «Zorro» forma parte de la colección de pegatinas de insignias infantiles de Sauvetage Animal Rescue. Una pequeña insignia para mostrar tu apoyo al rescate animal."
+      },
+      "insigne-sar-socle-acrylique": {
+        "nom": "Insignia SAR de acrílico con base",
+        "description": "La insignia de Sauvetage Animal Rescue está impresa a todo color bajo el acrílico transparente, que protege el diseño y le da un acabado brillante. La pieza ligera está recortada siguiendo el contorno de la insignia. Incluye una base de acrílico para exhibirla sobre un escritorio, una repisa o una mesa. Dimensiones: 76 × 102 mm (2,99 × 4,02 pulg)."
       }
     },
     "collection": "Pegatinas de insignias infantiles",
@@ -167,7 +172,8 @@
       "pigeon": "Paloma",
       "raton": "Mapache",
       "renard": "Zorro"
-    }
+    },
+    "achatIndisponible": "La compra aún no está disponible."
   },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",
@@ -264,7 +270,8 @@
     "cimetieres": "Cementerios",
     "faq": "Preguntas frecuentes",
     "localisateurRefuges": "Localizador de refugios",
-    "declarationPrimaute": "Declaración de primacía"
+    "declarationPrimaute": "Declaración de primacía",
+    "boutiqueMaison": "Hogar"
   },
   "loterie": {
     "surtitre": "Lotería",

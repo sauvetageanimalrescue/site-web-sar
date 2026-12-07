@@ -8,7 +8,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
   for (const locale of ['fr', 'en', 'es']) {
    const t = require(`../messages/${locale}.json`).boutiqueDemo;
    await page.goto(`${base}/${locale}/boutique`);
-   assert.equal(await page.locator('main a[href*="/produit/"]').count(), 16);
+   assert.equal(await page.locator('main a[href*="/produit/"]').count(), 17);
    assert.equal(await page.locator('a[href*="categorie/chandails"], a[href*="categorie/sacs"]').count(), 0);
    for (const category of ['chandails', 'sacs']) {
     await page.goto(`${base}/${locale}/boutique/categorie/${category}`);
@@ -41,6 +41,6 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     if(animal==='bernache') assert.deepEqual(hrefs.map(h=>h.split('-').at(-1)),['canard','mouette','pigeon']);
    }
   }
-  console.log('OK: 16 produits, galerie complète, listes FR/EN/ES, trois suggestions sur chaque fiche, anciennes routes retirées et catégories redirigées, mobile.');
+  console.log('OK: 17 produits, galerie complète, listes FR/EN/ES, trois suggestions sur chaque fiche autocollant, anciennes routes retirées et catégories redirigées, mobile.');
  } finally { await browser.close(); }
 })().catch(e=>{console.error(e);process.exit(1)});

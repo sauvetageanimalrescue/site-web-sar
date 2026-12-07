@@ -16,7 +16,7 @@ export function ContexteBoutiqueDemo({ children }: { children: ReactNode }) {
   // État éphémère uniquement: aucune API, aucun stockage ni paiement.
   const [panier, setPanier] = useState<Panier>({});
   function modifier(id: string, quantite: number) {
-    if (!PRODUITS_DEMO.some(p => p.id === id)) return;
+    if (!PRODUITS_DEMO.some(p => p.id === id && p.prix !== null)) return;
     setPanier(ancien => ({ ...ancien, [id]: Math.max(0, Math.min(99, Math.trunc(quantite) || 0)) }));
   }
   return <Contexte.Provider value={{ panier, modifier, vider: () => setPanier({}) }}>{children}</Contexte.Provider>;
@@ -35,10 +35,10 @@ export function BoutiqueDemo({ route }: { route: string }) {
   const [termine, setTermine] = useState(false);
   const produit = PRODUITS_DEMO.find(p => route === `produit/${p.id}`);
   const categorie = route.startsWith("categorie/") ? route.split("/")[1] : "";
-  const lignes = PRODUITS_DEMO.filter(p => panier[p.id] > 0);
+  const lignes = PRODUITS_DEMO.filter((p): p is typeof p & { prix: number } => p.prix !== null && panier[p.id] > 0);
   const nombre = lignes.reduce((s, p) => s + panier[p.id], 0);
   const total = lignes.reduce((s, p) => s + panier[p.id] * p.prix, 0);
-  const prix = (valeur: number) => new Intl.NumberFormat(locale, { style: "currency", currency: "CAD", currencyDisplay: "code" }).format(valeur);
+  const prix = (valeur: number | null) => valeur === null ? t("prixAConfirmer") : new Intl.NumberFormat(locale, { style: "currency", currency: "CAD", currencyDisplay: "code" }).format(valeur);
   const caisse = route === "caisse";
   const commande = caisse || route === "panier";
   const titre = produit ? t(`produits.${produit.id}.nom`) : commande ? t(caisse ? "caisse" : "panier") : t(categorie ? `categories.${categorie}` : "tous");
@@ -56,21 +56,22 @@ export function BoutiqueDemo({ route }: { route: string }) {
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
       <div>
-        <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={t("photo", { nom: titre, numero: vue + 1 })} width={800} height={800} priority className="aspect-square w-full rounded-lg object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
+        <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={produit.prix === null ? titre : t("photo", { nom: titre, numero: vue + 1 })} width={800} height={800} priority className="aspect-square w-full rounded-lg object-contain" sizes="(max-width: 768px) 100vw, 50vw" />
         {produit.images.length > 1 && <div className="mt-3 flex gap-3">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={t("photo", { nom: titre, numero: i + 1 })} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={72} height={72} /></button>)}</div>}
       </div>
       <div className="space-y-5">
-        <p className="text-sm font-semibold text-muted">{t(`categories.${produit.categorie}`)}</p>
+        <p className="text-sm font-semibold text-muted">{t(produit.prix === null ? "collection" : `categories.${produit.categorie}`)}</p>
         <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
         <p className="text-2xl font-semibold">{prix(produit.prix)}</p>
         <p className="paragraphe">{t(`produits.${produit.id}.description`)}</p>
-        <p className="text-sm text-muted">{t("fictif")}</p>
+        <p className="text-sm text-muted">{t(produit.prix === null ? "insigneAvis" : "fictif")}</p>
+        {produit.prix !== null && <>
         <label className="flex items-center gap-3">{t("quantite")}<select aria-label={t("quantite")} value={quantite} onChange={e => { setQuantite(Number(e.target.value)); setAjoute(false); }} className="rounded-md border border-border bg-white p-3">{[1,2,3,4,5].map(n => <option key={n} value={n}>{n}</option>)}</select></label>
         <div className="flex flex-wrap gap-3">
           <button type="button" className={BOUTON} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); setAjoute(true); }}>{t("ajouter")}</button>
           <button type="button" className={LIEN} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); router.push("/boutique/caisse"); }}>{t("allerCaisse")}</button>
         </div>
-        <p role="status" className="text-marine">{ajoute ? t("ajoute") : ""}</p>
+        <p role="status" className="text-marine">{ajoute ? t("ajoute") : ""}</p></>}
       </div>
     </div> : commande ? <div className="max-w-2xl">
       <h1 className="mb-6 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine">{titre}</h1>
@@ -90,8 +91,8 @@ export function BoutiqueDemo({ route }: { route: string }) {
       <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
-          <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-cover" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
-          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(`categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{t("fictif")}</p></div>
+          <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.prix === null ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{t(p.prix === null ? "insigneAvis" : "fictif")}</p></div>
         </Link>)}
       </div>
     </>}

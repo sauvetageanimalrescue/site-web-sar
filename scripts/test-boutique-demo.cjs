@@ -22,7 +22,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
     assert.equal(page.url(), adresseAvant);
     await page.locator("header").getByRole("link", { name: "Autocollants", exact: true }).click();
     await page.getByRole("heading", { name: "Autocollants", exact: true }).waitFor();
-    assert.equal(await page.locator('main h2').count(), 1);
+    assert.equal(await page.locator('main h2').count(), 16);
     await page.locator("main").getByRole("link", { name: /Ensemble d’autocollants SAR/ }).click();
     await page.getByRole("heading", { name: "Ensemble d’autocollants SAR", exact: true }).waitFor();
     await page.getByLabel("Quantité", { exact: true }).selectOption("2");
@@ -46,7 +46,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
     await page.getByRole("link", { name: "Panier (0)", exact: true }).waitFor();
     for (const langue of ["en", "es"]) {
       await page.goto(origine + "/" + langue + "/boutique");
-      assert.equal(await page.locator("main h2").count(), 3);
+      assert.equal(await page.locator("main h2").count(), 18);
       assert.match(await page.locator('meta[name="robots"]').getAttribute("content"), /noindex/);
     }
     await page.setViewportSize({ width: 390, height: 844 });

@@ -1,7 +1,7 @@
 {
   "boutiqueDemo": {
     "titre": "SAR Shop · Demo",
-    "avertissement": "Temporary public test. Fictional products, photos and prices. No purchase, payment, shipping or personal information collection. The cart clears when the page is reloaded.",
+    "avertissement": "Temporary public test. Explore the actual children’s badges, with prices to be confirmed, and example products with fictional prices. No purchases, payments, deliveries or personal data collection. Reloading the page clears the cart.",
     "navigation": "Demo shop navigation",
     "tous": "All products",
     "categories": {
@@ -40,8 +40,71 @@
       "sac-en-toile-sar": {
         "nom": "SAR canvas bag",
         "description": "Sample reusable black canvas bag with long handles and a SAR design on the front. Explore three views and try the simulated cart."
+      },
+      "insigne-enfants-bernache": {
+        "nom": "Badge sticker · Goose",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-canard": {
+        "nom": "Badge sticker · Duck",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-castor": {
+        "nom": "Badge sticker · Beaver",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-chat": {
+        "nom": "Badge sticker · Cat",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-chien": {
+        "nom": "Badge sticker · Dog",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-coyote": {
+        "nom": "Badge sticker · Coyote",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-ecureuil": {
+        "nom": "Badge sticker · Squirrel",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-lapin": {
+        "nom": "Badge sticker · Rabbit",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-marmotte": {
+        "nom": "Badge sticker · Groundhog",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-mouette": {
+        "nom": "Badge sticker · Gull",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-moufette": {
+        "nom": "Badge sticker · Skunk",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-opossum": {
+        "nom": "Badge sticker · Opossum",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-pigeon": {
+        "nom": "Badge sticker · Pigeon",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-raton": {
+        "nom": "Badge sticker · Raccoon",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+      },
+      "insigne-enfants-renard": {
+        "nom": "Badge sticker · Fox",
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
       }
-    }
+    },
+    "collection": "Children’s badge stickers",
+    "prixAConfirmer": "Price to be confirmed",
+    "insigneAvis": "SAR collection · Not available for purchase yet."
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",
@@ -571,18 +634,18 @@
     "chiffreAnimaux": "animals assisted",
     "chiffreEspeceGenerique": "animals of the species {espece}",
     "especesPluriel": {
-      "204": "raccoons",
       "101": "cats",
-      "205": "skunks",
-      "302": "Canada geese",
-      "301": "ducks",
-      "399": "wild birds",
       "201": "squirrels",
-      "305": "gulls",
-      "309": "pigeons",
+      "204": "raccoons",
+      "205": "skunks",
       "206": "groundhogs",
       "207": "cottontail rabbits",
-      "212": "red foxes"
+      "212": "red foxes",
+      "301": "ducks",
+      "302": "Canada geese",
+      "305": "gulls",
+      "309": "pigeons",
+      "399": "wild birds"
     },
     "rythmeTitre": "Call-outs",
     "deplacementsDirectTitre": "Live",

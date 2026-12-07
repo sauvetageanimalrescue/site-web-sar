@@ -1,7 +1,7 @@
 {
   "boutiqueDemo": {
     "titre": "Boutique SAR · Démonstration",
-    "avertissement": "Test public temporaire. Produits, photos et tarifs fictifs. Aucun achat, paiement, livraison ou collecte de renseignements personnels. Le panier est effacé au rechargement de la page.",
+    "avertissement": "Test public temporaire. Découvrez les véritables insignes enfants, dont les prix restent à confirmer, et les produits d’exemple aux tarifs fictifs. Aucun achat, paiement, livraison ou collecte de renseignements personnels. Le panier est effacé au rechargement de la page.",
     "navigation": "Navigation de la boutique de démonstration",
     "tous": "Tous les produits",
     "categories": {
@@ -40,8 +40,71 @@
       "sac-en-toile-sar": {
         "nom": "Sac en toile SAR",
         "description": "Exemple d’un sac réutilisable en toile noire avec de longues anses et un motif SAR sur le devant. Explorez les trois vues puis essayez le panier simulé."
+      },
+      "insigne-enfants-bernache": {
+        "nom": "Autocollant insigne · Bernache",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-canard": {
+        "nom": "Autocollant insigne · Canard",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-castor": {
+        "nom": "Autocollant insigne · Castor",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-chat": {
+        "nom": "Autocollant insigne · Chat",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-chien": {
+        "nom": "Autocollant insigne · Chien",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-coyote": {
+        "nom": "Autocollant insigne · Coyote",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-ecureuil": {
+        "nom": "Autocollant insigne · Écureuil",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-lapin": {
+        "nom": "Autocollant insigne · Lapin",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-marmotte": {
+        "nom": "Autocollant insigne · Marmotte",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-mouette": {
+        "nom": "Autocollant insigne · Mouette",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-moufette": {
+        "nom": "Autocollant insigne · Moufette",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-opossum": {
+        "nom": "Autocollant insigne · Opossum",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-pigeon": {
+        "nom": "Autocollant insigne · Pigeon",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-raton": {
+        "nom": "Autocollant insigne · Raton laveur",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
+      },
+      "insigne-enfants-renard": {
+        "nom": "Autocollant insigne · Renard",
+        "description": "Découvrez cet autocollant de la collection « Autocollants insignes enfants » de Sauvetage Animal Rescue. Le visuel présenté est celui de la collection. Le prix sera annoncé ultérieurement."
       }
-    }
+    },
+    "collection": "Autocollants insignes enfants",
+    "prixAConfirmer": "Prix à confirmer",
+    "insigneAvis": "Collection SAR · Achat non disponible pour le moment."
   },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",
@@ -571,18 +634,18 @@
     "chiffreAnimaux": "animaux secourus",
     "chiffreEspeceGenerique": "animaux de l'espèce {espece}",
     "especesPluriel": {
-      "204": "ratons laveurs",
       "101": "chats",
-      "205": "moufettes",
-      "302": "bernaches",
-      "301": "canards",
-      "399": "oiseaux sauvages",
       "201": "écureuils",
-      "305": "goélands",
-      "309": "pigeons",
+      "204": "ratons laveurs",
+      "205": "moufettes",
       "206": "marmottes",
       "207": "lapins à queue blanche",
-      "212": "renards roux"
+      "212": "renards roux",
+      "301": "canards",
+      "302": "bernaches",
+      "305": "goélands",
+      "309": "pigeons",
+      "399": "oiseaux sauvages"
     },
     "rythmeTitre": "Les déplacements",
     "deplacementsDirectTitre": "En direct",

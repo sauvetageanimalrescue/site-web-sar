@@ -20,6 +20,8 @@ const animaux = 'bernache canard castor chat chien coyote ecureuil lapin marmott
       await page.locator('main a[href$="/produit/ensemble-15-insignes-enfants"]').click();
       await page.getByRole('heading', { level: 1, name: /15/ }).waitFor();
       assert.equal(await page.locator('main img').count(), 15);
+      assert.equal(await page.locator('main ul li').count(), 7);
+      assert.match(await page.locator('main ul').innerText(), /10 cm/);
       assert.match(await page.locator('main').innerText(), /98[,.]00/);
       assert.equal(await page.locator('main select').count(), 1);
       for (const image of await page.locator('main img').all()) {
@@ -30,6 +32,9 @@ const animaux = 'bernache canard castor chat chien coyote ecureuil lapin marmott
         const reponse = await page.goto(`${base}/${langue}/boutique/produit/insigne-enfants-${animal}`);
         assert.equal(reponse.status(), 200);
         await page.locator('main h1').waitFor();
+        assert.equal(await page.locator('main ul li').count(), 7);
+        assert.match(await page.locator('main ul').innerText(), /10 cm/);
+        assert.match(await page.locator('main ul').innerText(), /UV/);
         assert.match(await page.locator('main').innerText(), /8[,.]00/);
         assert.doesNotMatch(await page.locator('main').innerText(), /Prix à confirmer|Price to be confirmed|Precio por confirmar/);
         assert.equal(await page.locator('main select').count(), 1);

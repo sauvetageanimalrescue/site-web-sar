@@ -71,6 +71,13 @@ export function BoutiqueDemo({ route }: { route: string }) {
         <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
         <p className="text-2xl font-semibold">{prix(produit.prix)}</p>
         <p className="paragraphe">{t(`produits.${produit.id}.description`)}</p>
+        {produit.insigne && <div>
+          <h2 className="mb-3 text-lg font-semibold text-marine">{t("caracteristiquesTitre")}</h2>
+          <ul className="list-disc space-y-2 pl-5">
+            <li>{t(produit.ensemble ? "hauteurEnsemble" : "hauteurInsigne")}</li>
+            {(t.raw("caracteristiquesInsignes") as string[]).map(texte => <li key={texte}>{texte}</li>)}
+          </ul>
+        </div>}
         <p className="text-sm text-muted">{t(produit.insigne ? "insigneAvis" : "fictif")}</p>
         {produit.prix !== null && <>
         <label className="flex items-center gap-3">{t("quantite")}<select aria-label={t("quantite")} value={quantite} onChange={e => { setQuantite(Number(e.target.value)); setAjoute(false); }} className="rounded-md border border-border bg-white p-3">{[1,2,3,4,5].map(n => <option key={n} value={n}>{n}</option>)}</select></label>

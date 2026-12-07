@@ -47,68 +47,79 @@
       },
       "insigne-enfants-bernache": {
         "nom": "Badge sticker · Goose",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Goose” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-canard": {
         "nom": "Badge sticker · Duck",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Duck” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-castor": {
         "nom": "Badge sticker · Beaver",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Beaver” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-chat": {
         "nom": "Badge sticker · Cat",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Cat” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-chien": {
         "nom": "Badge sticker · Dog",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Dog” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-coyote": {
         "nom": "Badge sticker · Coyote",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Coyote” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-ecureuil": {
         "nom": "Badge sticker · Squirrel",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Squirrel” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-lapin": {
         "nom": "Badge sticker · Rabbit",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Rabbit” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-marmotte": {
         "nom": "Badge sticker · Groundhog",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Groundhog” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-mouette": {
         "nom": "Badge sticker · Gull",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Gull” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-moufette": {
         "nom": "Badge sticker · Skunk",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Skunk” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-opossum": {
         "nom": "Badge sticker · Opossum",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Opossum” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-pigeon": {
         "nom": "Badge sticker · Pigeon",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Pigeon” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-raton": {
         "nom": "Badge sticker · Raccoon",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Raccoon” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       },
       "insigne-enfants-renard": {
         "nom": "Badge sticker · Fox",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
+        "description": "The “Fox” design is part of Sauvetage Animal Rescue’s children’s badge sticker collection. A small badge to show your support for animal rescue."
       }
     },
     "collection": "Children’s badge stickers",
     "prixAConfirmer": "Price to be confirmed",
-    "insigneAvis": "SAR collection · Confirmed price · Simulated cart and checkout only."
+    "insigneAvis": "SAR collection · Confirmed price · Simulated cart and checkout only.",
+    "caracteristiquesTitre": "Features",
+    "hauteurInsigne": "10 cm tall.",
+    "hauteurEnsemble": "Each sticker is 10 cm tall, with one of each of the 15 designs.",
+    "caracteristiquesInsignes": [
+      "Die-cut to the shape of the badge.",
+      "Thick, durable vinyl with a protective film.",
+      "Resistant to scratches, water and outdoor weather, including rain, snow and wind.",
+      "UV protection helps reduce fading in sunlight.",
+      "Dishwasher safe.",
+      "Suitable for laptops, water bottles and other smooth surfaces."
+    ]
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",

@@ -29,6 +29,10 @@
     "simuler": "Terminer la simulation · Aucun paiement",
     "vider": "Vider le panier",
     "produits": {
+      "ensemble-15-insignes-enfants": {
+        "nom": "Ensemble de 15 autocollants insignes enfants",
+        "description": "Cet ensemble comprend un exemplaire de chacun des 15 modèles de la collection: bernache, canard, castor, chat, chien, coyote, écureuil, lapin, marmotte, mouette, moufette, opossum, pigeon, raton laveur et renard. Le prix sera annoncé ultérieurement."
+      },
       "autocollants-sar": {
         "nom": "Ensemble d’autocollants SAR",
         "description": "Exemple d’un ensemble d’autocollants noir et blanc aux couleurs de SAR. Visuel fictif pour tester la boutique; les véritables modèles seront présentés plus tard."

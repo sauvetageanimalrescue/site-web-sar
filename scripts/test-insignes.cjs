@@ -10,7 +10,16 @@ const animaux = 'bernache canard castor chat chien coyote ecureuil lapin marmott
     page.on('pageerror', e => erreurs.push(e.message));
     for (const langue of ['fr', 'en', 'es']) {
       await page.goto(`${base}/${langue}/boutique/categorie/autocollants`);
-      assert.equal(await page.locator('main h2').count(), 16);
+      assert.equal(await page.locator('main h2').count(), 17);
+      await page.locator('main a[href$="/produit/ensemble-15-insignes-enfants"]').click();
+      await page.getByRole('heading', { level: 1, name: /15/ }).waitFor();
+      assert.equal(await page.locator('main img').count(), 15);
+      assert.match(await page.locator('main').innerText(), /Prix à confirmer|Price to be confirmed|Precio por confirmar/);
+      assert.equal(await page.locator('main button, main select, main input').count(), 0);
+      for (const image of await page.locator('main img').all()) {
+        await image.scrollIntoViewIfNeeded();
+        await image.evaluate(i => i.decode());
+      }
       for (const animal of animaux) {
         const reponse = await page.goto(`${base}/${langue}/boutique/produit/insigne-enfants-${animal}`);
         assert.equal(reponse.status(), 200);
@@ -25,8 +34,11 @@ const animaux = 'bernache canard castor chat chien coyote ecureuil lapin marmott
       }
     }
     await page.setViewportSize({width:390,height:844});
-    await page.goto(`${base}/fr/boutique/produit/insigne-enfants-renard`);
-    await page.waitForFunction(() => document.querySelector('main img')?.complete);
+    await page.goto(`${base}/fr/boutique/produit/ensemble-15-insignes-enfants`);
+    for (const image of await page.locator('main img').all()) {
+      await image.scrollIntoViewIfNeeded();
+      await image.evaluate(i => i.decode());
+    }
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     await page.screenshot({path:'tmp/boutique-demo/insigne-mobile.png',fullPage:true});
     assert.deepEqual(erreurs, []);

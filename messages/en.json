@@ -29,6 +29,10 @@
     "simuler": "Finish simulation · No payment",
     "vider": "Empty cart",
     "produits": {
+      "ensemble-15-insignes-enfants": {
+        "nom": "Set of 15 children’s badge stickers",
+        "description": "This set includes one of each of the collection’s 15 designs: goose, duck, beaver, cat, dog, coyote, squirrel, rabbit, groundhog, gull, skunk, opossum, pigeon, raccoon and fox. Pricing will be announced later."
+      },
       "autocollants-sar": {
         "nom": "SAR sticker set",
         "description": "Sample black and white SAR sticker set. Fictional imagery to test the shop; actual designs will be presented later."

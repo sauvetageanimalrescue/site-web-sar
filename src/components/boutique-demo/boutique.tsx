@@ -5,12 +5,19 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
-import { CATEGORIES_DEMO, PRODUITS_DEMO } from "@/lib/boutique-demo";
+import { ANIMAUX_INSIGNES, CATEGORIES_DEMO, PRODUITS_DEMO } from "@/lib/boutique-demo";
 
 type Panier = Record<string, number>;
 const Contexte = createContext<{ panier: Panier; modifier: (id: string, quantite: number) => void; vider: () => void } | null>(null);
 const BOUTON = "inline-flex items-center justify-center rounded-md bg-ciel px-5 py-3 font-semibold text-white transition hover:bg-marine disabled:opacity-50";
 const LIEN = "rounded-md border border-border px-4 py-3 text-marine transition hover:bg-surface-2";
+
+function ApercuEnsemble({ compact = false }: { compact?: boolean }) {
+  const t = useTranslations("boutiqueDemo");
+  return <div className={compact ? "grid aspect-square grid-cols-5 grid-rows-3 gap-1 p-3" : "grid grid-cols-3 gap-3"}>
+    {ANIMAUX_INSIGNES.map(animal => <Image key={animal} src={`/images/boutique-demo/insignes/${animal}.png`} alt={t(`produits.insigne-enfants-${animal}.nom`)} width={300} height={400} className="h-full min-h-0 w-full object-contain" sizes={compact ? "(max-width: 640px) 20vw, 8vw" : "(max-width: 768px) 30vw, 16vw"} />)}
+  </div>;
+}
 
 export function ContexteBoutiqueDemo({ children }: { children: ReactNode }) {
   // État éphémère uniquement: aucune API, aucun stockage ni paiement.
@@ -55,10 +62,10 @@ export function BoutiqueDemo({ route }: { route: string }) {
     </nav>
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
-      <div>
+      {produit.ensemble ? <ApercuEnsemble /> : <div>
         <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={produit.prix === null ? titre : t("photo", { nom: titre, numero: vue + 1 })} width={800} height={800} priority className="aspect-square w-full rounded-lg object-contain" sizes="(max-width: 768px) 100vw, 50vw" />
         {produit.images.length > 1 && <div className="mt-3 flex gap-3">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={t("photo", { nom: titre, numero: i + 1 })} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={72} height={72} /></button>)}</div>}
-      </div>
+      </div>}
       <div className="space-y-5">
         <p className="text-sm font-semibold text-muted">{t(produit.prix === null ? "collection" : `categories.${produit.categorie}`)}</p>
         <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
@@ -91,7 +98,7 @@ export function BoutiqueDemo({ route }: { route: string }) {
       <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
-          <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+          {p.ensemble ? <ApercuEnsemble compact /> : <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />}
           <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.prix === null ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{t(p.prix === null ? "insigneAvis" : "fictif")}</p></div>
         </Link>)}
       </div>

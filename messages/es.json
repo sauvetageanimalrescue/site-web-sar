@@ -29,6 +29,10 @@
     "simuler": "Terminar simulación · Sin pago",
     "vider": "Vaciar carrito",
     "produits": {
+      "ensemble-15-insignes-enfants": {
+        "nom": "Conjunto de 15 pegatinas de insignias infantiles",
+        "description": "Este conjunto incluye un ejemplar de cada uno de los 15 diseños de la colección: ganso, pato, castor, gato, perro, coyote, ardilla, conejo, marmota, gaviota, mofeta, zarigüeya, paloma, mapache y zorro. El precio se anunciará más adelante."
+      },
       "autocollants-sar": {
         "nom": "Juego de pegatinas SAR",
         "description": "Ejemplo de pegatinas SAR en blanco y negro. Imágenes ficticias para probar la tienda; los diseños reales se presentarán más adelante."

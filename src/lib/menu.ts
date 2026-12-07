@@ -104,6 +104,8 @@ export const MENU: SectionMenu[] = [
     { cle: "boutiqueAutocollants", href: "/boutique/categorie/autocollants" },
     { cle: "boutiqueMaison", href: "/boutique/categorie/maison" },
     { cle: "boutiqueEpinglettes", href: "/boutique/categorie/epinglettes" },
+    { cle: "boutiqueVoiture", href: "/boutique/categorie/voiture" },
+    { cle: "boutiqueBureau", href: "/boutique/categorie/bureau" },
   ] }] : []),
 ];
 

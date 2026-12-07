@@ -37,7 +37,9 @@
       "chandails": "Camisetas",
       "sacs": "Bolsas",
       "maison": "Hogar",
-      "epinglettes": "Pines"
+      "epinglettes": "Pines",
+      "voiture": "Auto",
+      "bureau": "Oficina"
     },
     "panier": "Carrito de demostración",
     "panierNombre": "Carrito ({nombre})",
@@ -200,7 +202,8 @@
     },
     "achatIndisponible": "La compra aún no está disponible.",
     "collectionMalAimes": "Escouade Mal-Aimés",
-    "dimensionsMalAimes": "Altura de 120 mm (4,72 pulg), ancho de 96 mm (3,78 pulg)."
+    "dimensionsMalAimes": "Altura de 120 mm (4,72 pulg), ancho de 96 mm (3,78 pulg).",
+    "categorieVide": "Por el momento no hay productos en esta categoría."
   },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",
@@ -299,7 +302,9 @@
     "localisateurRefuges": "Localizador de refugios",
     "declarationPrimaute": "Declaración de primacía",
     "boutiqueMaison": "Hogar",
-    "boutiqueEpinglettes": "Pines"
+    "boutiqueEpinglettes": "Pines",
+    "boutiqueVoiture": "Auto",
+    "boutiqueBureau": "Oficina"
   },
   "loterie": {
     "surtitre": "Lotería",

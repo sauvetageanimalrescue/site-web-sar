@@ -37,7 +37,9 @@
       "chandails": "T-shirts",
       "sacs": "Bags",
       "maison": "Home",
-      "epinglettes": "Pins"
+      "epinglettes": "Pins",
+      "voiture": "Car",
+      "bureau": "Office"
     },
     "panier": "Demo cart",
     "panierNombre": "Cart ({nombre})",
@@ -200,7 +202,8 @@
     },
     "achatIndisponible": "Not available for purchase yet.",
     "collectionMalAimes": "Escouade Mal-Aimés",
-    "dimensionsMalAimes": "Height: 120 mm (4.72 in). Width: 96 mm (3.78 in)."
+    "dimensionsMalAimes": "Height: 120 mm (4.72 in). Width: 96 mm (3.78 in).",
+    "categorieVide": "There are no products in this category at the moment."
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",
@@ -299,7 +302,9 @@
     "localisateurRefuges": "Wildlife centre locator",
     "declarationPrimaute": "Declaration of Primacy",
     "boutiqueMaison": "Home",
-    "boutiqueEpinglettes": "Pins"
+    "boutiqueEpinglettes": "Pins",
+    "boutiqueVoiture": "Car",
+    "boutiqueBureau": "Office"
   },
   "loterie": {
     "surtitre": "Lottery",

@@ -37,7 +37,9 @@
       "chandails": "Chandails",
       "sacs": "Sacs",
       "maison": "Maison",
-      "epinglettes": "Épinglettes"
+      "epinglettes": "Épinglettes",
+      "voiture": "Voiture",
+      "bureau": "Bureau"
     },
     "panier": "Panier de démonstration",
     "panierNombre": "Panier ({nombre})",
@@ -200,7 +202,8 @@
     },
     "achatIndisponible": "Achat indisponible pour le moment.",
     "collectionMalAimes": "Escouade Mal-Aimés",
-    "dimensionsMalAimes": "Hauteur de 120 mm (4,72 po), largeur de 96 mm (3,78 po)."
+    "dimensionsMalAimes": "Hauteur de 120 mm (4,72 po), largeur de 96 mm (3,78 po).",
+    "categorieVide": "Aucun produit dans cette catégorie pour le moment."
   },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",
@@ -299,7 +302,9 @@
     "localisateurRefuges": "Localisateur de refuges",
     "declarationPrimaute": "Déclaration de primauté",
     "boutiqueMaison": "Maison",
-    "boutiqueEpinglettes": "Épinglettes"
+    "boutiqueEpinglettes": "Épinglettes",
+    "boutiqueVoiture": "Voiture",
+    "boutiqueBureau": "Bureau"
   },
   "loterie": {
     "surtitre": "Loterie",

@@ -62,6 +62,8 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
   const nombre = lignes.reduce((s, p) => s + panier[p.id], 0);
   const total = lignes.reduce((s, p) => s + panier[p.id] * p.prix, 0);
   const prix = (valeur: number | null) => valeur === null ? t("prixAConfirmer") : new Intl.NumberFormat(locale, { style: "currency", currency: "CAD", currencyDisplay: "code" }).format(valeur);
+  const produitsVisibles = PRODUITS_DEMO.filter(p => !categorie || p.categories.includes(categorie));
+  const categoriesProduit = (p: typeof PRODUITS_DEMO[number]) => p.categories.map(c => t(`categories.${c}`)).join(" · ");
   const caisse = route === "caisse";
   const commande = caisse || route === "panier";
   const titre = produit ? t(`produits.${produit.id}.nom`) : commande ? libelle(caisse ? "caisse" : "panier") : t(categorie ? `categories.${categorie}` : "tous");
@@ -99,7 +101,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
         {produit.images.length > 1 && <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`)} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><VisuelProduit fichier={f} alt="" sizes="(max-width: 640px) 25vw, 96px" /></button>)}</div>}
       </div>
       <div className="space-y-5">
-        <p className="text-sm font-semibold text-muted">{t(produit.malaimes ? "collectionMalAimes" : produit.insigne ? "collection" : `categories.${produit.categorie}`)}</p>
+        <p className="text-sm font-semibold text-muted">{produit.malaimes ? t("collectionMalAimes") : produit.insigne ? t("collection") : categoriesProduit(produit)}</p>
         <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
         <p className="text-2xl font-semibold">{prix(produit.prix)}</p>
         <p className="paragraphe">{t(`produits.${produit.id}.description`)}</p>
@@ -157,10 +159,11 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       </>}
     </div> : <>
       <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
+      {produitsVisibles.length === 0 && <p className="text-muted">{t("categorieVide")}</p>}
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
+        {produitsVisibles.map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
           <VisuelProduit fichier={p.images[0]} alt={t(`produits.${p.id}.nom`)} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
-          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.malaimes ? "collectionMalAimes" : p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : libelle("insigneAvis")}</p></div>
+          <div className="space-y-2 p-5"><p className="text-sm text-muted">{p.malaimes ? t("collectionMalAimes") : p.insigne ? t("collection") : categoriesProduit(p)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : libelle("insigneAvis")}</p></div>
         </Link>)}
       </div>
     </>}

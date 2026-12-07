@@ -2,7 +2,7 @@
   "boutiqueDemo": {
     "paiement": {
       "titre": "Boutique SAR",
-      "avertissement": "Commandez les autocollants insignes enfants. Prix en dollars canadiens, avant taxes. Expédition au Canada: 3 $ par commande. Les produits identifiés comme exemples ne sont pas en vente.",
+      "avertissement": "Commandez les autocollants insignes enfants. Prix en dollars canadiens, avant taxes. Expédition au Canada: 3 $ par commande.",
       "panier": "Votre panier",
       "caisse": "Votre commande",
       "total": "Sous-total avant taxes",
@@ -23,7 +23,8 @@
       "nonConfirmee": "Paiement non confirmé",
       "echecTexte": "Cette tentative de paiement n’a pas été confirmée. Consultez votre moyen de paiement avant de recommencer, ou contactez info@sar.quebec.",
       "actualiser": "Actualiser la confirmation",
-      "retour": "Retour à la boutique"
+      "retour": "Retour à la boutique",
+      "vide": "Votre panier est vide."
     },
     "expeditionCanada": "Expédition au Canada",
     "titre": "Boutique SAR · Démonstration",
@@ -145,7 +146,27 @@
       "Protection UV qui aide à limiter la décoloration au soleil.",
       "Va au lave-vaisselle.",
       "Convient aux ordinateurs portables, aux bouteilles d’eau et à d’autres surfaces lisses."
-    ]
+    ],
+    "modelesInclus": "Les 15 modèles inclus",
+    "apercuEnsemble": "Aperçu de l’ensemble",
+    "produitsApparentes": "Produits apparentés",
+    "animaux": {
+      "bernache": "Bernache",
+      "canard": "Canard",
+      "castor": "Castor",
+      "chat": "Chat",
+      "chien": "Chien",
+      "coyote": "Coyote",
+      "ecureuil": "Écureuil",
+      "lapin": "Lapin",
+      "marmotte": "Marmotte",
+      "mouette": "Mouette",
+      "moufette": "Moufette",
+      "opossum": "Opossum",
+      "pigeon": "Pigeon",
+      "raton": "Raton laveur",
+      "renard": "Renard"
+    }
   },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",

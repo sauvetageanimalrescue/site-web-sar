@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CATEGORIES_DEMO, PRODUITS_DEMO } from "@/lib/boutique-demo";
 import { BoutiqueDemo } from "@/components/boutique-demo/boutique";
@@ -10,6 +10,7 @@ export default async function PageBoutique({ params }: Parametres) {
   const { locale, chemin = [] } = await params;
   setRequestLocale(locale);
   const route = chemin.join("/");
+  if (route === "categorie/chandails" || route === "categorie/sacs") redirect(`/${locale}/boutique`);
   const routes = ["", "panier", "caisse", ...CATEGORIES_DEMO.map(c => `categorie/${c}`), ...PRODUITS_DEMO.map(p => `produit/${p.id}`)];
   if (!routes.includes(route)) notFound();
   return <BoutiqueDemo key={route} route={route} mode={modeBoutique()} />;

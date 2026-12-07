@@ -2,7 +2,7 @@
   "boutiqueDemo": {
     "paiement": {
       "titre": "SAR Shop",
-      "avertissement": "Order children’s badge stickers. Prices in Canadian dollars, before tax. Shipping within Canada: $3 per order. Products marked as examples are not for sale.",
+      "avertissement": "Order the kids’ badge stickers. Prices are in Canadian dollars, before taxes. Shipping within Canada: $3 per order.",
       "panier": "Your cart",
       "caisse": "Your order",
       "total": "Subtotal before tax",
@@ -23,7 +23,8 @@
       "nonConfirmee": "Payment not confirmed",
       "echecTexte": "This payment attempt was not confirmed. Check your payment method before trying again, or contact info@sar.quebec.",
       "actualiser": "Refresh confirmation",
-      "retour": "Back to the shop"
+      "retour": "Back to the shop",
+      "vide": "Your cart is empty."
     },
     "expeditionCanada": "Shipping within Canada",
     "titre": "SAR Shop · Demo",
@@ -145,7 +146,27 @@
       "UV protection helps reduce fading in sunlight.",
       "Dishwasher safe.",
       "Suitable for laptops, water bottles and other smooth surfaces."
-    ]
+    ],
+    "modelesInclus": "The 15 included designs",
+    "apercuEnsemble": "Bundle overview",
+    "produitsApparentes": "Related products",
+    "animaux": {
+      "bernache": "Goose",
+      "canard": "Duck",
+      "castor": "Beaver",
+      "chat": "Cat",
+      "chien": "Dog",
+      "coyote": "Coyote",
+      "ecureuil": "Squirrel",
+      "lapin": "Rabbit",
+      "marmotte": "Groundhog",
+      "mouette": "Gull",
+      "moufette": "Skunk",
+      "opossum": "Opossum",
+      "pigeon": "Pigeon",
+      "raton": "Raccoon",
+      "renard": "Fox"
+    }
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",

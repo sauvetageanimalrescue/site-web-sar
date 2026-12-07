@@ -2,7 +2,7 @@
   "boutiqueDemo": {
     "paiement": {
       "titre": "Tienda SAR",
-      "avertissement": "Compra pegatinas de insignias infantiles. Precios en dólares canadienses, antes de impuestos. Envío dentro de Canadá: 3 $ por pedido. Los productos marcados como ejemplos no están a la venta.",
+      "avertissement": "Pide las pegatinas de insignias infantiles. Precios en dólares canadienses, antes de impuestos. Envío dentro de Canadá: 3 $ por pedido.",
       "panier": "Tu carrito",
       "caisse": "Tu pedido",
       "total": "Subtotal antes de impuestos",
@@ -23,7 +23,8 @@
       "nonConfirmee": "Pago no confirmado",
       "echecTexte": "Este intento de pago no se ha confirmado. Revisa tu medio de pago antes de volver a intentarlo, o contacta con info@sar.quebec.",
       "actualiser": "Actualizar confirmación",
-      "retour": "Volver a la tienda"
+      "retour": "Volver a la tienda",
+      "vide": "Tu carrito está vacío."
     },
     "expeditionCanada": "Envío dentro de Canadá",
     "titre": "Tienda SAR · Demostración",
@@ -145,7 +146,27 @@
       "La protección UV ayuda a reducir la decoloración causada por el sol.",
       "Apta para lavavajillas.",
       "Adecuada para ordenadores portátiles, botellas de agua y otras superficies lisas."
-    ]
+    ],
+    "modelesInclus": "Los 15 diseños incluidos",
+    "apercuEnsemble": "Vista del conjunto",
+    "produitsApparentes": "Productos relacionados",
+    "animaux": {
+      "bernache": "Ganso",
+      "canard": "Pato",
+      "castor": "Castor",
+      "chat": "Gato",
+      "chien": "Perro",
+      "coyote": "Coyote",
+      "ecureuil": "Ardilla",
+      "lapin": "Conejo",
+      "marmotte": "Marmota",
+      "mouette": "Gaviota",
+      "moufette": "Mofeta",
+      "opossum": "Zarigüeya",
+      "pigeon": "Paloma",
+      "raton": "Mapache",
+      "renard": "Zorro"
+    }
   },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",

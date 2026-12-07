@@ -5,20 +5,13 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
-import { ANIMAUX_INSIGNES, CATEGORIES_DEMO, PRODUITS_DEMO } from "@/lib/boutique-demo";
+import { ANIMAUX_INSIGNES, CATEGORIES_DEMO, PRODUITS_DEMO, produitsApparentes } from "@/lib/boutique-demo";
 
 type Panier = Record<string, number>;
 const Contexte = createContext<{ panier: Panier; charge: boolean; modifier: (id: string, quantite: number) => void; vider: () => void } | null>(null);
 const FORMAT_BOUTON = "inline-flex min-h-11 sm:min-h-9 items-center justify-center rounded-md border px-2.5 py-1.5 text-sm leading-5 font-semibold text-center transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ciel";
 const BOUTON = `${FORMAT_BOUTON} border-transparent bg-ciel text-white hover:bg-marine disabled:opacity-50`;
 const LIEN = `${FORMAT_BOUTON} border-border text-marine hover:bg-surface-2`;
-
-function ApercuEnsemble({ compact = false }: { compact?: boolean }) {
-  const t = useTranslations("boutiqueDemo");
-  return <div className={compact ? "grid aspect-square grid-cols-5 grid-rows-3 gap-1 p-3" : "grid grid-cols-3 gap-3"}>
-    {ANIMAUX_INSIGNES.map(animal => <Image key={animal} src={`/images/boutique-demo/insignes/${animal}.png`} alt={t(`produits.insigne-enfants-${animal}.nom`)} width={300} height={400} className="h-full min-h-0 w-full object-contain" sizes={compact ? "(max-width: 640px) 20vw, 8vw" : "(max-width: 768px) 30vw, 16vw"} />)}
-  </div>;
-}
 
 export function ContexteBoutiqueDemo({ children, persister = false }: { children: ReactNode; persister?: boolean }) {
   // La caisse conserve le panier dans cet onglet, sans données personnelles.
@@ -106,15 +99,19 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
     {commande && mode === "test" && <p className="mb-4 font-bold">{t("paiement.modeTest")}</p>}
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
-      {produit.ensemble ? <ApercuEnsemble /> : <div>
-        <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={produit.insigne ? titre : t("photo", { nom: titre, numero: vue + 1 })} width={800} height={800} priority className="aspect-square w-full rounded-lg object-contain" sizes="(max-width: 768px) 100vw, 50vw" />
-        {produit.images.length > 1 && <div className="mt-3 flex gap-3">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={t("photo", { nom: titre, numero: i + 1 })} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={72} height={72} /></button>)}</div>}
-      </div>}
+      <div>
+        <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={produit.ensemble && vue > 0 ? t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[vue - 1]}.nom`) : titre} width={800} height={800} priority className="aspect-square w-full rounded-lg object-contain" sizes="(max-width: 768px) 100vw, 50vw" />
+        {produit.images.length > 1 && <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`)} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={96} height={96} className="aspect-square w-full object-contain" /></button>)}</div>}
+      </div>
       <div className="space-y-5">
         <p className="text-sm font-semibold text-muted">{t(produit.insigne ? "collection" : `categories.${produit.categorie}`)}</p>
         <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
         <p className="text-2xl font-semibold">{prix(produit.prix)}</p>
         <p className="paragraphe">{t(`produits.${produit.id}.description`)}</p>
+        {produit.ensemble && <div>
+          <h2 className="mb-3 text-lg font-semibold text-marine">{t("modelesInclus")}</h2>
+          <ul className="list-disc space-y-1 pl-5">{ANIMAUX_INSIGNES.map(animal => <li key={animal}><Link href={`/boutique/produit/insigne-enfants-${animal}`} className="text-ciel underline">{t(`animaux.${animal}`)}</Link></li>)}</ul>
+        </div>}
         {produit.insigne && <div>
           <h2 className="mb-3 text-lg font-semibold text-marine">{t("caracteristiquesTitre")}</h2>
           <ul className="list-disc space-y-2 pl-5">
@@ -134,9 +131,9 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
     </div> : commande ? <div className="max-w-2xl">
       <h1 className="mb-6 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine">{titre}</h1>
       {termine ? <div role="status" className="space-y-4"><h2 className="text-xl font-semibold">{t("termine")}</h2><p className="paragraphe">{t("aucuneCommande")}</p><Link href="/boutique" className={BOUTON}>{t("continuer")}</Link></div> : <>
-        {!lignes.length ? <p>{t("vide")}</p> : <>
+        {!lignes.length ? <p>{libelle("vide")}</p> : <>
           <ul className="divide-y divide-border">{lignes.map(p => <li key={p.id} className="flex flex-wrap items-center justify-between gap-4 py-5">
-            <div><Link href={`/boutique/produit/${p.id}`} className="font-semibold text-marine underline">{t(`produits.${p.id}.nom`)}</Link><p className="mt-1">{panier[p.id]} × {prix(p.prix)} = {prix(panier[p.id] * p.prix)}</p></div>
+            <div className="flex min-w-0 items-center gap-3"><Image src={`/images/boutique-demo/${p.images[0]}`} alt="" width={48} height={56} sizes="48px" loading="eager" className="h-14 w-12 shrink-0 rounded object-contain" /><div className="min-w-0"><Link href={`/boutique/produit/${p.id}`} className="font-semibold text-marine underline">{t(`produits.${p.id}.nom`)}</Link><p className="mt-1">{panier[p.id]} × {prix(p.prix)} = {prix(panier[p.id] * p.prix)}</p></div></div>
             {!caisse && <div className="flex items-center gap-3"><label className="text-sm">{t("quantite")}<input aria-label={t("quantiteProduit", { nom: t(`produits.${p.id}.nom`) })} type="number" min={0} max={99} value={panier[p.id]} onChange={e => modifier(p.id, Number(e.target.value))} className="ml-2 w-20 rounded-md border border-border p-2" /></label><button type="button" className="text-sm text-ciel underline" onClick={() => modifier(p.id, 0)}>{t("retirer")}</button></div>}
           </li>)}</ul>
           <p className="my-6 text-xl font-semibold">{libelle("total")}: {prix(total)}</p>
@@ -160,11 +157,18 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
-          {p.ensemble ? <ApercuEnsemble compact /> : <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />}
+          <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
           <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.insigne ? libelle("insigneAvis") : t("fictif")}</p></div>
         </Link>)}
       </div>
     </>}
+    {produit && <section aria-labelledby="produits-apparentes" className="mt-12 border-t border-border pt-8">
+      <h2 id="produits-apparentes" className="mb-6 text-xl font-semibold text-marine">{t("produitsApparentes")}</h2>
+      <div className="grid gap-4 sm:grid-cols-3">{produitsApparentes(produit.id).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="flex items-center gap-4 rounded-lg border border-border bg-white p-3 hover:border-ciel sm:block">
+        <Image src={`/images/boutique-demo/${p.images[0]}`} alt="" width={240} height={240} className="h-24 w-20 shrink-0 object-contain sm:h-44 sm:w-full" sizes="(max-width: 640px) 80px, 240px" />
+        <div className="space-y-1 sm:mt-3"><h3 className="font-semibold text-marine">{t(`produits.${p.id}.nom`)}</h3><p>{prix(p.prix)}</p></div>
+      </Link>)}</div>
+    </section>}
   </Section>;
 }
 

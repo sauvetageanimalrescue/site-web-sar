@@ -163,7 +163,7 @@ export const PAGES_EN: CataloguePages = {
       {
         titre: "What the partnership includes",
         liste: [
-          "An 11 by 17 inch certificate, numbered and renewed each year",
+          "A 279.4 × 431.8 mm (11 × 17 in) certificate, numbered and renewed each year",
           "An official handover captured in photo and video",
           "A live broadcast on our channels during the handover",
           "Dedicated posts on Facebook, Instagram and TikTok",

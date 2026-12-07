@@ -163,7 +163,7 @@ export const PAGES_ES: CataloguePages = {
       {
         titre: "Lo que incluye la asociación",
         liste: [
-          "Un certificado de 11 por 17 pulgadas, numerado y renovado cada año",
+          "Un certificado de 279,4 × 431,8 mm (11 × 17 pulg), numerado y renovado cada año",
           "Una entrega oficial captada en foto y vídeo",
           "Una emisión en directo en nuestras redes durante la entrega",
           "Publicaciones dedicadas en Facebook, Instagram y TikTok",

@@ -1,7 +1,7 @@
 {
   "boutiqueDemo": {
     "titre": "Tienda SAR · Demostración",
-    "avertissement": "Prueba pública temporal. Descubre las insignias infantiles reales, con precios por confirmar, y los productos de ejemplo con precios ficticios. Sin compras, pagos, entregas ni recopilación de datos personales. Al recargar la página se vacía el carrito.",
+    "avertissement": "Prueba pública temporal. Los precios de la colección de insignias infantiles están confirmados. Los demás productos de ejemplo y sus precios son ficticios. El carrito y el pago siguen siendo simulados: sin compras, pagos, entregas ni recopilación de datos personales. Al recargar la página se vacía el carrito.",
     "navigation": "Navegación de la tienda de demostración",
     "tous": "Todos los productos",
     "categories": {
@@ -31,7 +31,7 @@
     "produits": {
       "ensemble-15-insignes-enfants": {
         "nom": "Conjunto de 15 pegatinas de insignias infantiles",
-        "description": "Este conjunto incluye un ejemplar de cada uno de los 15 diseños de la colección: ganso, pato, castor, gato, perro, coyote, ardilla, conejo, marmota, gaviota, mofeta, zarigüeya, paloma, mapache y zorro. El precio se anunciará más adelante."
+        "description": "Este conjunto incluye un ejemplar de cada uno de los 15 diseños de la colección: ganso, pato, castor, gato, perro, coyote, ardilla, conejo, marmota, gaviota, mofeta, zarigüeya, paloma, mapache y zorro."
       },
       "autocollants-sar": {
         "nom": "Juego de pegatinas SAR",
@@ -47,68 +47,68 @@
       },
       "insigne-enfants-bernache": {
         "nom": "Pegatina de insignia · Ganso",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-canard": {
         "nom": "Pegatina de insignia · Pato",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-castor": {
         "nom": "Pegatina de insignia · Castor",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-chat": {
         "nom": "Pegatina de insignia · Gato",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-chien": {
         "nom": "Pegatina de insignia · Perro",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-coyote": {
         "nom": "Pegatina de insignia · Coyote",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-ecureuil": {
         "nom": "Pegatina de insignia · Ardilla",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-lapin": {
         "nom": "Pegatina de insignia · Conejo",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-marmotte": {
         "nom": "Pegatina de insignia · Marmota",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-mouette": {
         "nom": "Pegatina de insignia · Gaviota",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-moufette": {
         "nom": "Pegatina de insignia · Mofeta",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-opossum": {
         "nom": "Pegatina de insignia · Zarigüeya",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-pigeon": {
         "nom": "Pegatina de insignia · Paloma",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-raton": {
         "nom": "Pegatina de insignia · Mapache",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       },
       "insigne-enfants-renard": {
         "nom": "Pegatina de insignia · Zorro",
-        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección. El precio se anunciará más adelante."
+        "description": "Descubre esta pegatina de la colección de insignias infantiles de Sauvetage Animal Rescue. La imagen muestra el diseño real de la colección."
       }
     },
     "collection": "Pegatinas de insignias infantiles",
     "prixAConfirmer": "Precio por confirmar",
-    "insigneAvis": "Colección SAR · Compra aún no disponible."
+    "insigneAvis": "Colección SAR · Precio confirmado · Solo carrito y pago simulados."
   },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",

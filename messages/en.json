@@ -1,7 +1,7 @@
 {
   "boutiqueDemo": {
     "titre": "SAR Shop · Demo",
-    "avertissement": "Temporary public test. Explore the actual children’s badges, with prices to be confirmed, and example products with fictional prices. No purchases, payments, deliveries or personal data collection. Reloading the page clears the cart.",
+    "avertissement": "Temporary public test. Prices for the children’s badge collection are confirmed. Other example products and their prices are fictional. Cart and checkout remain simulated: no purchases, payments, deliveries or personal data collection. Reloading the page clears the cart.",
     "navigation": "Demo shop navigation",
     "tous": "All products",
     "categories": {
@@ -31,7 +31,7 @@
     "produits": {
       "ensemble-15-insignes-enfants": {
         "nom": "Set of 15 children’s badge stickers",
-        "description": "This set includes one of each of the collection’s 15 designs: goose, duck, beaver, cat, dog, coyote, squirrel, rabbit, groundhog, gull, skunk, opossum, pigeon, raccoon and fox. Pricing will be announced later."
+        "description": "This set includes one of each of the collection’s 15 designs: goose, duck, beaver, cat, dog, coyote, squirrel, rabbit, groundhog, gull, skunk, opossum, pigeon, raccoon and fox."
       },
       "autocollants-sar": {
         "nom": "SAR sticker set",
@@ -47,68 +47,68 @@
       },
       "insigne-enfants-bernache": {
         "nom": "Badge sticker · Goose",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-canard": {
         "nom": "Badge sticker · Duck",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-castor": {
         "nom": "Badge sticker · Beaver",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-chat": {
         "nom": "Badge sticker · Cat",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-chien": {
         "nom": "Badge sticker · Dog",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-coyote": {
         "nom": "Badge sticker · Coyote",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-ecureuil": {
         "nom": "Badge sticker · Squirrel",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-lapin": {
         "nom": "Badge sticker · Rabbit",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-marmotte": {
         "nom": "Badge sticker · Groundhog",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-mouette": {
         "nom": "Badge sticker · Gull",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-moufette": {
         "nom": "Badge sticker · Skunk",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-opossum": {
         "nom": "Badge sticker · Opossum",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-pigeon": {
         "nom": "Badge sticker · Pigeon",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-raton": {
         "nom": "Badge sticker · Raccoon",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       },
       "insigne-enfants-renard": {
         "nom": "Badge sticker · Fox",
-        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design. Pricing will be announced later."
+        "description": "Discover this sticker from Sauvetage Animal Rescue’s children’s badge sticker collection. The image shown is the actual collection design."
       }
     },
     "collection": "Children’s badge stickers",
     "prixAConfirmer": "Price to be confirmed",
-    "insigneAvis": "SAR collection · Not available for purchase yet."
+    "insigneAvis": "SAR collection · Confirmed price · Simulated cart and checkout only."
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",

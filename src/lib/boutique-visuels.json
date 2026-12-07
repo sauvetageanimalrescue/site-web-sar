@@ -33,7 +33,7 @@
     }
   },
   "autocollant-insigne-officiel-sar.png": {
-    "source": "autocollant-insigne-officiel-sar.png",
+    "source": "visuels/insignes-jaune/officiel.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -44,7 +44,7 @@
     }
   },
   "insignes/bernache.png": {
-    "source": "insignes/bernache.png",
+    "source": "visuels/insignes-jaune/bernache.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -55,7 +55,7 @@
     }
   },
   "insignes/canard.png": {
-    "source": "insignes/canard.png",
+    "source": "visuels/insignes-jaune/canard.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -66,7 +66,7 @@
     }
   },
   "insignes/castor.png": {
-    "source": "insignes/castor.png",
+    "source": "visuels/insignes-jaune/castor.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -77,7 +77,7 @@
     }
   },
   "insignes/chat.png": {
-    "source": "insignes/chat.png",
+    "source": "visuels/insignes-jaune/chat.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -88,7 +88,7 @@
     }
   },
   "insignes/chien.png": {
-    "source": "insignes/chien.png",
+    "source": "visuels/insignes-jaune/chien.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -99,7 +99,7 @@
     }
   },
   "insignes/coyote.png": {
-    "source": "insignes/coyote.png",
+    "source": "visuels/insignes-jaune/coyote.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -110,7 +110,7 @@
     }
   },
   "insignes/ecureuil.png": {
-    "source": "insignes/ecureuil.png",
+    "source": "visuels/insignes-jaune/ecureuil.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -121,7 +121,7 @@
     }
   },
   "insignes/lapin.png": {
-    "source": "insignes/lapin.png",
+    "source": "visuels/insignes-jaune/lapin.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -132,7 +132,7 @@
     }
   },
   "insignes/marmotte.png": {
-    "source": "insignes/marmotte.png",
+    "source": "visuels/insignes-jaune/marmotte.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -143,7 +143,7 @@
     }
   },
   "insignes/mouette.png": {
-    "source": "insignes/mouette.png",
+    "source": "visuels/insignes-jaune/mouette.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -154,7 +154,7 @@
     }
   },
   "insignes/moufette.png": {
-    "source": "insignes/moufette.png",
+    "source": "visuels/insignes-jaune/moufette.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -165,7 +165,7 @@
     }
   },
   "insignes/opossum.png": {
-    "source": "insignes/opossum.png",
+    "source": "visuels/insignes-jaune/opossum.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -176,7 +176,7 @@
     }
   },
   "insignes/pigeon.png": {
-    "source": "insignes/pigeon.png",
+    "source": "visuels/insignes-jaune/pigeon.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -187,7 +187,7 @@
     }
   },
   "insignes/raton.png": {
-    "source": "insignes/raton.png",
+    "source": "visuels/insignes-jaune/raton.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {
@@ -198,7 +198,7 @@
     }
   },
   "insignes/renard.png": {
-    "source": "insignes/renard.png",
+    "source": "visuels/insignes-jaune/renard.png",
     "largeur": 2550,
     "hauteur": 3300,
     "style": {

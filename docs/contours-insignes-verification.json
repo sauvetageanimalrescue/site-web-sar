@@ -1,0 +1,178 @@
+[
+  {
+    "source": "insignes/bernache.png",
+    "destination": "visuels/insignes-jaune/bernache.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "98f8203343c3d0d4edc00cc88351cc2e9f531f17ac4fc0f4082330ff747a8325",
+    "deriveSha256": "5c38676b76afcfa679d73ea650b3ada199ab9190da5eff2b1381ec44d045ca46"
+  },
+  {
+    "source": "insignes/canard.png",
+    "destination": "visuels/insignes-jaune/canard.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "f7173d6bcdb937a0dd374c67f8330990c2bedcc49a3486240f8900f6dabdd746",
+    "deriveSha256": "32812466beed4538b61bb86dea16c9c65a556cc20845dfe74af489ca20f87468"
+  },
+  {
+    "source": "insignes/castor.png",
+    "destination": "visuels/insignes-jaune/castor.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "90383e64ba26d217c038485cad1e60e2953b1dc585fb5dfc108f175f664b7aed",
+    "deriveSha256": "c0fe0fcd92b371b4b5424029a06a2fb1aaebe89be5f02f08467269b22beed056"
+  },
+  {
+    "source": "insignes/chat.png",
+    "destination": "visuels/insignes-jaune/chat.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "ecfece8b474f62f8c9670e637d8dea37a22d8288de4a1ecab85060d993962bb7",
+    "deriveSha256": "25058b7b64c333979b0fda8d5e96c314c9718aa2ce7faaebe723cd3525b532db"
+  },
+  {
+    "source": "insignes/chien.png",
+    "destination": "visuels/insignes-jaune/chien.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "76a253ad2af9ab573eb91b3481f5c9e7d6907f4f06a931dc44b1fb9404fb762b",
+    "deriveSha256": "e87fff48192a390a6f8e98efe5ec929c083f5f556675239cf92de40df6987320"
+  },
+  {
+    "source": "insignes/coyote.png",
+    "destination": "visuels/insignes-jaune/coyote.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "c4a14cb16f7c0e897c6760b53a977a4eaa9f105adf7d04539a9ca0db317c38f7",
+    "deriveSha256": "16cb591d829721046e96c84ce836c943622d115549263353402aaeb1fd486a62"
+  },
+  {
+    "source": "insignes/ecureuil.png",
+    "destination": "visuels/insignes-jaune/ecureuil.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "851ebc6526d1058a8b797440d59e6beefddf5e37744295e4eaa47ab2f4a9e559",
+    "deriveSha256": "b0e6fde8f47b76826754a64f400c2d7fc18c6c84165896c965cd9e039bdf3f32"
+  },
+  {
+    "source": "insignes/lapin.png",
+    "destination": "visuels/insignes-jaune/lapin.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "3b457856ae0f0cf0ae08a60d7139cef1ba22fdca9eab08f6b53dafc0bdeb6512",
+    "deriveSha256": "a65601a1156f7fa10f15eae1ec5dd27ee7555e91a7148cb322239bb3af442549"
+  },
+  {
+    "source": "insignes/marmotte.png",
+    "destination": "visuels/insignes-jaune/marmotte.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "ddc9d566cd3f0a3e6e3b898977418de13093a9e47a6041bcf13229d578182de8",
+    "deriveSha256": "451ab257fba553bbb79676c0bdac08b73b8e8b4bb24d9c5fdbc0996f4d9e0e8f"
+  },
+  {
+    "source": "insignes/mouette.png",
+    "destination": "visuels/insignes-jaune/mouette.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "b408993530339819bc6ac334f4444713f2ab775990821291bd750db7f96749bf",
+    "deriveSha256": "35fc21947204fafd07a8fccfa70dab75386a0c02d13c3f26d96f4f51c9a1b2ff"
+  },
+  {
+    "source": "insignes/moufette.png",
+    "destination": "visuels/insignes-jaune/moufette.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "68e3d76e412c50c49970d4585c661219c963ebf1e736e5dfcf641d6e526a0b76",
+    "deriveSha256": "73fcae90e8ba9a484f4a5de79168f681615b7effc3849006285081cd382066f2"
+  },
+  {
+    "source": "insignes/opossum.png",
+    "destination": "visuels/insignes-jaune/opossum.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "aa00bc199b701592e169b3ec61b2346e5181a5e28a298280a32d8c4f715d0cc2",
+    "deriveSha256": "6df53c6974d91cbdc44a56b364c233fce49dca486bf589be8d3872c6a96b446d"
+  },
+  {
+    "source": "insignes/pigeon.png",
+    "destination": "visuels/insignes-jaune/pigeon.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "9c986901ab56ca6cfefe3f5ef13c815ce62c74b51b8844cd6b18421107ac2645",
+    "deriveSha256": "3af288fbb4c6f5d7853452ac80e7e9514153e53fd03da5a6c0a0999cfba2e856"
+  },
+  {
+    "source": "insignes/raton.png",
+    "destination": "visuels/insignes-jaune/raton.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "60d2d402db4132a863188caaa97cbdd25cf6b51d648abecd34807e51e2c65b26",
+    "deriveSha256": "e55d54356fc1ba12276f8f888dd6d45411c3a85187683e8bb19deb2d9db79b37"
+  },
+  {
+    "source": "insignes/renard.png",
+    "destination": "visuels/insignes-jaune/renard.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 842132,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "5300d79e5f0020c1cc0b14b4642ec7bf0276994c89c74f40b49a8df49c54cfa7",
+    "deriveSha256": "749f54fc5c9fe8ba3419739431a0e74a3f6acbfdbee0ff3a03462654ead3e23e"
+  },
+  {
+    "source": "autocollant-insigne-officiel-sar.png",
+    "destination": "visuels/insignes-jaune/officiel.png",
+    "ancien": "#BEA411",
+    "nouveau": "#E4BE12",
+    "pixelsModifies": 850134,
+    "pixelsHorsSelectionModifies": 0,
+    "alphaModifie": 0,
+    "originalSha256": "aed252fecbd43153f297579c8aa6e5f1cbc9f92254f017f6ab14921fd1ce536f",
+    "deriveSha256": "940c54f5950fd7006c548374648ba5b949fefe64dbd210425cb51613b0e3cf59"
+  }
+]

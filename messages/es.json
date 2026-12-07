@@ -1029,5 +1029,20 @@
   },
   "documentEditorial": {
     "telecharger": "Descargar el PDF (francés)"
+  },
+  "boutiqueCourriels": {
+    "confirmation": "Confirmación de tu pedido",
+    "preparation": "Pedido por preparar",
+    "priseEnCharge": "¡Gracias por tu compra! Tu pago está confirmado y hemos recibido tu pedido para su envío.",
+    "commandePayee": "Se ha pagado un pedido que debe prepararse para su envío.",
+    "numero": "Número de pedido",
+    "article": "Artículo",
+    "quantite": "Cantidad",
+    "montant": "Importe",
+    "sousTotal": "Subtotal",
+    "expedition": "Envío dentro de Canadá",
+    "taxes": "Impuestos",
+    "total": "Total pagado",
+    "adresse": "Dirección de envío"
   }
 }

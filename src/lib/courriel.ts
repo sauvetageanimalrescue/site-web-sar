@@ -56,10 +56,12 @@ export function gabaritCourriel({
   titre,
   corps,
   action,
+  pied,
 }: {
   titre: string;
   corps: string;
   action?: { libelle: string; href: string };
+  pied?: string;
 }) {
   return `<!doctype html>
 <html>
@@ -85,8 +87,8 @@ export function gabaritCourriel({
           </tr>
           <tr>
             <td style="padding:16px 24px;background:#f4f6f8;color:#5a6b78;font-size:12px;line-height:1.6;">
-              Sauvetage Animal Rescue &bull; 2180, rue Sainte-Catherine Ouest, Montréal (Québec) H3H 1M7<br>
-              Ligne de signalement 514-773-3911 &bull; <a href="https://sar.quebec" style="color:#2e86c1;">sar.quebec</a>
+              ${pied ?? `Sauvetage Animal Rescue &bull; 2180, rue Sainte-Catherine Ouest, Montréal (Québec) H3H 1M7<br>
+              Ligne de signalement 514-773-3911 &bull; <a href="https://sar.quebec" style="color:#2e86c1;">sar.quebec</a>`}
             </td>
           </tr>
         </table>

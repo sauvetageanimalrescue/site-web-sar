@@ -1029,5 +1029,20 @@
   },
   "documentEditorial": {
     "telecharger": "Télécharger le PDF"
+  },
+  "boutiqueCourriels": {
+    "confirmation": "Confirmation de votre commande",
+    "preparation": "Commande à préparer",
+    "priseEnCharge": "Merci pour votre achat! Votre paiement est confirmé et votre commande est prise en charge pour expédition.",
+    "commandePayee": "Une commande a été payée et doit être préparée pour expédition.",
+    "numero": "Numéro de commande",
+    "article": "Article",
+    "quantite": "Quantité",
+    "montant": "Montant",
+    "sousTotal": "Sous-total",
+    "expedition": "Frais d’expédition au Canada",
+    "taxes": "Taxes",
+    "total": "Total payé",
+    "adresse": "Adresse d’expédition"
   }
 }

@@ -1029,5 +1029,20 @@
   },
   "documentEditorial": {
     "telecharger": "Download the PDF (French)"
+  },
+  "boutiqueCourriels": {
+    "confirmation": "Your order confirmation",
+    "preparation": "Order to prepare",
+    "priseEnCharge": "Thank you for your purchase! Your payment is confirmed and your order has been received for shipping.",
+    "commandePayee": "An order has been paid and needs to be prepared for shipping.",
+    "numero": "Order number",
+    "article": "Item",
+    "quantite": "Quantity",
+    "montant": "Amount",
+    "sousTotal": "Subtotal",
+    "expedition": "Shipping within Canada",
+    "taxes": "Taxes",
+    "total": "Total paid",
+    "adresse": "Shipping address"
   }
 }

@@ -2,6 +2,7 @@ import "server-only";
 import type Stripe from "stripe-boutique";
 import { configurationBoutique } from "./boutique-configuration";
 import { creerClientAdmin } from "./supabase/admin";
+import { envoyerAvisCommandeBoutique } from "./boutique-courriels";
 
 export async function confirmerCommandeBoutique(sessionId: string) {
   const { stripe, mode } = configurationBoutique();
@@ -12,7 +13,10 @@ export async function confirmerCommandeBoutique(sessionId: string) {
   const db = creerClientAdmin();
   const { data: commande, error } = await db.from("commandes_boutique").select("*").eq("id", session.metadata.commande_id).eq("mode", mode).single();
   if (error || !commande || commande.stripe_session_id !== session.id) throw new Error("commande_incompatible");
-  if (commande.statut === "payee") return;
+  if (commande.statut === "payee") {
+    await envoyerAvisCommandeBoutique(commande.id);
+    return;
+  }
   const adresse = session.collected_information?.shipping_details;
   const taxes = session.total_details?.amount_tax;
   const lignes = await stripe.checkout.sessions.listLineItems(sessionId, { limit: 100, expand: ["data.price.product"] });
@@ -43,4 +47,5 @@ export async function confirmerCommandeBoutique(sessionId: string) {
     courriel: session.customer_details.email, destinataire: adresse.name, adresse_livraison: adresse.address,
   }).eq("id", commande.id).eq("stripe_session_id", session.id).neq("statut", "payee");
   if (erreurConfirmation) throw new Error("confirmation_indisponible");
+  await envoyerAvisCommandeBoutique(commande.id);
 }

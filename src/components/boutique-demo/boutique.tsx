@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useState, type ReactNode } from "react";
+import { createContext, useContext, useState, useRef, useEffect, type ReactNode } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
@@ -8,7 +8,7 @@ import { Section } from "@/components/ui";
 import { ANIMAUX_INSIGNES, CATEGORIES_DEMO, PRODUITS_DEMO } from "@/lib/boutique-demo";
 
 type Panier = Record<string, number>;
-const Contexte = createContext<{ panier: Panier; modifier: (id: string, quantite: number) => void; vider: () => void } | null>(null);
+const Contexte = createContext<{ panier: Panier; charge: boolean; modifier: (id: string, quantite: number) => void; vider: () => void } | null>(null);
 const BOUTON = "inline-flex items-center justify-center rounded-md bg-ciel px-5 py-3 font-semibold text-white transition hover:bg-marine disabled:opacity-50";
 const LIEN = "rounded-md border border-border px-4 py-3 text-marine transition hover:bg-surface-2";
 
@@ -19,17 +19,34 @@ function ApercuEnsemble({ compact = false }: { compact?: boolean }) {
   </div>;
 }
 
-export function ContexteBoutiqueDemo({ children }: { children: ReactNode }) {
-  // État éphémère uniquement: aucune API, aucun stockage ni paiement.
+export function ContexteBoutiqueDemo({ children, persister = false }: { children: ReactNode; persister?: boolean }) {
+  // La caisse conserve le panier dans cet onglet, sans données personnelles.
   const [panier, setPanier] = useState<Panier>({});
+  const [charge, setCharge] = useState(false);
+  useEffect(() => {
+    if (persister) {
+      try {
+        const ancien = JSON.parse(sessionStorage.getItem("sar-panier-boutique") ?? "{}");
+        const propre: Panier = {};
+        for (const p of PRODUITS_DEMO) if (Number.isInteger(ancien?.[p.id]) && ancien[p.id] > 0 && ancien[p.id] <= 99) propre[p.id] = ancien[p.id];
+        setPanier(propre);
+      } catch { /* Le panier reste utilisable si le stockage est désactivé. */ }
+    }
+    setCharge(true);
+  }, [persister]);
+  useEffect(() => {
+    if (persister && charge) {
+      try { sessionStorage.setItem("sar-panier-boutique", JSON.stringify(panier)); } catch { /* Stockage facultatif. */ }
+    }
+  }, [panier, persister, charge]);
   function modifier(id: string, quantite: number) {
     if (!PRODUITS_DEMO.some(p => p.id === id && p.prix !== null)) return;
     setPanier(ancien => ({ ...ancien, [id]: Math.max(0, Math.min(99, Math.trunc(quantite) || 0)) }));
   }
-  return <Contexte.Provider value={{ panier, modifier, vider: () => setPanier({}) }}>{children}</Contexte.Provider>;
+  return <Contexte.Provider value={{ panier, charge, modifier, vider: () => setPanier({}) }}>{children}</Contexte.Provider>;
 }
 
-export function BoutiqueDemo({ route }: { route: string }) {
+export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mode?: "simulation" | "test" | "live" }) {
   const t = useTranslations("boutiqueDemo");
   const locale = useLocale();
   const router = useRouter();
@@ -40,6 +57,11 @@ export function BoutiqueDemo({ route }: { route: string }) {
   const [vue, setVue] = useState(0);
   const [ajoute, setAjoute] = useState(false);
   const [termine, setTermine] = useState(false);
+  const [attentePaiement, setAttentePaiement] = useState(false);
+  const [erreurPaiement, setErreurPaiement] = useState(false);
+  const tentative = useRef({ panier: "", demande: "" });
+  const paiementActif = mode !== "simulation";
+  const libelle = (cle: string) => t(paiementActif ? `paiement.${cle}` : cle);
   const produit = PRODUITS_DEMO.find(p => route === `produit/${p.id}`);
   const categorie = route.startsWith("categorie/") ? route.split("/")[1] : "";
   const lignes = PRODUITS_DEMO.filter((p): p is typeof p & { prix: number } => p.prix !== null && panier[p.id] > 0);
@@ -48,12 +70,32 @@ export function BoutiqueDemo({ route }: { route: string }) {
   const prix = (valeur: number | null) => valeur === null ? t("prixAConfirmer") : new Intl.NumberFormat(locale, { style: "currency", currency: "CAD", currencyDisplay: "code" }).format(valeur);
   const caisse = route === "caisse";
   const commande = caisse || route === "panier";
-  const titre = produit ? t(`produits.${produit.id}.nom`) : commande ? t(caisse ? "caisse" : "panier") : t(categorie ? `categories.${categorie}` : "tous");
+  const titre = produit ? t(`produits.${produit.id}.nom`) : commande ? libelle(caisse ? "caisse" : "panier") : t(categorie ? `categories.${categorie}` : "tous");
+  const contientExemple = lignes.some(p => !p.insigne);
+
+  async function payer() {
+    if (attentePaiement || contientExemple || !lignes.length) return;
+    setAttentePaiement(true);
+    setErreurPaiement(false);
+    const articles = lignes.map(p => ({ id: p.id, quantite: panier[p.id] }));
+    const contenu = JSON.stringify(articles);
+    if (tentative.current.panier !== contenu) tentative.current = { panier: contenu, demande: crypto.randomUUID() };
+    try {
+      const reponse = await fetch("/api/boutique/checkout", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ demande: tentative.current.demande, langue: locale, lignes: articles }) });
+      const resultat = await reponse.json();
+      if (resultat.erreur === "commande_expiree" || resultat.erreur === "commande_incompatible") tentative.current = { panier: "", demande: "" };
+      if (!reponse.ok || typeof resultat.url !== "string") throw new Error("paiement");
+      const destination = new URL(resultat.url);
+      if (destination.protocol !== "https:" || destination.hostname !== "checkout.stripe.com") throw new Error("destination");
+      window.location.assign(destination.href);
+    } catch { setErreurPaiement(true); setAttentePaiement(false); }
+  }
 
   return <Section largeur="pleine">
     <div className="mb-7 rounded-md border border-ciel bg-surface-2 p-4" role="note">
-      <p className="font-semibold text-marine">{t("titre")}</p>
-      <p className="mt-1 text-sm">{t("avertissement")}</p>
+      <p className="font-semibold text-marine">{libelle("titre")}</p>
+      <p className="mt-1 text-sm">{libelle("avertissement")}</p>
+      {mode === "test" && <p className="mt-2 font-bold">{t("paiement.modeTest")}</p>}
     </div>
     <nav aria-label={t("navigation")} className="mb-8 flex flex-wrap items-center gap-3">
       <Link href="/boutique" className={LIEN}>{t("tous")}</Link>
@@ -78,14 +120,14 @@ export function BoutiqueDemo({ route }: { route: string }) {
             {(t.raw("caracteristiquesInsignes") as string[]).map(texte => <li key={texte}>{texte}</li>)}
           </ul>
         </div>}
-        <p className="text-sm text-muted">{t(produit.insigne ? "insigneAvis" : "fictif")}</p>
+        <p className="text-sm text-muted">{produit.insigne ? libelle("insigneAvis") : t("fictif")}</p>
         {produit.prix !== null && <>
         <label className="flex items-center gap-3">{t("quantite")}<select aria-label={t("quantite")} value={quantite} onChange={e => { setQuantite(Number(e.target.value)); setAjoute(false); }} className="rounded-md border border-border bg-white p-3">{[1,2,3,4,5].map(n => <option key={n} value={n}>{n}</option>)}</select></label>
         <div className="flex flex-wrap gap-3">
           <button type="button" className={BOUTON} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); setAjoute(true); }}>{t("ajouter")}</button>
-          <button type="button" className={LIEN} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); router.push("/boutique/caisse"); }}>{t("allerCaisse")}</button>
+          <button type="button" className={LIEN} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); router.push("/boutique/caisse"); }}>{libelle("allerCaisse")}</button>
         </div>
-        <p role="status" className="text-marine">{ajoute ? t("ajoute") : ""}</p></>}
+        <p role="status" className="text-marine">{ajoute ? libelle("ajoute") : ""}</p></>}
       </div>
     </div> : commande ? <div className="max-w-2xl">
       <h1 className="mb-6 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine">{titre}</h1>
@@ -95,9 +137,17 @@ export function BoutiqueDemo({ route }: { route: string }) {
             <div><Link href={`/boutique/produit/${p.id}`} className="font-semibold text-marine underline">{t(`produits.${p.id}.nom`)}</Link><p className="mt-1">{panier[p.id]} × {prix(p.prix)} = {prix(panier[p.id] * p.prix)}</p></div>
             {!caisse && <div className="flex items-center gap-3"><label className="text-sm">{t("quantite")}<input aria-label={t("quantiteProduit", { nom: t(`produits.${p.id}.nom`) })} type="number" min={0} max={99} value={panier[p.id]} onChange={e => modifier(p.id, Number(e.target.value))} className="ml-2 w-20 rounded-md border border-border p-2" /></label><button type="button" className="text-sm text-ciel underline" onClick={() => modifier(p.id, 0)}>{t("retirer")}</button></div>}
           </li>)}</ul>
-          <p className="my-6 text-xl font-semibold">{t("total")}: {prix(total)}</p>
-          <p className="mb-5 text-sm text-muted">{t("simulation")}</p>
-          <div className="flex flex-wrap gap-3">{caisse ? <><button type="button" className={BOUTON} onClick={() => { vider(); setTermine(true); }}>{t("simuler")}</button><Link href="/boutique/panier" className={LIEN}>{t("panier")}</Link></> : <><Link href="/boutique/caisse" className={BOUTON}>{t("allerCaisse")}</Link><button type="button" className={LIEN} onClick={vider}>{t("vider")}</button></>}</div>
+          <p className="my-6 text-xl font-semibold">{libelle("total")}: {prix(total)}</p>
+          {paiementActif ? <>
+            <p className="mb-3">{t("paiement.expedition", { montant: prix(3) })}</p>
+            <p className="mb-5">{t("paiement.avantTaxes", { montant: prix(total + 3) })}</p>
+            {contientExemple && <p role="alert" className="mb-4 text-red-700">{t("paiement.exemplesRefuses")}</p>}
+            {erreurPaiement && <p role="alert" className="mb-4 text-red-700">{t("paiement.erreur")}</p>}
+            <button type="button" className={BOUTON} disabled={contientExemple || attentePaiement} onClick={payer}>{t(attentePaiement ? "paiement.attente" : "paiement.payer")}</button>
+          </> : <>
+            <p className="mb-5 text-sm text-muted">{t("simulation")}</p>
+            <div className="flex flex-wrap gap-3">{caisse ? <><button type="button" className={BOUTON} onClick={() => { vider(); setTermine(true); }}>{t("simuler")}</button><Link href="/boutique/panier" className={LIEN}>{t("panier")}</Link></> : <><Link href="/boutique/caisse" className={BOUTON}>{t("allerCaisse")}</Link><button type="button" className={LIEN} onClick={vider}>{t("vider")}</button></>}</div>
+          </>}
         </>}
         <Link href="/boutique" className="mt-6 inline-block text-ciel underline">{t("continuer")}</Link>
       </>}
@@ -106,9 +156,16 @@ export function BoutiqueDemo({ route }: { route: string }) {
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
           {p.ensemble ? <ApercuEnsemble compact /> : <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />}
-          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{t(p.insigne ? "insigneAvis" : "fictif")}</p></div>
+          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.insigne ? libelle("insigneAvis") : t("fictif")}</p></div>
         </Link>)}
       </div>
     </>}
   </Section>;
+}
+
+export function ViderPanierConfirme() {
+  const contexte = useContext(Contexte);
+  const fait = useRef(false);
+  useEffect(() => { if (!fait.current && contexte?.charge) { fait.current = true; contexte.vider(); } }, [contexte]);
+  return null;
 }

@@ -443,6 +443,8 @@ export async function POST(requete: NextRequest) {
     // entièrement réduites sont confirmées sans PaymentIntent.
     if (!paiementConfirme(session)) return NextResponse.json({ recu: true });
     const type = session.metadata?.type;
+    // La boutique dispose de sa propre table et de son propre webhook.
+    if (type === "boutique") return NextResponse.json({ recu: true });
 
     let membreId: string | null = null;
     if (type === "carte_membre") {

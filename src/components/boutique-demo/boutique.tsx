@@ -91,12 +91,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       {CATEGORIES_DEMO.map(c => <Link key={c} href={`/boutique/categorie/${c}`} aria-current={categorie === c ? "page" : undefined} className={LIEN}>{t(`categories.${c}`)}</Link>)}
       <Link href="/boutique/panier" className={BOUTON}>{t("panierNombre", { nombre })}</Link>
     </nav>
-    {!commande && <div className="mb-7 rounded-md border border-ciel bg-surface-2 p-4" role="note">
-      <p className="font-semibold text-marine">{libelle("titre")}</p>
-      <p className="mt-1 text-sm">{libelle("avertissement")}</p>
-      {mode === "test" && <p className="mt-2 font-bold">{t("paiement.modeTest")}</p>}
-    </div>}
-    {commande && mode === "test" && <p className="mb-4 font-bold">{t("paiement.modeTest")}</p>}
+    {mode === "test" && <p className="mb-4 font-bold">{t("paiement.modeTest")}</p>}
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
       <div>

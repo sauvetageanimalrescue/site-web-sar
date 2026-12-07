@@ -13,7 +13,7 @@
       "expedition": "Shipping within Canada",
       "avantTaxes": "Total before tax",
       "noteTaxes": "Stripe will calculate applicable taxes based on your address.",
-      "exemplesRefuses": "Remove example products before paying. Only children’s badge stickers and their set are for sale.",
+      "exemplesRefuses": "Remove unavailable items to proceed to payment.",
       "erreur": "Unable to open checkout. Try again or contact info@sar.quebec. No payment was made on this page.",
       "attente": "Opening checkout…",
       "payer": "Continue to secure payment",
@@ -36,7 +36,8 @@
       "autocollants": "Stickers",
       "chandails": "T-shirts",
       "sacs": "Bags",
-      "maison": "Home"
+      "maison": "Home",
+      "epinglettes": "Pins"
     },
     "panier": "Demo cart",
     "panierNombre": "Cart ({nombre})",
@@ -153,6 +154,14 @@
       "escouade-mal-aimes-mouette-pigeon": {
         "nom": "Escouade Mal-Aimés sticker · Gull and pigeon",
         "description": "The “Gull and pigeon” duo joins Sauvetage Animal Rescue’s Escouade Mal-Aimés collection. This shield-shaped sticker celebrates two often misunderstood animals dressed in rescue gear. A design to show your support for all wildlife."
+      },
+      "epinglette-sar-acrylique": {
+        "nom": "SAR acrylic pin",
+        "description": "The official Sauvetage Animal Rescue badge becomes a lightweight, impact-resistant acrylic pin. Its colour print, badge-shaped cut and glossy finish highlight the design. A metal post and soft PVC clutch let you attach it to clothing or an accessory. Dimensions: 31 × 23 mm (1.22 × 0.91 in)."
+      },
+      "autocollant-insigne-officiel-sar": {
+        "nom": "Official SAR badge sticker",
+        "description": "Show your support for Sauvetage Animal Rescue with this sticker featuring the official badge, cut to its shape. Height: 100 mm (3.94 in). Width: 74 mm (2.91 in)."
       }
     },
     "collection": "Children’s badge stickers",
@@ -289,7 +298,8 @@
     "faq": "FAQ",
     "localisateurRefuges": "Wildlife centre locator",
     "declarationPrimaute": "Declaration of Primacy",
-    "boutiqueMaison": "Home"
+    "boutiqueMaison": "Home",
+    "boutiqueEpinglettes": "Pins"
   },
   "loterie": {
     "surtitre": "Lottery",

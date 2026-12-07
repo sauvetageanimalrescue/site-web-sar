@@ -13,7 +13,7 @@
       "expedition": "Gastos de envío dentro de Canadá",
       "avantTaxes": "Total antes de impuestos",
       "noteTaxes": "Stripe calculará los impuestos aplicables según tu dirección.",
-      "exemplesRefuses": "Retira los productos de ejemplo antes de pagar. Solo están a la venta las pegatinas de insignias infantiles y su conjunto.",
+      "exemplesRefuses": "Retira los artículos no disponibles para continuar con el pago.",
       "erreur": "No se pudo abrir el pago. Inténtalo de nuevo o escribe a info@sar.quebec. No se ha realizado ningún pago en esta página.",
       "attente": "Abriendo el pago…",
       "payer": "Continuar al pago seguro",
@@ -36,7 +36,8 @@
       "autocollants": "Pegatinas",
       "chandails": "Camisetas",
       "sacs": "Bolsas",
-      "maison": "Hogar"
+      "maison": "Hogar",
+      "epinglettes": "Pines"
     },
     "panier": "Carrito de demostración",
     "panierNombre": "Carrito ({nombre})",
@@ -153,6 +154,14 @@
       "escouade-mal-aimes-mouette-pigeon": {
         "nom": "Pegatina Escouade Mal-Aimés · Gaviota y paloma",
         "description": "El dúo «Gaviota y paloma» forma parte de la colección Escouade Mal-Aimés de Sauvetage Animal Rescue. Esta pegatina con forma de escudo celebra a dos animales a menudo incomprendidos, vestidos con equipo de rescate. Un diseño para mostrar tu apoyo a toda la fauna."
+      },
+      "epinglette-sar-acrylique": {
+        "nom": "Pin SAR de acrílico",
+        "description": "La insignia oficial de Sauvetage Animal Rescue se convierte en un pin de acrílico ligero y resistente a los golpes. La impresión a color, el recorte con la forma de la insignia y el acabado brillante realzan el diseño. Una aguja metálica y un cierre suave de PVC permiten fijarlo a una prenda o un accesorio. Dimensiones: 31 × 23 mm (1,22 × 0,91 pulg)."
+      },
+      "autocollant-insigne-officiel-sar": {
+        "nom": "Pegatina de la insignia oficial SAR",
+        "description": "Muestra tu apoyo a Sauvetage Animal Rescue con esta pegatina de la insignia oficial, recortada siguiendo su forma. Altura de 100 mm (3,94 pulg), ancho de 74 mm (2,91 pulg)."
       }
     },
     "collection": "Pegatinas de insignias infantiles",
@@ -289,7 +298,8 @@
     "faq": "Preguntas frecuentes",
     "localisateurRefuges": "Localizador de refugios",
     "declarationPrimaute": "Declaración de primacía",
-    "boutiqueMaison": "Hogar"
+    "boutiqueMaison": "Hogar",
+    "boutiqueEpinglettes": "Pines"
   },
   "loterie": {
     "surtitre": "Lotería",

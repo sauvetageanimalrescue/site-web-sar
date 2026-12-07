@@ -13,7 +13,7 @@
       "expedition": "Frais d’expédition au Canada",
       "avantTaxes": "Total avant taxes",
       "noteTaxes": "Les taxes applicables seront calculées par Stripe selon votre adresse.",
-      "exemplesRefuses": "Retirez les produits d’exemple pour payer. Seuls les autocollants insignes enfants et leur ensemble sont en vente.",
+      "exemplesRefuses": "Retirez les articles indisponibles pour poursuivre le paiement.",
       "erreur": "Impossible d’ouvrir la caisse. Réessayez ou écrivez à info@sar.quebec. Aucun paiement n’a été effectué sur cette page.",
       "attente": "Ouverture de la caisse…",
       "payer": "Continuer vers le paiement sécurisé",
@@ -36,7 +36,8 @@
       "autocollants": "Autocollants",
       "chandails": "Chandails",
       "sacs": "Sacs",
-      "maison": "Maison"
+      "maison": "Maison",
+      "epinglettes": "Épinglettes"
     },
     "panier": "Panier de démonstration",
     "panierNombre": "Panier ({nombre})",
@@ -153,6 +154,14 @@
       "escouade-mal-aimes-mouette-pigeon": {
         "nom": "Autocollant Escouade Mal-Aimés · Mouette et pigeon",
         "description": "Le duo « Mouette et pigeon » rejoint l’Escouade Mal-Aimés de Sauvetage Animal Rescue. Cet autocollant en forme de bouclier met à l’honneur deux animaux souvent mal compris, représentés en tenue de sauvetage. Un modèle pour afficher votre soutien à toute la faune."
+      },
+      "epinglette-sar-acrylique": {
+        "nom": "Épinglette SAR en acrylique",
+        "description": "L’insigne officiel de Sauvetage Animal Rescue prend la forme d’une épinglette en acrylique léger et résistant aux chocs. Son impression en couleurs, sa découpe à la forme de l’insigne et son fini brillant mettent le motif en valeur. Une tige métallique et un fermoir souple en PVC permettent de la fixer à un vêtement ou à un accessoire. Dimensions: 31 × 23 mm (1,22 × 0,91 po)."
+      },
+      "autocollant-insigne-officiel-sar": {
+        "nom": "Autocollant de l’insigne officiel SAR",
+        "description": "Affichez votre soutien à Sauvetage Animal Rescue avec cet autocollant au motif de l’insigne officiel, découpé à sa forme. Hauteur de 100 mm (3,94 po), largeur de 74 mm (2,91 po)."
       }
     },
     "collection": "Autocollants insignes enfants",
@@ -289,7 +298,8 @@
     "faq": "Foire aux questions",
     "localisateurRefuges": "Localisateur de refuges",
     "declarationPrimaute": "Déclaration de primauté",
-    "boutiqueMaison": "Maison"
+    "boutiqueMaison": "Maison",
+    "boutiqueEpinglettes": "Épinglettes"
   },
   "loterie": {
     "surtitre": "Loterie",

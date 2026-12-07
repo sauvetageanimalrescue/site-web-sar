@@ -1,6 +1,8 @@
-# Commandes d’autocollants
+# Commandes de la boutique
 
-Les 15 autocollants coûtent 8 $ CA chacun; l’ensemble coûte 98 $ CA. Les prix sont avant taxes. Une commande expédiée au Canada ajoute 3 $ CA, quel que soit son contenu. Les produits de démonstration sont refusés par le serveur.
+Les 15 autocollants enfants coûtent 8 $ CA chacun; l’ensemble coûte 98 $ CA. Chaque autocollant Escouade Mal-Aimés coûte 10 $ CA, l’insigne sur socle 14 $ CA, l’épinglette acrylique 8 $ CA et l’autocollant de l’insigne officiel 8 $ CA. Les prix sont avant taxes. Une commande expédiée au Canada ajoute 3 $ CA une seule fois, quel que soit son contenu. Le serveur accepte uniquement les références du catalogue marquées en vente, avec un prix fixé côté serveur; les anciens produits de démonstration sont refusés.
+
+La photo fournie pour l’épinglette mesure 188 × 203 pixels et contient un damier opaque. Elle est conservée telle quelle et affichée sans agrandissement au-delà de 188 pixels de largeur. Les images sources sont préservées.
 
 ## Préparer les expéditions
 

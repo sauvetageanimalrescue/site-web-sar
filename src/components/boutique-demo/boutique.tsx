@@ -22,7 +22,7 @@ export function ContexteBoutiqueDemo({ children, persister = false }: { children
       try {
         const ancien = JSON.parse(sessionStorage.getItem("sar-panier-boutique") ?? "{}");
         const propre: Panier = {};
-        for (const p of PRODUITS_DEMO) if (p.prix !== null && Number.isInteger(ancien?.[p.id]) && ancien[p.id] > 0 && ancien[p.id] <= 99) propre[p.id] = ancien[p.id];
+        for (const p of PRODUITS_DEMO) if (p.enVente && p.prix !== null && Number.isInteger(ancien?.[p.id]) && ancien[p.id] > 0 && ancien[p.id] <= 99) propre[p.id] = ancien[p.id];
         setPanier(propre);
       } catch { /* Le panier reste utilisable si le stockage est désactivé. */ }
     }
@@ -34,7 +34,7 @@ export function ContexteBoutiqueDemo({ children, persister = false }: { children
     }
   }, [panier, persister, charge]);
   function modifier(id: string, quantite: number) {
-    if (!PRODUITS_DEMO.some(p => p.id === id && p.prix !== null)) return;
+    if (!PRODUITS_DEMO.some(p => p.id === id && p.enVente && p.prix !== null)) return;
     setPanier(ancien => ({ ...ancien, [id]: Math.max(0, Math.min(99, Math.trunc(quantite) || 0)) }));
   }
   return <Contexte.Provider value={{ panier, charge, modifier, vider: () => setPanier({}) }}>{children}</Contexte.Provider>;
@@ -65,10 +65,10 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
   const caisse = route === "caisse";
   const commande = caisse || route === "panier";
   const titre = produit ? t(`produits.${produit.id}.nom`) : commande ? libelle(caisse ? "caisse" : "panier") : t(categorie ? `categories.${categorie}` : "tous");
-  const contientExemple = lignes.some(p => !p.insigne);
+  const contientIndisponible = lignes.some(p => !p.enVente);
 
   async function payer() {
-    if (attentePaiement || contientExemple || !lignes.length) return;
+    if (attentePaiement || contientIndisponible || !lignes.length) return;
     setAttentePaiement(true);
     setErreurPaiement(false);
     const articles = lignes.map(p => ({ id: p.id, quantite: panier[p.id] }));
@@ -95,7 +95,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
       <div>
-        <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={produit.ensemble && vue > 0 ? t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[vue - 1]}.nom`) : titre} width={800} height={800} priority className="aspect-square w-full rounded-lg object-contain" sizes="(max-width: 768px) 100vw, 50vw" />
+        {produit.imagePetite ? <div className="flex aspect-square items-center justify-center"><Image src={`/images/boutique-demo/${produit.images[0]}`} alt={titre} width={188} height={203} priority className="h-auto w-[188px] max-w-full" sizes="188px" /></div> : <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={produit.ensemble && vue > 0 ? t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[vue - 1]}.nom`) : titre} width={800} height={800} priority className="aspect-square w-full rounded-lg object-contain" sizes="(max-width: 768px) 100vw, 50vw" />}
         {produit.images.length > 1 && <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`)} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={96} height={96} className="aspect-square w-full object-contain" /></button>)}</div>}
       </div>
       <div className="space-y-5">
@@ -114,8 +114,8 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
             {(t.raw("caracteristiquesInsignes") as string[]).map(texte => <li key={texte}>{texte}</li>)}
           </ul>
         </div>}
-        <p className="text-sm text-muted">{produit.prix === null ? t("achatIndisponible") : produit.insigne ? libelle("insigneAvis") : t("fictif")}</p>
-        {produit.prix !== null && <>
+        <p className="text-sm text-muted">{produit.prix === null ? t("achatIndisponible") : libelle("insigneAvis")}</p>
+        {produit.enVente && produit.prix !== null && <>
         <label className="flex items-center gap-3">{t("quantite")}<select aria-label={t("quantite")} value={quantite} onChange={e => { setQuantite(Number(e.target.value)); setAjoute(false); }} className="rounded-md border border-border bg-white p-3">{[1,2,3,4,5].map(n => <option key={n} value={n}>{n}</option>)}</select></label>
         <div className="flex flex-wrap gap-3">
           <button type="button" className={BOUTON} onClick={() => { modifier(produit.id, (panier[produit.id] || 0) + quantite); setAjoute(true); }}>{t("ajouter")}</button>
@@ -141,10 +141,10 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
               <dd className="border-t border-border pt-3 text-right font-bold whitespace-nowrap tabular-nums">{prix(total + 3)}</dd>
             </dl>
             <p className="mt-2 mb-5 text-xs leading-relaxed text-muted">{t("paiement.noteTaxes")}</p>
-            {contientExemple && <p role="alert" className="mb-4 text-red-700">{t("paiement.exemplesRefuses")}</p>}
+            {contientIndisponible && <p role="alert" className="mb-4 text-red-700">{t("paiement.exemplesRefuses")}</p>}
             {erreurPaiement && <p role="alert" className="mb-4 text-red-700">{t("paiement.erreur")}</p>}
             <div className="flex flex-wrap items-center gap-2">
-              <button type="button" className={BOUTON} disabled={contientExemple || attentePaiement} onClick={payer}>{t(attentePaiement ? "paiement.attente" : "paiement.payer")}</button>
+              <button type="button" className={BOUTON} disabled={contientIndisponible || attentePaiement} onClick={payer}>{t(attentePaiement ? "paiement.attente" : "paiement.payer")}</button>
               <Link href="/boutique" className={LIEN}>{t("continuer")}</Link>
             </div>
           </> : <>
@@ -159,8 +159,8 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
-          <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
-          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.malaimes ? "collectionMalAimes" : p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : p.insigne ? libelle("insigneAvis") : t("fictif")}</p></div>
+          {p.imagePetite ? <div className="flex aspect-square items-center justify-center"><Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={188} height={203} className="h-auto w-[188px] max-w-full" sizes="188px" /></div> : <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />}
+          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.malaimes ? "collectionMalAimes" : p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : libelle("insigneAvis")}</p></div>
         </Link>)}
       </div>
     </>}

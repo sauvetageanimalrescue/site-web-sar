@@ -2,7 +2,7 @@
 
 ## Dimensions confirmées
 
-Le fournisseur confirme, selon le propriétaire: hauteur 120 mm (4,72 po), largeur 96 mm (3,78 po). Ces dimensions remplacent l’estimation ci-dessous sur les quatre fiches dans les trois langues. La mention d’estimation et d’attente de l’échantillon est retirée. Le prix public reste à confirmer et l’achat demeure désactivé.
+Le fournisseur confirme, selon le propriétaire: hauteur 120 mm (4,72 po), largeur 96 mm (3,78 po). Ces dimensions remplacent l’estimation ci-dessous sur les quatre fiches dans les trois langues. La mention d’estimation et d’attente de l’échantillon est retirée. Le propriétaire a ensuite fixé le prix public à 10 $ CA par modèle avant taxes et autorisé l’achat.
 
 ## Ancienne estimation, conservée pour référence
 

@@ -22,13 +22,13 @@ function charger(fichier, mocks = {}, cache = {}) {
 module.exports = { charger };
 if (require.main === module) (async () => {
   const { validerPanierBoutique: valider, totalPanierBoutique: total, EXPEDITION_BOUTIQUE_CENTS: frais } = charger('src/lib/boutique-panier.ts');
-  assert.throws(() => valider([{ id: 'insigne-sar-socle-acrylique', quantite: 1 }]), /produit_fictif/);
-  for (const duo of ['raton-moufette','raton-opossum','moufette-opossum','mouette-pigeon']) {
-    const articleSansPrix = { id: `escouade-mal-aimes-${duo}`, quantite: 1 };
-    assert.throws(() => valider([articleSansPrix]), /produit_fictif/);
-    assert.throws(() => valider([{ id: 'insigne-enfants-chat', quantite: 1 }, articleSansPrix]), /produit_fictif/);
-  }
-  assert.throws(() => valider([{ id: 'insigne-enfants-chat', quantite: 1 }, { id: 'insigne-sar-socle-acrylique', quantite: 1 }]), /produit_fictif/);
+  const prixAttendus = { 'epinglette-sar-acrylique':800, 'autocollant-insigne-officiel-sar':800, 'insigne-sar-socle-acrylique':1400, 'ensemble-15-insignes-enfants':9800, 'insigne-enfants-chat':800 };
+  for (const duo of ['raton-moufette','raton-opossum','moufette-opossum','mouette-pigeon']) prixAttendus['escouade-mal-aimes-'+duo]=1000;
+  const mixte = valider(Object.keys(prixAttendus).map(id=>({id,quantite:1})));
+  for (const l of mixte) assert.equal(l.prix_cents,prixAttendus[l.id]);
+  assert.equal(total(mixte)+frais,17900);
+  const catalogue=charger('src/lib/boutique-demo.ts').PRODUITS_DEMO;
+  assert.equal(valider(catalogue.map(p=>({id:p.id,quantite:1}))).length,23);
   const article = { id: 'insigne-enfants-chat', quantite: 2 };
   assert.equal(total(valider([article, { id: 'ensemble-15-insignes-enfants', quantite: 1 }])) + frais, 11700);
   for (const invalide of [[], null, [article, article], [{ ...article, prix: 1 }], [{ ...article, quantite: 0 }], [{ ...article, quantite: 1.2 }], [{ ...article, quantite: 100 }], [{ id: 'chandail-noir-sar', quantite: 1 }]]) assert.throws(() => valider(invalide));

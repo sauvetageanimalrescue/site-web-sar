@@ -7,6 +7,8 @@ import { Link, useRouter } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
 import { ANIMAUX_INSIGNES, CATEGORIES_DEMO, PRODUITS_DEMO, produitsApparentes } from "@/lib/boutique-demo";
 
+import { expeditionPanierBoutique } from "@/lib/boutique-panier";
+
 type Panier = Record<string, number>;
 const Contexte = createContext<{ panier: Panier; charge: boolean; modifier: (id: string, quantite: number) => void; vider: () => void } | null>(null);
 const FORMAT_BOUTON = "inline-flex min-h-11 sm:min-h-9 items-center justify-center rounded-md border px-2.5 py-1.5 text-sm leading-5 font-semibold text-center transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ciel";
@@ -59,6 +61,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
   const produit = PRODUITS_DEMO.find(p => route === `produit/${p.id}`);
   const categorie = route.startsWith("categorie/") ? route.split("/")[1] : "";
   const lignes = PRODUITS_DEMO.filter((p): p is typeof p & { prix: number } => p.prix !== null && panier[p.id] > 0);
+  const expedition = expeditionPanierBoutique(lignes) / 100;
   const nombre = lignes.reduce((s, p) => s + panier[p.id], 0);
   const total = lignes.reduce((s, p) => s + panier[p.id] * p.prix, 0);
   const prix = (valeur: number | null) => valeur === null ? t("prixAConfirmer") : new Intl.NumberFormat(locale, { style: "currency", currency: "CAD", currencyDisplay: "code" }).format(valeur);
@@ -138,9 +141,9 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
               <dt>{t("paiement.total")}</dt>
               <dd className="text-right whitespace-nowrap tabular-nums">{prix(total)}</dd>
               <dt>{t("paiement.expedition")}</dt>
-              <dd className="text-right whitespace-nowrap tabular-nums">{prix(3)}</dd>
+              <dd className="text-right whitespace-nowrap tabular-nums">{prix(expedition)}</dd>
               <dt className="border-t border-border pt-3 font-bold">{t("paiement.avantTaxes")}</dt>
-              <dd className="border-t border-border pt-3 text-right font-bold whitespace-nowrap tabular-nums">{prix(total + 3)}</dd>
+              <dd className="border-t border-border pt-3 text-right font-bold whitespace-nowrap tabular-nums">{prix(total + expedition)}</dd>
             </dl>
             <p className="mt-2 mb-5 text-xs leading-relaxed text-muted">{t("paiement.noteTaxes")}</p>
             {contientIndisponible && <p role="alert" className="mb-4 text-red-700">{t("paiement.exemplesRefuses")}</p>}

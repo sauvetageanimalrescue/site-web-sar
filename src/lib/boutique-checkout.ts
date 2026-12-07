@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { getTranslations } from "next-intl/server";
 import { creerClientAdmin } from "@/lib/supabase/admin";
 import { configurationBoutique } from "@/lib/boutique-configuration";
-import { EXPEDITION_BOUTIQUE_CENTS, totalPanierBoutique, validerPanierBoutique } from "@/lib/boutique-panier";
+import { expeditionPanierBoutique, totalPanierBoutique, validerPanierBoutique } from "@/lib/boutique-panier";
 
 export async function creerCheckoutBoutique(entree: unknown, adresseIp: string) {
   if (!entree || typeof entree !== "object") throw new Error("panier_invalide");
@@ -28,10 +28,10 @@ export async function creerCheckoutBoutique(entree: unknown, adresseIp: string) 
   const articles = lignes.map(l => ({ ...l, nom: t(`produits.${l.id}.nom`) }));
   const { error: erreurInsertion } = await db.from("commandes_boutique").upsert({
     id: demande, mode, langue, empreinte, source_hash: source, lignes: articles,
-    sous_total_cents: totalPanierBoutique(lignes), expedition_cents: EXPEDITION_BOUTIQUE_CENTS,
+    sous_total_cents: totalPanierBoutique(lignes), expedition_cents: expeditionPanierBoutique(lignes),
   }, { onConflict: "id", ignoreDuplicates: true });
   if (erreurInsertion) throw new Error("commande_indisponible");
-  const { data: commande, error } = await db.from("commandes_boutique").select("id, empreinte, cree_le, statut, stripe_session_id").eq("id", demande).single();
+  const { data: commande, error } = await db.from("commandes_boutique").select("id, empreinte, cree_le, statut, stripe_session_id, expedition_cents").eq("id", demande).single();
   if (error || !commande || commande.empreinte !== empreinte || commande.statut !== "ouverte") throw new Error("commande_incompatible");
   const expiration = Math.floor(new Date(commande.cree_le).getTime() / 1000) + 3600;
   // Une même tentative réutilise une session; un rechargement ne doit pas créer un double paiement.
@@ -53,7 +53,7 @@ export async function creerCheckoutBoutique(entree: unknown, adresseIp: string) 
       product_data: { name: l.nom, tax_code: config.codeFiscal, metadata: { boutique_id: l.id } },
     } })),
     shipping_options: [{ shipping_rate_data: {
-      type: "fixed_amount", fixed_amount: { amount: EXPEDITION_BOUTIQUE_CENTS, currency: "cad" },
+      type: "fixed_amount", fixed_amount: { amount: commande.expedition_cents, currency: "cad" },
       display_name: t("expeditionCanada"), tax_behavior: "exclusive", tax_code: "txcd_92010001",
     } }],
     metadata: { type: "boutique", commande_id: demande, langue },

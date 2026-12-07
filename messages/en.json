@@ -2,7 +2,7 @@
   "boutiqueDemo": {
     "paiement": {
       "titre": "SAR Shop",
-      "avertissement": "Order the kids’ badge stickers. Prices are in Canadian dollars, before taxes. Shipping within Canada: $3 per order.",
+      "avertissement": "Shop SAR products. Prices in Canadian dollars, before taxes. Shipping within Canada: $2 or $3 depending on your cart.",
       "panier": "Your cart",
       "caisse": "Your order",
       "total": "Subtotal",
@@ -164,6 +164,14 @@
       "autocollant-insigne-officiel-sar": {
         "nom": "Official SAR badge sticker",
         "description": "Show your support for Sauvetage Animal Rescue with this sticker featuring the official badge, cut to its shape. Height: 100 mm (3.94 in). Width: 74 mm (2.91 in)."
+      },
+      "autocollant-pare-chocs-faune-petit": {
+        "nom": "“Je freine pour la faune” bumper sticker, small",
+        "description": "Show your care for wildlife with this yellow bumper sticker featuring a deer and the French message “Je freine pour la faune” (“I brake for wildlife”). Dimensions: 240 × 62 mm (9.45 × 2.44 in). Shipping within Canada: $2 per order containing only the small size, regardless of quantity; $3 for all other orders."
+      },
+      "autocollant-pare-chocs-faune-grand": {
+        "nom": "“Je freine pour la faune” bumper sticker, large",
+        "description": "Show your care for wildlife with this yellow bumper sticker featuring a deer and the French message “Je freine pour la faune” (“I brake for wildlife”). Dimensions: 365 × 94 mm (14.37 × 3.70 in). Shipping within Canada: $2 per order containing only the small size, regardless of quantity; $3 for all other orders."
       }
     },
     "collection": "Children’s badge stickers",

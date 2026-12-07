@@ -3,7 +3,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 (async()=>{const base=process.argv[2]||'http://localhost:3003';const duos=['raton-moufette','raton-opossum','moufette-opossum','mouette-pigeon'];const b=await chromium.launch({executablePath:process.env.EDGE_EXECUTABLE,headless:true});
  try {const p=await b.newPage();for(const lang of ['fr','en','es']){const t=require(`../messages/${lang}.json`).boutiqueDemo;
   await p.goto(`${base}/${lang}/boutique/categorie/autocollants`);
-  assert.equal(await p.locator('main a[href*="/produit/"]').count(),21);
+  assert.equal(await p.locator('main a[href*="/produit/"]').count(),23);
   for(const [index,duo] of duos.entries()){const id=`escouade-mal-aimes-${duo}`;
    await p.goto(`${base}/${lang}/boutique/produit/${id}`);
    await p.getByRole('heading',{level:1,name:t.produits[id].nom,exact:true}).waitFor();

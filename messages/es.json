@@ -2,7 +2,7 @@
   "boutiqueDemo": {
     "paiement": {
       "titre": "Tienda SAR",
-      "avertissement": "Pide las pegatinas de insignias infantiles. Precios en dólares canadienses, antes de impuestos. Envío dentro de Canadá: 3 $ por pedido.",
+      "avertissement": "Compre productos de la tienda SAR. Precios en dólares canadienses, antes de impuestos. Envío dentro de Canadá: 2 o 3 CAD según el contenido del carrito.",
       "panier": "Tu carrito",
       "caisse": "Tu pedido",
       "total": "Subtotal",
@@ -164,6 +164,14 @@
       "autocollant-insigne-officiel-sar": {
         "nom": "Pegatina de la insignia oficial SAR",
         "description": "Muestra tu apoyo a Sauvetage Animal Rescue con esta pegatina de la insignia oficial, recortada siguiendo su forma. Altura de 100 mm (3,94 pulg), ancho de 74 mm (2,91 pulg)."
+      },
+      "autocollant-pare-chocs-faune-petit": {
+        "nom": "Adhesivo para parachoques « Je freine pour la faune », formato pequeño",
+        "description": "Demuestre su atención a la fauna con este adhesivo amarillo para parachoques, ilustrado con un ciervo y el mensaje en francés « Je freine pour la faune » (« Freno por la fauna »). Dimensiones: 240 × 62 mm (9,45 × 2,44 pulg). Envío dentro de Canadá: 2 CAD por pedido que contenga únicamente el formato pequeño, sin importar la cantidad; 3 CAD en todos los demás casos."
+      },
+      "autocollant-pare-chocs-faune-grand": {
+        "nom": "Adhesivo para parachoques « Je freine pour la faune », formato grande",
+        "description": "Demuestre su atención a la fauna con este adhesivo amarillo para parachoques, ilustrado con un ciervo y el mensaje en francés « Je freine pour la faune » (« Freno por la fauna »). Dimensiones: 365 × 94 mm (14,37 × 3,70 pulg). Envío dentro de Canadá: 2 CAD por pedido que contenga únicamente el formato pequeño, sin importar la cantidad; 3 CAD en todos los demás casos."
       }
     },
     "collection": "Pegatinas de insignias infantiles",

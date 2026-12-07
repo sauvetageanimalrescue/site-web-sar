@@ -11,6 +11,8 @@ export const PRODUITS_DEMO: readonly Produit[] = [
   ...DUOS_MAL_AIMES.map((duo, i) => ({ id: `escouade-mal-aimes-${duo}`, categories: ["autocollants"], prix: 10, enVente: true, images: [`mal-aimes/0${i + 1}.png`], malaimes: true })),
   { id: "epinglette-sar-acrylique", categories: ["epinglettes"], prix: 8, enVente: true, images: ["epinglette-sar-acrylique.png"] },
   { id: "autocollant-insigne-officiel-sar", categories: ["autocollants"], prix: 8, enVente: true, images: ["autocollant-insigne-officiel-sar.png"] },
+  { id: "autocollant-pare-chocs-faune-petit", categories: ["voiture", "autocollants"], prix: 12, enVente: true, images: ["pare-chocs-faune-petit.png"] },
+  { id: "autocollant-pare-chocs-faune-grand", categories: ["voiture", "autocollants"], prix: 15, enVente: true, images: ["pare-chocs-faune-grand.png"] },
 ] as const;
 
 // Groupes de découverte: oiseaux, compagnons/canidés, petits mammifères et faune urbaine.

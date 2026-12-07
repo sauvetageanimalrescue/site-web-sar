@@ -2,7 +2,6 @@ import "server-only";
 import type Stripe from "stripe-boutique";
 import { configurationBoutique } from "./boutique-configuration";
 import { creerClientAdmin } from "./supabase/admin";
-import { EXPEDITION_BOUTIQUE_CENTS } from "./boutique-panier";
 
 export async function confirmerCommandeBoutique(sessionId: string) {
   const { stripe, mode } = configurationBoutique();
@@ -18,12 +17,15 @@ export async function confirmerCommandeBoutique(sessionId: string) {
   const taxes = session.total_details?.amount_tax;
   const lignes = await stripe.checkout.sessions.listLineItems(sessionId, { limit: 100, expand: ["data.price.product"] });
   const attendues = commande.lignes as { id: string; prix_cents: number; quantite: number }[];
+  // Vérifier le tarif enregistré, sans recalculer une ancienne commande avec le catalogue actuel.
+  const expedition = commande.expedition_cents;
   if (!lignes || lignes.has_more || lignes.data.length !== attendues.length ||
+      !Number.isInteger(expedition) || expedition < 0 ||
       session.currency !== "cad" || session.amount_subtotal !== commande.sous_total_cents ||
-      session.shipping_cost?.amount_subtotal !== EXPEDITION_BOUTIQUE_CENTS ||
+      session.shipping_cost?.amount_subtotal !== expedition ||
       session.total_details?.amount_discount !== 0 || typeof taxes !== "number" || taxes < 0 ||
       session.automatic_tax.status !== "complete" ||
-      session.amount_total !== commande.sous_total_cents + EXPEDITION_BOUTIQUE_CENTS + taxes ||
+      session.amount_total !== commande.sous_total_cents + expedition + taxes ||
       !adresse?.name || adresse.address?.country !== "CA" || !adresse.address.line1 || !adresse.address.postal_code || !adresse.address.city || !adresse.address.state ||
       !session.customer_details?.email) throw new Error("commande_a_verifier");
   const ids = new Set<string>();

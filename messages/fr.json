@@ -2,7 +2,7 @@
   "boutiqueDemo": {
     "paiement": {
       "titre": "Boutique SAR",
-      "avertissement": "Commandez les autocollants insignes enfants. Prix en dollars canadiens, avant taxes. Expédition au Canada: 3 $ par commande.",
+      "avertissement": "Commandez les produits de la boutique SAR. Prix en dollars canadiens, avant taxes. Expédition au Canada: 2 $ ou 3 $ selon le contenu du panier.",
       "panier": "Votre panier",
       "caisse": "Votre commande",
       "total": "Sous-total",
@@ -164,6 +164,14 @@
       "autocollant-insigne-officiel-sar": {
         "nom": "Autocollant de l’insigne officiel SAR",
         "description": "Affichez votre soutien à Sauvetage Animal Rescue avec cet autocollant au motif de l’insigne officiel, découpé à sa forme. Hauteur de 100 mm (3,94 po), largeur de 74 mm (2,91 po)."
+      },
+      "autocollant-pare-chocs-faune-petit": {
+        "nom": "Autocollant de pare-chocs « Je freine pour la faune », petit format",
+        "description": "Affichez votre attention à la faune avec cet autocollant de pare-chocs jaune, illustré d’un cerf et du message « Je freine pour la faune ». Dimensions: 240 × 62 mm (9,45 × 2,44 po). Expédition au Canada: 2 $ par commande contenant uniquement le petit format, quelle que soit la quantité; 3 $ dans tous les autres cas."
+      },
+      "autocollant-pare-chocs-faune-grand": {
+        "nom": "Autocollant de pare-chocs « Je freine pour la faune », grand format",
+        "description": "Affichez votre attention à la faune avec cet autocollant de pare-chocs jaune, illustré d’un cerf et du message « Je freine pour la faune ». Dimensions: 365 × 94 mm (14,37 × 3,70 po). Expédition au Canada: 2 $ par commande contenant uniquement le petit format, quelle que soit la quantité; 3 $ dans tous les autres cas."
       }
     },
     "collection": "Autocollants insignes enfants",

@@ -251,5 +251,27 @@
       "left": "13.92348087021756%",
       "top": "6.61365341335334%"
     }
+  },
+  "pare-chocs-faune-petit.png": {
+    "source": "pare-chocs-faune-petit.png",
+    "largeur": 907,
+    "hauteur": 233,
+    "style": {
+      "width": "84%",
+      "height": "21.57883131201764%",
+      "left": "8%",
+      "top": "39.21058434399118%"
+    }
+  },
+  "pare-chocs-faune-grand.png": {
+    "source": "pare-chocs-faune-grand.png",
+    "largeur": 1380,
+    "hauteur": 355,
+    "style": {
+      "width": "84%",
+      "height": "21.608695652173914%",
+      "left": "8%",
+      "top": "39.19565217391305%"
+    }
   }
 }

@@ -9,7 +9,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   const j=require(`../messages/${lang}.json`),t=j.boutiqueDemo;
   const p=await b.newPage({viewport:{width:1280,height:900}});
   await p.goto(`${base}/${lang}/boutique`);
-  assert.equal(await p.locator('main a[href*="/produit/"]').count(),23);
+  assert.equal(await p.locator('main a[href*="/produit/"]').count(),25);
   assert.equal(await p.locator(`main a[href$="/produit/${id}"]`).count(),1);
   const expected=[`/${lang}/boutique`,...categories.map(c=>`/${lang}/boutique/categorie/${c}`)];
   assert.deepEqual(await p.locator('main nav a').evaluateAll(es=>es.slice(0,6).map(e=>e.getAttribute('href'))),expected);
@@ -33,8 +33,8 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   assert.deepEqual(body.lignes,[{id,quantite:2}]);
   await p.goto(`${base}/${lang}/boutique/categorie/voiture`);
   await p.getByRole('heading',{level:1,name:t.categories.voiture,exact:true}).waitFor();
-  assert.equal(await p.locator('main a[href*="/produit/"]').count(),0);
-  assert.equal(await p.locator('main').getByText(t.categorieVide,{exact:true}).count(),1);
+  assert.equal(await p.locator('main a[href*="/produit/"]').count(),2);
+  assert.equal(await p.locator('main').getByText(t.categorieVide,{exact:true}).count(),0);
   await p.setViewportSize({width:390,height:844});
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await p.locator('header').getByRole('button',{name:j.nav.menu,exact:true}).click();
@@ -43,5 +43,5 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   assert.deepEqual(await mobiles.evaluateAll(es=>es.map(e=>e.getAttribute('href'))),expected);
   if(lang==='fr')await p.screenshot({path:'tmp/categories-boutique-mobile.png'});
   await p.close();
- }console.log('OK FR/EN/ES: menus ordinateur/mobile/pied identiques; Voiture vide; Maison et Bureau partagent une seule fiche; panier unique quantité 2, 28 + 3 CAD; aucun paiement.');}finally{await b.close();}
+ }console.log('OK FR/EN/ES: menus ordinateur/mobile/pied identiques; Voiture avec deux formats; Maison et Bureau partagent une seule fiche; panier unique quantité 2, 28 + 3 CAD; aucun paiement.');}finally{await b.close();}
 })().catch(e=>{console.error(e);process.exit(1)});

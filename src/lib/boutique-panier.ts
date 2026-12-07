@@ -3,6 +3,11 @@ import { PRODUITS_DEMO } from "./boutique-demo";
 export const EXPEDITION_BOUTIQUE_CENTS = 300;
 export type LigneBoutique = { id: string; quantite: number; prix_cents: number };
 
+// Un seul tarif par commande, partagé par le panier et la création du paiement.
+export function expeditionPanierBoutique(lignes: readonly { id: string }[]) {
+  return lignes.length > 0 && lignes.every(l => l.id === "autocollant-pare-chocs-faune-petit") ? 200 : EXPEDITION_BOUTIQUE_CENTS;
+}
+
 // Le navigateur ne choisit jamais le tarif, les taxes ou les frais d'envoi.
 export function validerPanierBoutique(valeur: unknown): LigneBoutique[] {
   if (!Array.isArray(valeur) || valeur.length < 1 || valeur.length > PRODUITS_DEMO.length) throw new Error("panier_invalide");

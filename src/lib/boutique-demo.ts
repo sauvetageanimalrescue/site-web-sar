@@ -3,13 +3,13 @@ export const BOUTIQUE_DEMO_ACTIVE = true;
 export const CATEGORIES_DEMO = ["autocollants", "maison", "epinglettes"] as const;
 export const ANIMAUX_INSIGNES = ["bernache", "canard", "castor", "chat", "chien", "coyote", "ecureuil", "lapin", "marmotte", "mouette", "moufette", "opossum", "pigeon", "raton", "renard"] as const;
 export const DUOS_MAL_AIMES = ["raton-moufette", "raton-opossum", "moufette-opossum", "mouette-pigeon"] as const;
-type Produit = { id: string; categorie: string; prix: number | null; images: readonly string[]; enVente: boolean; imagePetite?: boolean; ensemble?: boolean; insigne?: boolean; malaimes?: boolean };
+type Produit = { id: string; categorie: string; prix: number | null; images: readonly string[]; enVente: boolean; ensemble?: boolean; insigne?: boolean; malaimes?: boolean };
 export const PRODUITS_DEMO: readonly Produit[] = [
   { id: "ensemble-15-insignes-enfants", categorie: "autocollants", prix: 98, enVente: true, images: ["ensemble-insignes-pile.png", ...ANIMAUX_INSIGNES.map(animal => `insignes/${animal}.png`)], ensemble: true, insigne: true },
   ...ANIMAUX_INSIGNES.map(animal => ({ id: `insigne-enfants-${animal}`, categorie: "autocollants", prix: 8, enVente: true, images: [`insignes/${animal}.png`], insigne: true })),
   { id: "insigne-sar-socle-acrylique", categorie: "maison", prix: 14, enVente: true, images: ["insigne-sar-socle-acrylique.png"] },
   ...DUOS_MAL_AIMES.map((duo, i) => ({ id: `escouade-mal-aimes-${duo}`, categorie: "autocollants", prix: 10, enVente: true, images: [`mal-aimes/0${i + 1}.png`], malaimes: true })),
-  { id: "epinglette-sar-acrylique", categorie: "epinglettes", prix: 8, enVente: true, imagePetite: true, images: ["epinglette-sar-acrylique.png"] },
+  { id: "epinglette-sar-acrylique", categorie: "epinglettes", prix: 8, enVente: true, images: ["epinglette-sar-acrylique.png"] },
   { id: "autocollant-insigne-officiel-sar", categorie: "autocollants", prix: 8, enVente: true, images: ["autocollant-insigne-officiel-sar.png"] },
 ] as const;
 

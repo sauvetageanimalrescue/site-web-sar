@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useState, useRef, useEffect, type ReactNode } from "react";
-import Image from "next/image";
+import { VisuelProduit } from "./visuel-produit";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
@@ -95,8 +95,8 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
       <div>
-        {produit.imagePetite ? <div className="flex aspect-square items-center justify-center"><Image src={`/images/boutique-demo/${produit.images[0]}`} alt={titre} width={188} height={203} priority className="h-auto w-[188px] max-w-full" sizes="188px" /></div> : <Image src={`/images/boutique-demo/${produit.images[vue]}`} alt={produit.ensemble && vue > 0 ? t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[vue - 1]}.nom`) : titre} width={800} height={800} priority className="aspect-square w-full rounded-lg object-contain" sizes="(max-width: 768px) 100vw, 50vw" />}
-        {produit.images.length > 1 && <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`)} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={96} height={96} className="aspect-square w-full object-contain" /></button>)}</div>}
+        <VisuelProduit fichier={produit.images[vue]} alt={produit.ensemble && vue > 0 ? t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[vue - 1]}.nom`) : titre} priority sizes="(max-width: 768px) 100vw, 50vw" />
+        {produit.images.length > 1 && <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`)} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><VisuelProduit fichier={f} alt="" sizes="(max-width: 640px) 25vw, 96px" /></button>)}</div>}
       </div>
       <div className="space-y-5">
         <p className="text-sm font-semibold text-muted">{t(produit.malaimes ? "collectionMalAimes" : produit.insigne ? "collection" : `categories.${produit.categorie}`)}</p>
@@ -128,7 +128,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       {termine ? <div role="status" className="space-y-4"><h2 className="text-xl font-semibold">{t("termine")}</h2><p className="paragraphe">{t("aucuneCommande")}</p><Link href="/boutique" className={BOUTON}>{t("continuer")}</Link></div> : <>
         {!lignes.length ? <p>{libelle("vide")}</p> : <>
           <ul className="divide-y divide-border">{lignes.map(p => <li key={p.id} className="flex flex-wrap items-center justify-between gap-4 py-5">
-            <div className="flex min-w-0 items-center gap-3"><Image src={`/images/boutique-demo/${p.images[0]}`} alt="" width={48} height={56} sizes="48px" loading="eager" className="h-14 w-12 shrink-0 rounded object-contain" /><div className="min-w-0"><Link href={`/boutique/produit/${p.id}`} className="font-semibold text-marine underline">{t(`produits.${p.id}.nom`)}</Link><p className="mt-1">{panier[p.id]} × {prix(p.prix)} = {prix(panier[p.id] * p.prix)}</p></div></div>
+            <div className="flex min-w-0 items-center gap-3"><VisuelProduit fichier={p.images[0]} alt="" sizes="56px" className="h-14 w-14 shrink-0" /><div className="min-w-0"><Link href={`/boutique/produit/${p.id}`} className="font-semibold text-marine underline">{t(`produits.${p.id}.nom`)}</Link><p className="mt-1">{panier[p.id]} × {prix(p.prix)} = {prix(panier[p.id] * p.prix)}</p></div></div>
             {!caisse && <div className="flex items-center gap-3"><label className="text-sm">{t("quantite")}<input aria-label={t("quantiteProduit", { nom: t(`produits.${p.id}.nom`) })} type="number" min={0} max={99} value={panier[p.id]} onChange={e => modifier(p.id, Number(e.target.value))} className="ml-2 w-20 rounded-md border border-border p-2" /></label><button type="button" className="text-sm text-ciel underline" onClick={() => modifier(p.id, 0)}>{t("retirer")}</button></div>}
           </li>)}</ul>
           {paiementActif ? <>
@@ -159,7 +159,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
-          {p.imagePetite ? <div className="flex aspect-square items-center justify-center"><Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={188} height={203} className="h-auto w-[188px] max-w-full" sizes="188px" /></div> : <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />}
+          <VisuelProduit fichier={p.images[0]} alt={t(`produits.${p.id}.nom`)} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
           <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.malaimes ? "collectionMalAimes" : p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : libelle("insigneAvis")}</p></div>
         </Link>)}
       </div>
@@ -167,7 +167,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
     {(produit?.insigne || produit?.malaimes) && <section aria-labelledby="produits-apparentes" className="mt-12 border-t border-border pt-8">
       <h2 id="produits-apparentes" className="mb-6 text-xl font-semibold text-marine">{t("produitsApparentes")}</h2>
       <div className="grid gap-4 sm:grid-cols-3">{produitsApparentes(produit.id).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="flex items-center gap-4 rounded-lg border border-border bg-white p-3 hover:border-ciel sm:block">
-        <Image src={`/images/boutique-demo/${p.images[0]}`} alt="" width={240} height={240} className="h-24 w-20 shrink-0 object-contain sm:h-44 sm:w-full" sizes="(max-width: 640px) 80px, 240px" />
+        <VisuelProduit fichier={p.images[0]} alt="" className="h-20 w-20 shrink-0 sm:aspect-square sm:h-auto sm:w-full" sizes="(max-width: 640px) 80px, 33vw" />
         <div className="space-y-1 sm:mt-3"><h3 className="font-semibold text-marine">{t(`produits.${p.id}.nom`)}</h3><p>{prix(p.prix)}</p></div>
       </Link>)}</div>
     </section>}

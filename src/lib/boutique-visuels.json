@@ -1,0 +1,255 @@
+{
+  "ensemble-insignes-pile.png": {
+    "source": "visuels/ensemble-insignes-pile.png",
+    "largeur": 1254,
+    "hauteur": 1254,
+    "style": {
+      "width": "97.53333333333333%",
+      "height": "97.53333333333333%",
+      "left": "2.049999999999997%",
+      "top": "2.944444444444443%"
+    }
+  },
+  "epinglette-sar-acrylique.png": {
+    "source": "visuels/epinglette-sar-acrylique.png",
+    "largeur": 1254,
+    "hauteur": 1254,
+    "style": {
+      "width": "93.79875333926982%",
+      "height": "93.79875333926982%",
+      "left": "3.212822796081923%",
+      "top": "4.78361531611754%"
+    }
+  },
+  "insigne-sar-socle-acrylique.png": {
+    "source": "insigne-sar-socle-acrylique.png",
+    "largeur": 454,
+    "hauteur": 641,
+    "style": {
+      "width": "63.45424292845257%",
+      "height": "89.59068219633943%",
+      "left": "18.831946755407657%",
+      "top": "5.204658901830285%"
+    }
+  },
+  "autocollant-insigne-officiel-sar.png": {
+    "source": "autocollant-insigne-officiel-sar.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "90.30354131534571%",
+      "height": "116.86340640809445%",
+      "left": "4.830522765598644%",
+      "top": "-2.3052276559865135%"
+    }
+  },
+  "insignes/bernache.png": {
+    "source": "insignes/bernache.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/canard.png": {
+    "source": "insignes/canard.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/castor.png": {
+    "source": "insignes/castor.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/chat.png": {
+    "source": "insignes/chat.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/chien.png": {
+    "source": "insignes/chien.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/coyote.png": {
+    "source": "insignes/coyote.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/ecureuil.png": {
+    "source": "insignes/ecureuil.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/lapin.png": {
+    "source": "insignes/lapin.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/marmotte.png": {
+    "source": "insignes/marmotte.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/mouette.png": {
+    "source": "insignes/mouette.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/moufette.png": {
+    "source": "insignes/moufette.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/opossum.png": {
+    "source": "insignes/opossum.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/pigeon.png": {
+    "source": "insignes/pigeon.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/raton.png": {
+    "source": "insignes/raton.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "insignes/renard.png": {
+    "source": "insignes/renard.png",
+    "largeur": 2550,
+    "hauteur": 3300,
+    "style": {
+      "width": "87.89495281083299%",
+      "height": "113.74640951990152%",
+      "left": "6.086992203528929%",
+      "top": "-0.8929011079195703%"
+    }
+  },
+  "mal-aimes/01.png": {
+    "source": "mal-aimes/01.png",
+    "largeur": 1148,
+    "hauteur": 1371,
+    "style": {
+      "width": "72.34208552138034%",
+      "height": "86.39459864966241%",
+      "left": "13.92348087021756%",
+      "top": "6.61365341335334%"
+    }
+  },
+  "mal-aimes/02.png": {
+    "source": "mal-aimes/02.png",
+    "largeur": 1148,
+    "hauteur": 1371,
+    "style": {
+      "width": "72.34208552138034%",
+      "height": "86.39459864966241%",
+      "left": "13.92348087021756%",
+      "top": "6.61365341335334%"
+    }
+  },
+  "mal-aimes/03.png": {
+    "source": "mal-aimes/03.png",
+    "largeur": 1148,
+    "hauteur": 1371,
+    "style": {
+      "width": "72.34208552138034%",
+      "height": "86.39459864966241%",
+      "left": "13.92348087021756%",
+      "top": "6.61365341335334%"
+    }
+  },
+  "mal-aimes/04.png": {
+    "source": "mal-aimes/04.png",
+    "largeur": 1148,
+    "hauteur": 1371,
+    "style": {
+      "width": "72.34208552138034%",
+      "height": "86.39459864966241%",
+      "left": "13.92348087021756%",
+      "top": "6.61365341335334%"
+    }
+  }
+}

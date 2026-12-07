@@ -136,10 +136,16 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
             <div className="flex min-w-0 items-center gap-3"><Image src={`/images/boutique-demo/${p.images[0]}`} alt="" width={48} height={56} sizes="48px" loading="eager" className="h-14 w-12 shrink-0 rounded object-contain" /><div className="min-w-0"><Link href={`/boutique/produit/${p.id}`} className="font-semibold text-marine underline">{t(`produits.${p.id}.nom`)}</Link><p className="mt-1">{panier[p.id]} × {prix(p.prix)} = {prix(panier[p.id] * p.prix)}</p></div></div>
             {!caisse && <div className="flex items-center gap-3"><label className="text-sm">{t("quantite")}<input aria-label={t("quantiteProduit", { nom: t(`produits.${p.id}.nom`) })} type="number" min={0} max={99} value={panier[p.id]} onChange={e => modifier(p.id, Number(e.target.value))} className="ml-2 w-20 rounded-md border border-border p-2" /></label><button type="button" className="text-sm text-ciel underline" onClick={() => modifier(p.id, 0)}>{t("retirer")}</button></div>}
           </li>)}</ul>
-          <p className="my-6 text-xl font-semibold">{libelle("total")}: {prix(total)}</p>
           {paiementActif ? <>
-            <p className="mb-3">{t("paiement.expedition", { montant: prix(3) })}</p>
-            <p className="mb-5">{t("paiement.avantTaxes", { montant: prix(total + 3) })}</p>
+            <dl className="mt-6 grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-4 gap-y-3 text-base">
+              <dt>{t("paiement.total")}</dt>
+              <dd className="text-right whitespace-nowrap tabular-nums">{prix(total)}</dd>
+              <dt>{t("paiement.expedition")}</dt>
+              <dd className="text-right whitespace-nowrap tabular-nums">{prix(3)}</dd>
+              <dt className="border-t border-border pt-3 font-bold">{t("paiement.avantTaxes")}</dt>
+              <dd className="border-t border-border pt-3 text-right font-bold whitespace-nowrap tabular-nums">{prix(total + 3)}</dd>
+            </dl>
+            <p className="mt-2 mb-5 text-xs leading-relaxed text-muted">{t("paiement.noteTaxes")}</p>
             {contientExemple && <p role="alert" className="mb-4 text-red-700">{t("paiement.exemplesRefuses")}</p>}
             {erreurPaiement && <p role="alert" className="mb-4 text-red-700">{t("paiement.erreur")}</p>}
             <div className="flex flex-wrap items-center gap-2">
@@ -147,6 +153,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
               <Link href="/boutique" className={LIEN}>{t("continuer")}</Link>
             </div>
           </> : <>
+            <p className="my-6 text-xl font-semibold">{libelle("total")}: {prix(total)}</p>
             <p className="mb-5 text-sm text-muted">{t("simulation")}</p>
             <div className="flex flex-wrap gap-3">{caisse ? <><button type="button" className={BOUTON} onClick={() => { vider(); setTermine(true); }}>{t("simuler")}</button><Link href="/boutique/panier" className={LIEN}>{t("panier")}</Link></> : <><Link href="/boutique/caisse" className={BOUTON}>{t("allerCaisse")}</Link><button type="button" className={LIEN} onClick={vider}>{t("vider")}</button></>}</div>
           </>}

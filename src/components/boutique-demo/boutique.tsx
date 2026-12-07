@@ -5,7 +5,7 @@ import { VisuelProduit } from "./visuel-produit";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
-import { ANIMAUX_INSIGNES, CATEGORIES_DEMO, PRODUITS_DEMO, produitsApparentes } from "@/lib/boutique-demo";
+import { ANIMAUX_INSIGNES, categoriesBoutiqueTriees, PRODUITS_DEMO, produitsApparentes } from "@/lib/boutique-demo";
 
 import { expeditionPanierBoutique } from "@/lib/boutique-panier";
 
@@ -93,7 +93,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
   return <Section largeur="pleine">
     <nav aria-label={t("navigation")} className="mb-6 flex flex-wrap items-center gap-2">
       <Link href="/boutique" className={LIEN}>{t("tous")}</Link>
-      {CATEGORIES_DEMO.map(c => <Link key={c} href={`/boutique/categorie/${c}`} aria-current={categorie === c ? "page" : undefined} className={LIEN}>{t(`categories.${c}`)}</Link>)}
+      {categoriesBoutiqueTriees(locale, c => t(`categories.${c}`)).map(c => <Link key={c} href={`/boutique/categorie/${c}`} aria-current={categorie === c ? "page" : undefined} className={LIEN}>{t(`categories.${c}`)}</Link>)}
       <Link href="/boutique/panier" className={BOUTON}>{t("panierNombre", { nombre })}</Link>
     </nav>
     {mode === "test" && <p className="mb-4 font-bold">{t("paiement.modeTest")}</p>}

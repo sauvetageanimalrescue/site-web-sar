@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   IconChevronDown,
   IconMenu2,
@@ -10,14 +10,16 @@ import {
 import { Link, usePathname } from "@/i18n/navigation";
 import { Logo } from "@/components/logo";
 import { SelecteurLangue } from "@/components/selecteur-langue";
-import { MENU, LIENS_DIRECTS, MENU_CONNEXION, type SectionMenu } from "@/lib/menu";
+import { menuLocalise, LIENS_DIRECTS, MENU_CONNEXION, type SectionMenu } from "@/lib/menu";
 
 // Le menu Connexion se comporte comme les autres, mais il est rendu à la
 // suite des liens directs pour rester le dernier avant le sélecteur de langue.
-const SECTIONS_DEROULANTES: SectionMenu[] = [...MENU, MENU_CONNEXION];
 
 export function EnteteSite() {
   const t = useTranslations("nav");
+  const langue = useLocale();
+  const MENU = menuLocalise(langue, t);
+  const SECTIONS_DEROULANTES: SectionMenu[] = [...MENU, MENU_CONNEXION];
   const chemin = usePathname();
   const [mobileOuvert, setMobileOuvert] = useState(false);
   const [sectionOuverte, setSectionOuverte] = useState<string | null>(null);

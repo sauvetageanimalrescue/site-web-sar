@@ -4,7 +4,7 @@
 
 // href absent : le lien n'existe pas encore (page à venir), il s'affiche
 // dans le menu mais ne mène nulle part.
-import { BOUTIQUE_DEMO_ACTIVE } from "@/lib/boutique-demo";
+import { BOUTIQUE_DEMO_ACTIVE, CATEGORIES_DEMO, CLE_MENU_CATEGORIE, categoriesBoutiqueTriees } from "@/lib/boutique-demo";
 
 export type LienMenu = { cle: string; href?: string };
 // Une section porte soit une liste de liens, qui devient un menu déroulant,
@@ -101,13 +101,17 @@ export const MENU: SectionMenu[] = [
   },
   ...(BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique", liens: [
     { cle: "boutiqueTous", href: "/boutique" },
-    { cle: "boutiqueAutocollants", href: "/boutique/categorie/autocollants" },
-    { cle: "boutiqueMaison", href: "/boutique/categorie/maison" },
-    { cle: "boutiqueEpinglettes", href: "/boutique/categorie/epinglettes" },
-    { cle: "boutiqueVoiture", href: "/boutique/categorie/voiture" },
-    { cle: "boutiqueBureau", href: "/boutique/categorie/bureau" },
+    ...CATEGORIES_DEMO.map(c => ({ cle: CLE_MENU_CATEGORIE[c], href: `/boutique/categorie/${c}` })),
   ] }] : []),
 ];
+
+// Seule la boutique est alphabétique; les autres sections gardent leur ordre éditorial.
+export function menuLocalise(langue: string, traduire: (cle: string) => string): SectionMenu[] {
+  return MENU.map(section => section.cle !== "boutique" ? section : { ...section, liens: [
+    { cle: "boutiqueTous", href: "/boutique" },
+    ...categoriesBoutiqueTriees(langue, c => traduire(CLE_MENU_CATEGORIE[c])).map(c => ({ cle: CLE_MENU_CATEGORIE[c], href: `/boutique/categorie/${c}` })),
+  ] });
+}
 
 // Liens de premier niveau, hors menus déroulants.
 export const LIENS_DIRECTS: LienMenu[] = [

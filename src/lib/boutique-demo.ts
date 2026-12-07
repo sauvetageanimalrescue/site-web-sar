@@ -1,12 +1,17 @@
 // Mettre à false pour retirer la démonstration: menu désactivé et routes en 404.
 export const BOUTIQUE_DEMO_ACTIVE = true;
-export const CATEGORIES_DEMO = ["autocollants", "maison", "epinglettes", "voiture", "bureau"] as const;
+export const CATEGORIES_DEMO = ["autocollants", "bureau", "enfants", "epinglettes", "maison", "voiture"] as const;
+export const CLE_MENU_CATEGORIE = { autocollants: "boutiqueAutocollants", bureau: "boutiqueBureau", enfants: "boutiqueEnfants", epinglettes: "boutiqueEpinglettes", maison: "boutiqueMaison", voiture: "boutiqueVoiture" } as const;
+export function categoriesBoutiqueTriees(langue: string, libelle: (categorie: typeof CATEGORIES_DEMO[number]) => string) {
+  const comparaison = new Intl.Collator(langue, { sensitivity: "base" });
+  return [...CATEGORIES_DEMO].sort((a, b) => comparaison.compare(libelle(a), libelle(b)));
+}
 export const ANIMAUX_INSIGNES = ["bernache", "canard", "castor", "chat", "chien", "coyote", "ecureuil", "lapin", "marmotte", "mouette", "moufette", "opossum", "pigeon", "raton", "renard"] as const;
 export const DUOS_MAL_AIMES = ["raton-moufette", "raton-opossum", "moufette-opossum", "mouette-pigeon"] as const;
 type Produit = { id: string; categories: readonly string[]; prix: number | null; images: readonly string[]; enVente: boolean; ensemble?: boolean; insigne?: boolean; malaimes?: boolean };
 export const PRODUITS_DEMO: readonly Produit[] = [
-  { id: "ensemble-15-insignes-enfants", categories: ["autocollants"], prix: 98, enVente: true, images: ["ensemble-insignes-pile.png", ...ANIMAUX_INSIGNES.map(animal => `insignes/${animal}.png`)], ensemble: true, insigne: true },
-  ...ANIMAUX_INSIGNES.map(animal => ({ id: `insigne-enfants-${animal}`, categories: ["autocollants"], prix: 8, enVente: true, images: [`insignes/${animal}.png`], insigne: true })),
+  { id: "ensemble-15-insignes-enfants", categories: ["autocollants", "enfants"], prix: 98, enVente: true, images: ["ensemble-insignes-pile.png", ...ANIMAUX_INSIGNES.map(animal => `insignes/${animal}.png`)], ensemble: true, insigne: true },
+  ...ANIMAUX_INSIGNES.map(animal => ({ id: `insigne-enfants-${animal}`, categories: ["autocollants", "enfants"], prix: 8, enVente: true, images: [`insignes/${animal}.png`], insigne: true })),
   { id: "insigne-sar-socle-acrylique", categories: ["maison", "bureau"], prix: 14, enVente: true, images: ["insigne-sar-socle-acrylique.png"] },
   ...DUOS_MAL_AIMES.map((duo, i) => ({ id: `escouade-mal-aimes-${duo}`, categories: ["autocollants"], prix: 10, enVente: true, images: [`mal-aimes/0${i + 1}.png`], malaimes: true })),
   { id: "epinglette-sar-acrylique", categories: ["epinglettes"], prix: 8, enVente: true, images: ["epinglette-sar-acrylique.png"] },

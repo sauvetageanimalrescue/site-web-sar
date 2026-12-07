@@ -1,5 +1,5 @@
 ﻿import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   IconBrandFacebook,
   IconBrandInstagram,
@@ -9,7 +9,7 @@ import {
   IconMail,
 } from "@tabler/icons-react";
 import { Link } from "@/i18n/navigation";
-import { MENU } from "@/lib/menu";
+import { menuLocalise } from "@/lib/menu";
 import { ORGANISATION, lienTelephone } from "@/lib/constantes";
 
 const RESEAUX = [
@@ -26,6 +26,8 @@ const RESEAUX = [
 // barre de navigation.
 function ColonneMenu({ cles }: { cles: string[] }) {
   const t = useTranslations("nav");
+  const langue = useLocale();
+  const MENU = menuLocalise(langue, t);
   return (
     <div className="space-y-8">
       {cles.map((cle) => {

@@ -39,7 +39,8 @@
       "maison": "Maison",
       "epinglettes": "Épinglettes",
       "voiture": "Voiture",
-      "bureau": "Bureau"
+      "bureau": "Bureau",
+      "enfants": "Enfants"
     },
     "panier": "Panier de démonstration",
     "panierNombre": "Panier ({nombre})",
@@ -312,7 +313,8 @@
     "boutiqueMaison": "Maison",
     "boutiqueEpinglettes": "Épinglettes",
     "boutiqueVoiture": "Voiture",
-    "boutiqueBureau": "Bureau"
+    "boutiqueBureau": "Bureau",
+    "boutiqueEnfants": "Enfants"
   },
   "loterie": {
     "surtitre": "Loterie",

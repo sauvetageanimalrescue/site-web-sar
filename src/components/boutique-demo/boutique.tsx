@@ -9,8 +9,9 @@ import { ANIMAUX_INSIGNES, CATEGORIES_DEMO, PRODUITS_DEMO } from "@/lib/boutique
 
 type Panier = Record<string, number>;
 const Contexte = createContext<{ panier: Panier; charge: boolean; modifier: (id: string, quantite: number) => void; vider: () => void } | null>(null);
-const BOUTON = "inline-flex items-center justify-center rounded-md bg-ciel px-5 py-3 font-semibold text-white transition hover:bg-marine disabled:opacity-50";
-const LIEN = "rounded-md border border-border px-4 py-3 text-marine transition hover:bg-surface-2";
+const FORMAT_BOUTON = "inline-flex min-h-11 sm:min-h-9 items-center justify-center rounded-md border px-2.5 py-1.5 text-sm leading-5 font-semibold text-center transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ciel";
+const BOUTON = `${FORMAT_BOUTON} border-transparent bg-ciel text-white hover:bg-marine disabled:opacity-50`;
+const LIEN = `${FORMAT_BOUTON} border-border text-marine hover:bg-surface-2`;
 
 function ApercuEnsemble({ compact = false }: { compact?: boolean }) {
   const t = useTranslations("boutiqueDemo");
@@ -92,16 +93,17 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
   }
 
   return <Section largeur="pleine">
-    <div className="mb-7 rounded-md border border-ciel bg-surface-2 p-4" role="note">
-      <p className="font-semibold text-marine">{libelle("titre")}</p>
-      <p className="mt-1 text-sm">{libelle("avertissement")}</p>
-      {mode === "test" && <p className="mt-2 font-bold">{t("paiement.modeTest")}</p>}
-    </div>
-    <nav aria-label={t("navigation")} className="mb-8 flex flex-wrap items-center gap-3">
+    <nav aria-label={t("navigation")} className="mb-6 flex flex-wrap items-center gap-2">
       <Link href="/boutique" className={LIEN}>{t("tous")}</Link>
       {CATEGORIES_DEMO.map(c => <Link key={c} href={`/boutique/categorie/${c}`} aria-current={categorie === c ? "page" : undefined} className={LIEN}>{t(`categories.${c}`)}</Link>)}
       <Link href="/boutique/panier" className={BOUTON}>{t("panierNombre", { nombre })}</Link>
     </nav>
+    {!commande && <div className="mb-7 rounded-md border border-ciel bg-surface-2 p-4" role="note">
+      <p className="font-semibold text-marine">{libelle("titre")}</p>
+      <p className="mt-1 text-sm">{libelle("avertissement")}</p>
+      {mode === "test" && <p className="mt-2 font-bold">{t("paiement.modeTest")}</p>}
+    </div>}
+    {commande && mode === "test" && <p className="mb-4 font-bold">{t("paiement.modeTest")}</p>}
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
       {produit.ensemble ? <ApercuEnsemble /> : <div>
@@ -143,13 +145,16 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
             <p className="mb-5">{t("paiement.avantTaxes", { montant: prix(total + 3) })}</p>
             {contientExemple && <p role="alert" className="mb-4 text-red-700">{t("paiement.exemplesRefuses")}</p>}
             {erreurPaiement && <p role="alert" className="mb-4 text-red-700">{t("paiement.erreur")}</p>}
-            <button type="button" className={BOUTON} disabled={contientExemple || attentePaiement} onClick={payer}>{t(attentePaiement ? "paiement.attente" : "paiement.payer")}</button>
+            <div className="flex flex-wrap items-center gap-2">
+              <button type="button" className={BOUTON} disabled={contientExemple || attentePaiement} onClick={payer}>{t(attentePaiement ? "paiement.attente" : "paiement.payer")}</button>
+              <Link href="/boutique" className={LIEN}>{t("continuer")}</Link>
+            </div>
           </> : <>
             <p className="mb-5 text-sm text-muted">{t("simulation")}</p>
             <div className="flex flex-wrap gap-3">{caisse ? <><button type="button" className={BOUTON} onClick={() => { vider(); setTermine(true); }}>{t("simuler")}</button><Link href="/boutique/panier" className={LIEN}>{t("panier")}</Link></> : <><Link href="/boutique/caisse" className={BOUTON}>{t("allerCaisse")}</Link><button type="button" className={LIEN} onClick={vider}>{t("vider")}</button></>}</div>
           </>}
         </>}
-        <Link href="/boutique" className="mt-6 inline-block text-ciel underline">{t("continuer")}</Link>
+        {(!paiementActif || !lignes.length) && <Link href="/boutique" className={`${LIEN} mt-6`}>{t("continuer")}</Link>}
       </>}
     </div> : <>
       <h1 className="mb-7 font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>

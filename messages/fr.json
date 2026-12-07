@@ -137,6 +137,22 @@
       "insigne-sar-socle-acrylique": {
         "nom": "Insigne SAR sur socle en acrylique",
         "description": "L’insigne de Sauvetage Animal Rescue est imprimé en couleurs sous l’acrylique transparent, ce qui protège le motif et lui donne un fini brillant. La pièce légère est découpée au contour de l’insigne. Le socle en acrylique est inclus pour l’exposer sur un bureau, une tablette ou une table. Dimensions: 76 × 102 mm (2,99 × 4,02 po)."
+      },
+      "escouade-mal-aimes-raton-moufette": {
+        "nom": "Autocollant Escouade Mal-Aimés · Raton laveur et moufette",
+        "description": "Le duo « Raton laveur et moufette » rejoint l’Escouade Mal-Aimés de Sauvetage Animal Rescue. Cet autocollant en forme de bouclier met à l’honneur deux animaux souvent mal compris, représentés en tenue de sauvetage. Un modèle pour afficher votre soutien à toute la faune."
+      },
+      "escouade-mal-aimes-raton-opossum": {
+        "nom": "Autocollant Escouade Mal-Aimés · Raton laveur et opossum",
+        "description": "Le duo « Raton laveur et opossum » rejoint l’Escouade Mal-Aimés de Sauvetage Animal Rescue. Cet autocollant en forme de bouclier met à l’honneur deux animaux souvent mal compris, représentés en tenue de sauvetage. Un modèle pour afficher votre soutien à toute la faune."
+      },
+      "escouade-mal-aimes-moufette-opossum": {
+        "nom": "Autocollant Escouade Mal-Aimés · Moufette et opossum",
+        "description": "Le duo « Moufette et opossum » rejoint l’Escouade Mal-Aimés de Sauvetage Animal Rescue. Cet autocollant en forme de bouclier met à l’honneur deux animaux souvent mal compris, représentés en tenue de sauvetage. Un modèle pour afficher votre soutien à toute la faune."
+      },
+      "escouade-mal-aimes-mouette-pigeon": {
+        "nom": "Autocollant Escouade Mal-Aimés · Mouette et pigeon",
+        "description": "Le duo « Mouette et pigeon » rejoint l’Escouade Mal-Aimés de Sauvetage Animal Rescue. Cet autocollant en forme de bouclier met à l’honneur deux animaux souvent mal compris, représentés en tenue de sauvetage. Un modèle pour afficher votre soutien à toute la faune."
       }
     },
     "collection": "Autocollants insignes enfants",
@@ -173,7 +189,10 @@
       "raton": "Raton laveur",
       "renard": "Renard"
     },
-    "achatIndisponible": "Achat indisponible pour le moment."
+    "achatIndisponible": "Achat indisponible pour le moment.",
+    "collectionMalAimes": "Escouade Mal-Aimés",
+    "dimensionsMalAimes": "Largeur approximative de 95 mm (3,74 po), hauteur de 120 mm (4,72 po).",
+    "largeurMalAimesEstimee": "Largeur estimée à partir du contour du visuel, à confirmer à la réception de l’échantillon."
   },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",

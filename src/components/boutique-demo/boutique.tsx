@@ -99,7 +99,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
         {produit.images.length > 1 && <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`)} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><Image src={`/images/boutique-demo/${f}`} alt="" width={96} height={96} className="aspect-square w-full object-contain" /></button>)}</div>}
       </div>
       <div className="space-y-5">
-        <p className="text-sm font-semibold text-muted">{t(produit.insigne ? "collection" : `categories.${produit.categorie}`)}</p>
+        <p className="text-sm font-semibold text-muted">{t(produit.malaimes ? "collectionMalAimes" : produit.insigne ? "collection" : `categories.${produit.categorie}`)}</p>
         <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>
         <p className="text-2xl font-semibold">{prix(produit.prix)}</p>
         <p className="paragraphe">{t(`produits.${produit.id}.description`)}</p>
@@ -107,10 +107,11 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
           <h2 className="mb-3 text-lg font-semibold text-marine">{t("modelesInclus")}</h2>
           <ul className="list-disc space-y-1 pl-5">{ANIMAUX_INSIGNES.map(animal => <li key={animal}><Link href={`/boutique/produit/insigne-enfants-${animal}`} className="text-ciel underline">{t(`animaux.${animal}`)}</Link></li>)}</ul>
         </div>}
-        {produit.insigne && <div>
+        {(produit.insigne || produit.malaimes) && <div>
           <h2 className="mb-3 text-lg font-semibold text-marine">{t("caracteristiquesTitre")}</h2>
           <ul className="list-disc space-y-2 pl-5">
-            <li>{t(produit.ensemble ? "hauteurEnsemble" : "hauteurInsigne")}</li>
+            <li>{t(produit.malaimes ? "dimensionsMalAimes" : produit.ensemble ? "hauteurEnsemble" : "hauteurInsigne")}</li>
+            {produit.malaimes && <li>{t("largeurMalAimesEstimee")}</li>}
             {(t.raw("caracteristiquesInsignes") as string[]).map(texte => <li key={texte}>{texte}</li>)}
           </ul>
         </div>}
@@ -160,11 +161,11 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUITS_DEMO.filter(p => !categorie || p.categorie === categorie).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="group overflow-hidden rounded-lg border border-border bg-white">
           <Image src={`/images/boutique-demo/${p.images[0]}`} alt={t(`produits.${p.id}.nom`)} width={800} height={800} className="aspect-square w-full object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
-          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : p.insigne ? libelle("insigneAvis") : t("fictif")}</p></div>
+          <div className="space-y-2 p-5"><p className="text-sm text-muted">{t(p.malaimes ? "collectionMalAimes" : p.insigne ? "collection" : `categories.${p.categorie}`)}</p><h2 className="text-xl font-semibold text-marine group-hover:underline">{t(`produits.${p.id}.nom`)}</h2><p>{prix(p.prix)}</p><p className="text-xs text-muted">{p.prix === null ? t("achatIndisponible") : p.insigne ? libelle("insigneAvis") : t("fictif")}</p></div>
         </Link>)}
       </div>
     </>}
-    {produit?.insigne && <section aria-labelledby="produits-apparentes" className="mt-12 border-t border-border pt-8">
+    {(produit?.insigne || produit?.malaimes) && <section aria-labelledby="produits-apparentes" className="mt-12 border-t border-border pt-8">
       <h2 id="produits-apparentes" className="mb-6 text-xl font-semibold text-marine">{t("produitsApparentes")}</h2>
       <div className="grid gap-4 sm:grid-cols-3">{produitsApparentes(produit.id).map(p => <Link key={p.id} href={`/boutique/produit/${p.id}`} className="flex items-center gap-4 rounded-lg border border-border bg-white p-3 hover:border-ciel sm:block">
         <Image src={`/images/boutique-demo/${p.images[0]}`} alt="" width={240} height={240} className="h-24 w-20 shrink-0 object-contain sm:h-44 sm:w-full" sizes="(max-width: 640px) 80px, 240px" />

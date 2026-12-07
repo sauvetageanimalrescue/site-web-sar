@@ -137,6 +137,22 @@
       "insigne-sar-socle-acrylique": {
         "nom": "Insignia SAR de acrílico con base",
         "description": "La insignia de Sauvetage Animal Rescue está impresa a todo color bajo el acrílico transparente, que protege el diseño y le da un acabado brillante. La pieza ligera está recortada siguiendo el contorno de la insignia. Incluye una base de acrílico para exhibirla sobre un escritorio, una repisa o una mesa. Dimensiones: 76 × 102 mm (2,99 × 4,02 pulg)."
+      },
+      "escouade-mal-aimes-raton-moufette": {
+        "nom": "Pegatina Escouade Mal-Aimés · Mapache y mofeta",
+        "description": "El dúo «Mapache y mofeta» forma parte de la colección Escouade Mal-Aimés de Sauvetage Animal Rescue. Esta pegatina con forma de escudo celebra a dos animales a menudo incomprendidos, vestidos con equipo de rescate. Un diseño para mostrar tu apoyo a toda la fauna."
+      },
+      "escouade-mal-aimes-raton-opossum": {
+        "nom": "Pegatina Escouade Mal-Aimés · Mapache y zarigüeya",
+        "description": "El dúo «Mapache y zarigüeya» forma parte de la colección Escouade Mal-Aimés de Sauvetage Animal Rescue. Esta pegatina con forma de escudo celebra a dos animales a menudo incomprendidos, vestidos con equipo de rescate. Un diseño para mostrar tu apoyo a toda la fauna."
+      },
+      "escouade-mal-aimes-moufette-opossum": {
+        "nom": "Pegatina Escouade Mal-Aimés · Mofeta y zarigüeya",
+        "description": "El dúo «Mofeta y zarigüeya» forma parte de la colección Escouade Mal-Aimés de Sauvetage Animal Rescue. Esta pegatina con forma de escudo celebra a dos animales a menudo incomprendidos, vestidos con equipo de rescate. Un diseño para mostrar tu apoyo a toda la fauna."
+      },
+      "escouade-mal-aimes-mouette-pigeon": {
+        "nom": "Pegatina Escouade Mal-Aimés · Gaviota y paloma",
+        "description": "El dúo «Gaviota y paloma» forma parte de la colección Escouade Mal-Aimés de Sauvetage Animal Rescue. Esta pegatina con forma de escudo celebra a dos animales a menudo incomprendidos, vestidos con equipo de rescate. Un diseño para mostrar tu apoyo a toda la fauna."
       }
     },
     "collection": "Pegatinas de insignias infantiles",
@@ -173,7 +189,10 @@
       "raton": "Mapache",
       "renard": "Zorro"
     },
-    "achatIndisponible": "La compra aún no está disponible."
+    "achatIndisponible": "La compra aún no está disponible.",
+    "collectionMalAimes": "Escouade Mal-Aimés",
+    "dimensionsMalAimes": "Ancho aproximado de 95 mm (3,74 pulg), altura de 120 mm (4,72 pulg).",
+    "largeurMalAimesEstimee": "Ancho estimado a partir del contorno de la ilustración, pendiente de confirmar al recibir la muestra."
   },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",

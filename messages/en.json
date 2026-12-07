@@ -137,6 +137,22 @@
       "insigne-sar-socle-acrylique": {
         "nom": "SAR acrylic badge with stand",
         "description": "The Sauvetage Animal Rescue badge is printed in colour beneath clear acrylic, protecting the design and giving it a glossy finish. The lightweight piece is cut to the outline of the badge. An acrylic base is included for display on a desk, shelf or table. Dimensions: 76 × 102 mm (2.99 × 4.02 in)."
+      },
+      "escouade-mal-aimes-raton-moufette": {
+        "nom": "Escouade Mal-Aimés sticker · Raccoon and skunk",
+        "description": "The “Raccoon and skunk” duo joins Sauvetage Animal Rescue’s Escouade Mal-Aimés collection. This shield-shaped sticker celebrates two often misunderstood animals dressed in rescue gear. A design to show your support for all wildlife."
+      },
+      "escouade-mal-aimes-raton-opossum": {
+        "nom": "Escouade Mal-Aimés sticker · Raccoon and opossum",
+        "description": "The “Raccoon and opossum” duo joins Sauvetage Animal Rescue’s Escouade Mal-Aimés collection. This shield-shaped sticker celebrates two often misunderstood animals dressed in rescue gear. A design to show your support for all wildlife."
+      },
+      "escouade-mal-aimes-moufette-opossum": {
+        "nom": "Escouade Mal-Aimés sticker · Skunk and opossum",
+        "description": "The “Skunk and opossum” duo joins Sauvetage Animal Rescue’s Escouade Mal-Aimés collection. This shield-shaped sticker celebrates two often misunderstood animals dressed in rescue gear. A design to show your support for all wildlife."
+      },
+      "escouade-mal-aimes-mouette-pigeon": {
+        "nom": "Escouade Mal-Aimés sticker · Gull and pigeon",
+        "description": "The “Gull and pigeon” duo joins Sauvetage Animal Rescue’s Escouade Mal-Aimés collection. This shield-shaped sticker celebrates two often misunderstood animals dressed in rescue gear. A design to show your support for all wildlife."
       }
     },
     "collection": "Children’s badge stickers",
@@ -173,7 +189,10 @@
       "raton": "Raccoon",
       "renard": "Fox"
     },
-    "achatIndisponible": "Not available for purchase yet."
+    "achatIndisponible": "Not available for purchase yet.",
+    "collectionMalAimes": "Escouade Mal-Aimés",
+    "dimensionsMalAimes": "Approximate width: 95 mm (3.74 in). Height: 120 mm (4.72 in).",
+    "largeurMalAimesEstimee": "Width estimated from the artwork outline, to be confirmed when the sample arrives."
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",

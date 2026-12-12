@@ -5,7 +5,7 @@ Les quatre photos IMG_0121, IMG_0122, IMG_0124 et IMG_0125 et les vidéos IMG_01
 `scripts/preparer-medias-socle.cjs` crée les dérivés dans `public/images/boutique-demo/socle`. Il utilise Sharp et un exécutable FFmpeg indiqué par `FFMPEG`; le dossier source peut être indiqué par `SOURCES_MEDIAS`. Les coordonnées des recadrages sont explicites et reproductibles. Aucune génération, correction du dessin ou modification des couleurs n’est appliquée.
 
 - Photos WebP carrées de 1200 × 1200 pixels. IMG_0124 est la photo principale; les trois autres sont accessibles en galerie. La photo principale est aussi utilisée dans le catalogue et le panier.
-- Vidéos MP4 H.264/AAC de 960 × 960 pixels avec démarrage rapide. Les deux séquences sont conservées dans leur durée complète, avec leur piste audio. Le lecteur démarre automatiquement en sourdine dès le clic sur sa miniature, avec commandes natives. Aucune vidéo ne démarre à l’ouverture de la fiche.
+- Vidéos MP4 H.264 de 960 × 960 pixels avec démarrage rapide. Les deux séquences sont conservées dans leur durée complète, sans piste audio. Le lecteur démarre automatiquement en sourdine dès le clic sur sa miniature, avec commandes natives. Aucune vidéo ne démarre à l’ouverture de la fiche.
 - La vidéo de manipulation est recadrée dans un carré de 1080 pixels, à 440 pixels du haut, sans marges grises. Le cadrage est plus serré pendant les gros plans, conformément au choix du propriétaire. Aucune reconstruction n’est effectuée.
 - La vidéo dans le sapin utilise un recadrage carré de 900 pixels avant redimensionnement.
 - Les métadonnées photographiques et les métadonnées de localisation des vidéos ne sont pas publiées.

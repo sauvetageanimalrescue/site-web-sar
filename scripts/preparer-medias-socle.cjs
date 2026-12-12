@@ -23,8 +23,8 @@ const photos = [
     ['0123','presentation-carree','crop=1080:1080:0:440,scale=960:960'],
     ['0126','suspension','crop=900:900:120:570,scale=960:960'],
   ]) {
-    const sortie=path.join(dossier, `${nom}.mp4`);
-    execFileSync(ffmpeg,['-y','-v','error','-i',path.join(sources,`IMG_${numero}.MOV`),'-map','0:v:0','-map','0:a:0?','-map_metadata','-1','-vf',filtre,'-c:v','libx264','-preset','medium','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-b:a','96k','-movflags','+faststart',sortie],{stdio:'inherit'});
+    const sortie=path.join(dossier, `${nom}-sans-son.mp4`);
+    execFileSync(ffmpeg,['-y','-v','error','-i',path.join(sources,`IMG_${numero}.MOV`),'-map','0:v:0','-an','-map_metadata','-1','-vf',filtre,'-c:v','libx264','-preset','medium','-crf','23','-pix_fmt','yuv420p','-movflags','+faststart',sortie],{stdio:'inherit'});
     execFileSync(ffmpeg,['-y','-v','error','-i',sortie,'-frames:v','1',path.join(dossier,`${nom}.webp`)],{stdio:'inherit'});
   }
   console.log('Quatre photos et deux vidéos carrées créées; originaux préservés.');

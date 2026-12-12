@@ -10,7 +10,9 @@ export function GalerieProduit({ produit }: { produit: typeof PRODUITS_DEMO[numb
   const [vue, setVue] = useState(0);
   const titre = t(`produits.${produit.id}.nom`);
   const medias = [
-    ...produit.images.map((fichier, i) => ({ fichier, video: "", libelle: produit.ensemble
+    ...produit.images.map((fichier, i) => ({ fichier, video: "", libelle: fichier.startsWith("exemples/")
+      ? t(`galerie.${fichier.slice(9, -5)}`)
+      : produit.ensemble
       ? (i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`))
       : t("galerie.photo", { nom: titre, numero: i + 1 }) })),
     ...(produit.videos ?? []).map(v => ({ fichier: v.affiche, video: v.fichier, libelle: t(`galerie.${v.libelle}`) })),

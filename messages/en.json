@@ -217,7 +217,15 @@
       "photo": "{nom}, photo {numero}",
       "presentation": "Presentation video: front, back and thickness",
       "suspension": "Video of the badge hanging on the tree",
-      "ouvrirVideo": "Open video"
+      "ouvrirVideo": "Open video",
+      "enfants-main": "Kids series example: Fox sticker held in hand",
+      "enfants-lave-vaisselle": "Kids series example: sticker on a bottle in the dishwasher",
+      "enfants-cuisine": "Kids series example: sticker on a bottle in the kitchen",
+      "mal-aimes-main": "Mal-Aimés series example: Raccoon and Skunk sticker held in hand",
+      "mal-aimes-voiture": "Mal-Aimés series example: sticker on a car",
+      "mal-aimes-detail": "Mal-Aimés series example: close-up of the sticker on a car",
+      "videoEnfants": "Video: handling a kids series sticker",
+      "videoMalAimes": "Video: handling a Mal-Aimés series sticker"
     }
   },
   "paiementFormation": {

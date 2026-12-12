@@ -217,7 +217,15 @@
       "photo": "{nom}, foto {numero}",
       "presentation": "Vídeo de presentación: frente, reverso y grosor",
       "suspension": "Vídeo de la insignia colgada en el árbol",
-      "ouvrirVideo": "Abrir vídeo"
+      "ouvrirVideo": "Abrir vídeo",
+      "enfants-main": "Ejemplo de la serie infantil: pegatina de zorro en la mano",
+      "enfants-lave-vaisselle": "Ejemplo de la serie infantil: pegatina en una botella en el lavavajillas",
+      "enfants-cuisine": "Ejemplo de la serie infantil: pegatina en una botella en la cocina",
+      "mal-aimes-main": "Ejemplo de la serie Mal-Aimés: pegatina de mapache y mofeta en la mano",
+      "mal-aimes-voiture": "Ejemplo de la serie Mal-Aimés: pegatina en un coche",
+      "mal-aimes-detail": "Ejemplo de la serie Mal-Aimés: detalle de la pegatina en un coche",
+      "videoEnfants": "Vídeo: manipulación de una pegatina de la serie infantil",
+      "videoMalAimes": "Vídeo: manipulación de una pegatina de la serie Mal-Aimés"
     }
   },
   "paiementFormation": {

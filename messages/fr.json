@@ -217,7 +217,15 @@
       "photo": "{nom}, photo {numero}",
       "presentation": "Vidéo de présentation : face, dos et épaisseur",
       "suspension": "Vidéo de l’insigne suspendu dans le sapin",
-      "ouvrirVideo": "Ouvrir la vidéo"
+      "ouvrirVideo": "Ouvrir la vidéo",
+      "enfants-main": "Exemple de la série enfants : autocollant Renard en main",
+      "enfants-lave-vaisselle": "Exemple de la série enfants : autocollant sur une bouteille dans le lave-vaisselle",
+      "enfants-cuisine": "Exemple de la série enfants : autocollant sur une bouteille dans la cuisine",
+      "mal-aimes-main": "Exemple de la série Mal-Aimés : autocollant Raton laveur et moufette en main",
+      "mal-aimes-voiture": "Exemple de la série Mal-Aimés : autocollant sur une voiture",
+      "mal-aimes-detail": "Exemple de la série Mal-Aimés : détail de l’autocollant sur une voiture",
+      "videoEnfants": "Vidéo : manipulation d’un autocollant de la série enfants",
+      "videoMalAimes": "Vidéo : manipulation d’un autocollant de la série Mal-Aimés"
     }
   },
   "paiementFormation": {

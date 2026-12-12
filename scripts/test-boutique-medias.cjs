@@ -45,7 +45,7 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     assert((await page.locator('main img').first().getAttribute('src')).includes('principal.webp'));
     await page.goto(`${base}/fr/boutique/produit/ensemble-15-insignes-enfants`);
     const ensemble=page.locator('[data-galerie-produit]');
-    assert.equal(await ensemble.locator('button').count(),16);
+    assert.equal(await ensemble.locator('button').count(),20);
     await ensemble.locator('button').nth(1).click();
     await ensemble.locator('img').first().evaluate(e=>e.decode());
     assert((await ensemble.locator('img').first().getAttribute('alt')).toLowerCase().includes('bernache'));

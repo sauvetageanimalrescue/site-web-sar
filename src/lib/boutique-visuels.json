@@ -350,5 +350,93 @@
       "left": "0%",
       "top": "0%"
     }
+  },
+  "exemples/enfants-main.webp": {
+    "source": "exemples/enfants-main.webp",
+    "largeur": 1200,
+    "hauteur": 1200,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  "exemples/enfants-lave-vaisselle.webp": {
+    "source": "exemples/enfants-lave-vaisselle.webp",
+    "largeur": 1200,
+    "hauteur": 1200,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  "exemples/enfants-cuisine.webp": {
+    "source": "exemples/enfants-cuisine.webp",
+    "largeur": 1200,
+    "hauteur": 1200,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  "exemples/mal-aimes-main.webp": {
+    "source": "exemples/mal-aimes-main.webp",
+    "largeur": 1200,
+    "hauteur": 1200,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  "exemples/mal-aimes-voiture.webp": {
+    "source": "exemples/mal-aimes-voiture.webp",
+    "largeur": 1200,
+    "hauteur": 1200,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  "exemples/mal-aimes-detail.webp": {
+    "source": "exemples/mal-aimes-detail.webp",
+    "largeur": 1200,
+    "hauteur": 1200,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  "exemples/enfants-video.webp": {
+    "source": "exemples/enfants-video.webp",
+    "largeur": 960,
+    "hauteur": 960,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
+  },
+  "exemples/mal-aimes-video.webp": {
+    "source": "exemples/mal-aimes-video.webp",
+    "largeur": 960,
+    "hauteur": 960,
+    "style": {
+      "width": "100%",
+      "height": "100%",
+      "left": "0%",
+      "top": "0%"
+    }
   }
 }

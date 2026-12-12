@@ -1,4 +1,4 @@
-﻿import Image from "next/image";
+﻿
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -7,18 +7,18 @@ import { CarteImage, GrilleCartes } from "@/components/cartes";
 import { CompteurSauvetages } from "@/components/compteur-sauvetages";
 import { StatistiquesDirect } from "@/components/statistiques-direct";
 import { lireStatistiques } from "@/lib/statistiques";
-import { WidgetTirage } from "@/components/lotterie/widget-tirage";
+
 
 // Le compteur ne doit jamais rester figé sur la photographie d'un déploiement.
 export const dynamic = "force-dynamic";
 
-// Deux rangées de quatre, séparées par une déclaration. La première regroupe
+// Trois rangées de quatre, séparées par une déclaration. La première regroupe
 // les gestes que le visiteur peut poser tout de suite, la seconde ce que
 // l'organisation offre.
 const CARTES = [
-  { cle: "signalement", href: "/signalement", image: "/images/carte-signalement.jpg" },
   { cle: "membre", href: "/membre", image: "/images/carte-membre-2026.jpg" },
   { cle: "dons", href: "/dons", image: "/images/carte-dons.jpg" },
+  { cle: "boutique", href: "/boutique", image: "/images/carte-boutique.webp" },
   { cle: "recrutement", href: "/recrutement", image: "/images/carte-benevole.jpg" },
   { cle: "services", href: "/services", image: "/images/carte-services.jpg" },
   { cle: "solutions", href: "/solutions", image: "/images/carte-secteurs.jpg" },
@@ -121,19 +121,12 @@ export default async function PageAccueil({ params }: PageProps<"/[locale]">) {
   setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: "accueil" });
-  const loterie = await getTranslations({ locale, namespace: "loterie" });
+
   const stats = await lireStatistiques();
 
   return (
     <>
       <Hero />
-      <section aria-label={loterie("titre")} className="mx-auto max-w-7xl px-4 pt-8">
-        <WidgetTirage
-          format="banner"
-          chargement={loterie("widgetChargement")}
-          erreur={loterie("widgetErreur")}
-        />
-      </section>
       {/* La déclaration coupe la grille en deux : sur un téléphone, huit
           cartes à la suite se traversent sans jamais rencontrer de texte. */}
       <Cartes debut={0} fin={4} />

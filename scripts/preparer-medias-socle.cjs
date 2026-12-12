@@ -11,7 +11,6 @@ const photos = [
   ['0124', 'principal', 476, 1714, 2285],
   ['0122', 'profil', 35, 1285, 3142],
   ['0121', 'face', 35, 1380, 3142],
-  ['0120', 'face-detail', 35, 1380, 3142],
   ['0125', 'sapin', 302, 1109, 1949],
 ];
 (async () => {
@@ -21,12 +20,12 @@ const photos = [
       .webp({quality:88}).toFile(path.join(dossier, `${nom}.webp`));
   }
   for (const [numero, nom, filtre] of [
-    ['0123','presentation','crop=1080:1600:0:160,pad=1600:1600:260:0:color=0xf3f3f3,scale=960:960'],
+    ['0123','presentation-carree','crop=1080:1080:0:440,scale=960:960'],
     ['0126','suspension','crop=900:900:120:570,scale=960:960'],
   ]) {
     const sortie=path.join(dossier, `${nom}.mp4`);
     execFileSync(ffmpeg,['-y','-v','error','-i',path.join(sources,`IMG_${numero}.MOV`),'-map','0:v:0','-map','0:a:0?','-map_metadata','-1','-vf',filtre,'-c:v','libx264','-preset','medium','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-b:a','96k','-movflags','+faststart',sortie],{stdio:'inherit'});
     execFileSync(ffmpeg,['-y','-v','error','-i',sortie,'-frames:v','1',path.join(dossier,`${nom}.webp`)],{stdio:'inherit'});
   }
-  console.log('Cinq photos et deux vidéos carrées créées; originaux préservés.');
+  console.log('Quatre photos et deux vidéos carrées créées; originaux préservés.');
 })().catch(e=>{console.error(e);process.exit(1)});

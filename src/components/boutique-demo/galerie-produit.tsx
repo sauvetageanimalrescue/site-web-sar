@@ -17,7 +17,7 @@ export function GalerieProduit({ produit }: { produit: typeof PRODUITS_DEMO[numb
   ];
   const media = medias[vue] ?? medias[0];
   return <div data-galerie-produit>
-    {media.video ? <video key={media.video} data-video-produit controls playsInline muted preload="none"
+    {media.video ? <video key={media.video} data-video-produit controls playsInline muted autoPlay preload="none"
       poster={`/images/boutique-demo/${media.fichier}`} aria-label={media.libelle}
       className="aspect-square w-full rounded-lg bg-[#f3f3f3] object-contain" width={960} height={960}>
       <source src={`/images/boutique-demo/${media.video}`} type="video/mp4" />

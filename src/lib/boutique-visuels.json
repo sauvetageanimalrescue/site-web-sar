@@ -329,8 +329,8 @@
       "top": "0%"
     }
   },
-  "socle/presentation.webp": {
-    "source": "socle/presentation.webp",
+  "socle/presentation-carree.webp": {
+    "source": "socle/presentation-carree.webp",
     "largeur": 960,
     "hauteur": 960,
     "style": {

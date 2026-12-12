@@ -212,7 +212,13 @@
     "achatIndisponible": "Achat indisponible pour le moment.",
     "collectionMalAimes": "Escouade Mal-Aimés",
     "dimensionsMalAimes": "Hauteur de 120 mm (4,72 po), largeur de 96 mm (3,78 po).",
-    "categorieVide": "Aucun produit dans cette catégorie pour le moment."
+    "categorieVide": "Aucun produit dans cette catégorie pour le moment.",
+    "galerie": {
+      "photo": "{nom}, photo {numero}",
+      "presentation": "Vidéo de présentation : face, dos et épaisseur",
+      "suspension": "Vidéo de l’insigne suspendu dans le sapin",
+      "ouvrirVideo": "Ouvrir la vidéo"
+    }
   },
   "paiementFormation": {
     "reserver": "Réserver ma place • {montant}",

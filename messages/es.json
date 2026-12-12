@@ -212,7 +212,13 @@
     "achatIndisponible": "La compra aún no está disponible.",
     "collectionMalAimes": "Escouade Mal-Aimés",
     "dimensionsMalAimes": "Altura de 120 mm (4,72 pulg), ancho de 96 mm (3,78 pulg).",
-    "categorieVide": "Por el momento no hay productos en esta categoría."
+    "categorieVide": "Por el momento no hay productos en esta categoría.",
+    "galerie": {
+      "photo": "{nom}, foto {numero}",
+      "presentation": "Vídeo de presentación: frente, reverso y grosor",
+      "suspension": "Vídeo de la insignia colgada en el árbol",
+      "ouvrirVideo": "Abrir vídeo"
+    }
   },
   "paiementFormation": {
     "reserver": "Reservar mi plaza • {montant}",

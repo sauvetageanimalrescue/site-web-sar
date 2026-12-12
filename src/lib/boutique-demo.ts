@@ -8,11 +8,11 @@ export function categoriesBoutiqueTriees(langue: string, libelle: (categorie: ty
 }
 export const ANIMAUX_INSIGNES = ["bernache", "canard", "castor", "chat", "chien", "coyote", "ecureuil", "lapin", "marmotte", "mouette", "moufette", "opossum", "pigeon", "raton", "renard"] as const;
 export const DUOS_MAL_AIMES = ["raton-moufette", "raton-opossum", "moufette-opossum", "mouette-pigeon"] as const;
-type Produit = { id: string; categories: readonly string[]; prix: number | null; images: readonly string[]; enVente: boolean; ensemble?: boolean; insigne?: boolean; malaimes?: boolean };
+type Produit = { id: string; categories: readonly string[]; prix: number | null; images: readonly string[]; videos?: readonly { fichier: string; affiche: string; libelle: string }[]; enVente: boolean; ensemble?: boolean; insigne?: boolean; malaimes?: boolean };
 export const PRODUITS_DEMO: readonly Produit[] = [
   { id: "ensemble-15-insignes-enfants", categories: ["autocollants", "enfants"], prix: 98, enVente: true, images: ["ensemble-insignes-pile.png", ...ANIMAUX_INSIGNES.map(animal => `insignes/${animal}.png`)], ensemble: true, insigne: true },
   ...ANIMAUX_INSIGNES.map(animal => ({ id: `insigne-enfants-${animal}`, categories: ["autocollants", "enfants"], prix: 8, enVente: true, images: [`insignes/${animal}.png`], insigne: true })),
-  { id: "insigne-sar-socle-acrylique", categories: ["maison", "bureau"], prix: 14, enVente: true, images: ["insigne-sar-socle-acrylique.png"] },
+  { id: "insigne-sar-socle-acrylique", categories: ["maison", "bureau"], prix: 14, enVente: true, images: ["socle/principal.webp", "socle/profil.webp", "socle/face.webp", "socle/face-detail.webp", "socle/sapin.webp"], videos: [{ fichier: "socle/presentation.mp4", affiche: "socle/presentation.webp", libelle: "presentation" }, { fichier: "socle/suspension.mp4", affiche: "socle/suspension.webp", libelle: "suspension" }] },
   ...DUOS_MAL_AIMES.map((duo, i) => ({ id: `escouade-mal-aimes-${duo}`, categories: ["autocollants"], prix: 10, enVente: true, images: [`mal-aimes/0${i + 1}.png`], malaimes: true })),
   { id: "epinglette-sar-acrylique", categories: ["epinglettes"], prix: 8, enVente: true, images: ["epinglette-sar-acrylique.png"] },
   { id: "autocollant-insigne-officiel-sar", categories: ["autocollants"], prix: 8, enVente: true, images: ["autocollant-insigne-officiel-sar.png"] },

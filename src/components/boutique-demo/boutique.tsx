@@ -2,6 +2,7 @@
 
 import { createContext, useContext, useState, useRef, useEffect, type ReactNode } from "react";
 import { VisuelProduit } from "./visuel-produit";
+import { GalerieProduit } from "./galerie-produit";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
@@ -50,7 +51,6 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
   if (!contexte) throw new Error("Contexte de démonstration absent");
   const { panier, modifier, vider } = contexte;
   const [quantite, setQuantite] = useState(1);
-  const [vue, setVue] = useState(0);
   const [ajoute, setAjoute] = useState(false);
   const [termine, setTermine] = useState(false);
   const [attentePaiement, setAttentePaiement] = useState(false);
@@ -99,10 +99,7 @@ export function BoutiqueDemo({ route, mode = "simulation" }: { route: string; mo
     {mode === "test" && <p className="mb-4 font-bold">{t("paiement.modeTest")}</p>}
 
     {produit ? <div className="grid items-start gap-8 md:grid-cols-2">
-      <div>
-        <VisuelProduit fichier={produit.images[vue]} alt={produit.ensemble && vue > 0 ? t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[vue - 1]}.nom`) : titre} priority sizes="(max-width: 768px) 100vw, 50vw" />
-        {produit.images.length > 1 && <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-6">{produit.images.map((f, i) => <button key={f} type="button" onClick={() => setVue(i)} aria-label={i === 0 ? t("apercuEnsemble") : t(`produits.insigne-enfants-${ANIMAUX_INSIGNES[i - 1]}.nom`)} aria-pressed={vue === i} className={`overflow-hidden rounded-md border-2 ${vue === i ? "border-ciel" : "border-transparent"}`}><VisuelProduit fichier={f} alt="" sizes="(max-width: 640px) 25vw, 96px" /></button>)}</div>}
-      </div>
+      <GalerieProduit key={produit.id} produit={produit} />
       <div className="space-y-5">
         <p className="text-sm font-semibold text-muted">{produit.malaimes ? t("collectionMalAimes") : produit.insigne ? t("collection") : categoriesProduit(produit)}</p>
         <h1 className="font-[family-name:var(--font-titre)] text-3xl font-bold text-marine sm:text-4xl">{titre}</h1>

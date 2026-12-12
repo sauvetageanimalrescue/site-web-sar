@@ -212,7 +212,13 @@
     "achatIndisponible": "Not available for purchase yet.",
     "collectionMalAimes": "Escouade Mal-Aimés",
     "dimensionsMalAimes": "Height: 120 mm (4.72 in). Width: 96 mm (3.78 in).",
-    "categorieVide": "There are no products in this category at the moment."
+    "categorieVide": "There are no products in this category at the moment.",
+    "galerie": {
+      "photo": "{nom}, photo {numero}",
+      "presentation": "Presentation video: front, back and thickness",
+      "suspension": "Video of the badge hanging on the tree",
+      "ouvrirVideo": "Open video"
+    }
   },
   "paiementFormation": {
     "reserver": "Reserve my spot • {montant}",

@@ -1066,9 +1066,18 @@
     "telecharger": "Download the press release",
     "fr": "French",
     "en": "English",
-    "fichiers": "Download photos and videos",
+    "fichiers": "Downloadable photos and videos",
     "immediat": "For immediate release",
-    "contact": "Media relations"
+    "contact": "Media relations",
+    "conditions": "Sauvetage Animal Rescue authorizes all media outlets to reproduce, publish and broadcast the photos and videos in this press kit free of charge and without prior approval, provided that edits to the images or sound do not change their meaning or misrepresent the events depicted.",
+    "communique": "Press release",
+    "agrandir": "Enlarge photo: {legende}",
+    "lireVideo": "Play video: {legende}",
+    "telechargerPhoto": "Download photo",
+    "telechargerVideo": "Download video",
+    "fermer": "Close",
+    "photos": "Photos",
+    "videos": "Videos"
   },
   "documentEditorial": {
     "telecharger": "Download the PDF (French)"

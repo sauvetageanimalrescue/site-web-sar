@@ -139,15 +139,31 @@ export const PAGES_ES: CataloguePages = {
   },
 
   "revue-de-presse": {
+    surtitre: "Cobertura mediática",
     titre: "Revista de prensa",
+    intro: "Conozca nuestras intervenciones desde la perspectiva de los periodistas. Explore artículos, reportajes de televisión, entrevistas de radio y pódcast, o filtre por tipo de medio para consultar las publicaciones originales.",
     image: "/images/medias-entrevue-cbc.jpg",
+    imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+    imagePosition: "right -230px",
     blocs: [{ composant: "presse" }],
+    actions: [
+      { href: "/medias", libelle: "Medios", principal: true },
+      { href: "/communiques-de-presse", libelle: "Comunicados de prensa" },
+    ],
   },
 
   "communiques-de-presse": {
+    surtitre: "Dossiers de prensa",
     titre: "Comunicados de prensa",
+    intro: "Consulte los comunicados de Sauvetage Animal Rescue sobre nuestras intervenciones y el bienestar animal. Cada dossier incluye el texto completo, los PDF en francés e inglés y, cuando estén disponibles, fotos y vídeos para descargar.",
     image: "/images/medias-entrevue-cbc.jpg",
+    imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+    imagePosition: "right -230px",
     blocs: [{ composant: "communiques" }],
+    actions: [
+      { href: "/medias", libelle: "Medios", principal: true },
+      { href: "/revue-de-presse", libelle: "Revista de prensa" },
+    ],
   },
 
   "ateliers/primaire": {

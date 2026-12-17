@@ -139,15 +139,31 @@ export const PAGES_EN: CataloguePages = {
   },
 
   "revue-de-presse": {
+    surtitre: "In the news",
     titre: "Press coverage",
+    intro: "Explore our rescue operations through the eyes of journalists. Browse articles, television reports, radio interviews and podcasts, or filter by format to find the original coverage.",
     image: "/images/medias-entrevue-cbc.jpg",
+    imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+    imagePosition: "right -230px",
     blocs: [{ composant: "presse" }],
+    actions: [
+      { href: "/medias", libelle: "Media", principal: true },
+      { href: "/communiques-de-presse", libelle: "Press releases" },
+    ],
   },
 
   "communiques-de-presse": {
+    surtitre: "Press kits",
     titre: "Press releases",
+    intro: "Read Sauvetage Animal Rescue’s latest releases on rescue operations and animal welfare. Each press kit includes the full text, French and English PDFs and, when available, photos and videos to download.",
     image: "/images/medias-entrevue-cbc.jpg",
+    imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+    imagePosition: "right -230px",
     blocs: [{ composant: "communiques" }],
+    actions: [
+      { href: "/medias", libelle: "Media", principal: true },
+      { href: "/revue-de-presse", libelle: "Press coverage" },
+    ],
   },
 
   "ateliers/primaire": {

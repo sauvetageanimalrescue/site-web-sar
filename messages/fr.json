@@ -1066,9 +1066,18 @@
     "telecharger": "Télécharger le communiqué",
     "fr": "Français",
     "en": "Anglais",
-    "fichiers": "Photos et vidéos à télécharger",
+    "fichiers": "Photos et vidéos téléchargeables",
     "immediat": "Pour diffusion immédiate",
-    "contact": "Relations médias"
+    "contact": "Relations médias",
+    "conditions": "Sauvetage Animal Rescue autorise tous les médias à reproduire, publier et diffuser les photos et vidéos de ce dossier sans frais ni autorisation préalable, à condition de ne pas modifier les images ou les sons d’une façon qui altère leur sens ou dénature les faits présentés.",
+    "communique": "Communiqué de presse",
+    "agrandir": "Agrandir la photo « {legende} »",
+    "lireVideo": "Lire la vidéo « {legende} »",
+    "telechargerPhoto": "Télécharger la photo",
+    "telechargerVideo": "Télécharger la vidéo",
+    "fermer": "Fermer",
+    "photos": "Photos",
+    "videos": "Vidéos"
   },
   "documentEditorial": {
     "telecharger": "Télécharger le PDF"

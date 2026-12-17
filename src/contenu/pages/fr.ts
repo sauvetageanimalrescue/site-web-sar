@@ -449,15 +449,31 @@ export const PAGES_FR: CataloguePages = {
   },
 
   "revue-de-presse": {
+    surtitre: "Couverture médiatique",
     titre: "Revue de presse",
+    intro: "Découvrez nos interventions à travers le regard des journalistes. Parcourez les articles, les reportages télévisés, les entrevues radio et les balados, ou filtrez la sélection par type de média pour accéder aux publications originales.",
     image: "/images/medias-entrevue-cbc.jpg",
+    imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+    imagePosition: "right -230px",
     blocs: [{ composant: "presse" }],
+    actions: [
+      { href: "/medias", libelle: "Médias", principal: true },
+      { href: "/communiques-de-presse", libelle: "Communiqués de presse" },
+    ],
   },
 
   "communiques-de-presse": {
+    surtitre: "Dossiers de presse",
     titre: "Communiqués de presse",
+    intro: "Retrouvez les communiqués de Sauvetage Animal Rescue sur nos interventions et les enjeux qui touchent les animaux. Chaque dossier réunit le texte du communiqué, les PDF en français et en anglais et, selon le sujet, des photos et des vidéos à télécharger.",
     image: "/images/medias-entrevue-cbc.jpg",
+    imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+    imagePosition: "right -230px",
     blocs: [{ composant: "communiques" }],
+    actions: [
+      { href: "/medias", libelle: "Médias", principal: true },
+      { href: "/revue-de-presse", libelle: "Revue de presse" },
+    ],
   },
 
   "ateliers/primaire": {

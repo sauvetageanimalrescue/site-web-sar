@@ -28,7 +28,7 @@ export function DiffusionMedias() {
                 className="mt-2 block w-full rounded-md border border-marine/40 bg-white px-3 py-3 font-normal focus:outline-ciel" />
             </label>
           ))}
-          <button disabled={attente} className="rounded-md bg-lime px-5 py-3 font-semibold text-marine hover:bg-lime-fonce disabled:opacity-60 sm:col-span-2 sm:justify-self-start">
+          <button disabled={attente} className="rounded-md bg-marine px-5 py-3 font-semibold text-white hover:bg-marine/90 disabled:opacity-60 sm:col-span-2 sm:justify-self-start">
             {attente ? t("attente") : t("inscrire")}
           </button>
         </form>

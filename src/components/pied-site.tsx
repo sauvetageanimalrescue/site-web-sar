@@ -90,9 +90,8 @@ const LIENS_UTILES = [
   { cle: "spcaMontreal", href: "https://www.spca.com/" },
   { cle: "spcaLaurentides", href: "https://spcall.ca/" },
   { cle: "spcaLanaudiere", href: "https://spcalanaudiere.org/" },
-  { cle: "proanima", href: "https://www.proanima.com/" },
   { cle: "spcaRoussillon", href: "https://spcaroussillon.com/" },
-  { cle: "bergerBlanc", href: "https://bergerblanc.com/" },
+  { cle: "proanima", href: "https://www.proanima.com/" },
 ] as const;
 
 function LiensUtiles() {

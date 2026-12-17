@@ -332,7 +332,9 @@
     "boutiqueEpinglettes": "Pins",
     "boutiqueVoiture": "Car",
     "boutiqueBureau": "Office",
-    "boutiqueEnfants": "Children"
+    "boutiqueEnfants": "Children",
+    "communiques": "Press releases",
+    "revue": "Press coverage"
   },
   "loterie": {
     "surtitre": "Lottery",
@@ -1048,7 +1050,25 @@
       "television": "Television",
       "balado": "Podcasts"
     },
-    "presseNote": "This review is partial and grows over time. Each link leads to the original outlet."
+    "presseNote": "This review is partial and grows over time. Each link leads to the original outlet.",
+    "diffusion": "Join the mailing list",
+    "invitation": "Do you work in the media? Sign up to receive our press releases by email.",
+    "nom": "Name",
+    "courriel": "Email",
+    "telephone": "Phone (optional)",
+    "media": "Media outlet",
+    "inscrire": "Receive press releases",
+    "attente": "Signing up…",
+    "succes": "Thank you! Your email address is on our mailing list.",
+    "invalide": "Check the form fields and your contact details.",
+    "erreur": "We couldn’t process your request. Please try again.",
+    "consulter": "View the press kit",
+    "telecharger": "Download the press release",
+    "fr": "French",
+    "en": "English",
+    "fichiers": "Download photos and videos",
+    "immediat": "For immediate release",
+    "contact": "Media relations"
   },
   "documentEditorial": {
     "telecharger": "Download the PDF (French)"

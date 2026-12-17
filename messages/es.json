@@ -332,7 +332,9 @@
     "boutiqueEpinglettes": "Pines",
     "boutiqueVoiture": "Auto",
     "boutiqueBureau": "Oficina",
-    "boutiqueEnfants": "Niños"
+    "boutiqueEnfants": "Niños",
+    "communiques": "Comunicados de prensa",
+    "revue": "Revista de prensa"
   },
   "loterie": {
     "surtitre": "Lotería",
@@ -1048,7 +1050,25 @@
       "television": "Televisión",
       "balado": "Pódcast"
     },
-    "presseNote": "Esta reseña es parcial y crece con el tiempo. Cada enlace lleva al medio de origen."
+    "presseNote": "Esta reseña es parcial y crece con el tiempo. Cada enlace lleva al medio de origen.",
+    "diffusion": "Únase a la lista de distribución",
+    "invitation": "¿Trabaja en un medio de comunicación? Inscríbase para recibir nuestros comunicados de prensa por correo electrónico.",
+    "nom": "Nombre",
+    "courriel": "Correo electrónico",
+    "telephone": "Teléfono (opcional)",
+    "media": "Medio que representa",
+    "inscrire": "Recibir los comunicados de prensa",
+    "attente": "Inscripción en curso…",
+    "succes": "¡Gracias! Su dirección figura en nuestra lista de distribución.",
+    "invalide": "Revise los campos y sus datos de contacto.",
+    "erreur": "No se pudo completar la inscripción. Inténtelo de nuevo.",
+    "consulter": "Consultar el dossier de prensa",
+    "telecharger": "Descargar el comunicado",
+    "fr": "Francés",
+    "en": "Inglés",
+    "fichiers": "Fotos y vídeos para descargar",
+    "immediat": "Para difusión inmediata",
+    "contact": "Relaciones con los medios"
   },
   "documentEditorial": {
     "telecharger": "Descargar el PDF (francés)"

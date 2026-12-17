@@ -1,6 +1,8 @@
 ﻿import Image from "next/image";
 import { notFound } from "next/navigation";
 import { VerificateurTerritoire } from "@/components/verificateur-territoire";
+import { DiffusionMedias } from "@/components/diffusion-medias";
+import { ListeCommuniques } from "@/components/liste-communiques";
 import { RevuePresse } from "@/components/revue-presse";
 import { TexteRiche } from "@/components/texte-riche";
 import { Accordeon } from "@/components/accordeon";
@@ -32,6 +34,8 @@ export function generateStaticParams() {
 function Bloc({ bloc }: { bloc: BlocPage }) {
   if (bloc.composant === "territoire") return <VerificateurTerritoire />;
   if (bloc.composant === "presse") return <RevuePresse />;
+  if (bloc.composant === "diffusion") return <DiffusionMedias />;
+  if (bloc.composant === "communiques") return <ListeCommuniques />;
   if (bloc.questions) return <Accordeon items={bloc.questions} />;
 
   if (bloc.image) {

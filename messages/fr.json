@@ -332,7 +332,9 @@
     "boutiqueEpinglettes": "Épinglettes",
     "boutiqueVoiture": "Voiture",
     "boutiqueBureau": "Bureau",
-    "boutiqueEnfants": "Enfants"
+    "boutiqueEnfants": "Enfants",
+    "communiques": "Communiqués de presse",
+    "revue": "Revue de presse"
   },
   "loterie": {
     "surtitre": "Loterie",
@@ -1048,7 +1050,25 @@
       "television": "Télévision",
       "balado": "Balados"
     },
-    "presseNote": "Cette revue est partielle et s'enrichit au fil du temps. Chaque lien mène au média d'origine."
+    "presseNote": "Cette revue est partielle et s'enrichit au fil du temps. Chaque lien mène au média d'origine.",
+    "diffusion": "Rejoignez la liste de diffusion",
+    "invitation": "Vous travaillez dans les médias? Inscrivez-vous pour recevoir nos communiqués de presse par courriel.",
+    "nom": "Nom",
+    "courriel": "Courriel",
+    "telephone": "Téléphone (facultatif)",
+    "media": "Média représenté",
+    "inscrire": "Recevoir les communiqués de presse",
+    "attente": "Inscription en cours…",
+    "succes": "Merci! Votre adresse figure sur notre liste de diffusion.",
+    "invalide": "Vérifiez les champs du formulaire et le format de vos coordonnées.",
+    "erreur": "Inscription impossible pour le moment. Veuillez réessayer.",
+    "consulter": "Consulter le dossier de presse",
+    "telecharger": "Télécharger le communiqué",
+    "fr": "Français",
+    "en": "Anglais",
+    "fichiers": "Photos et vidéos à télécharger",
+    "immediat": "Pour diffusion immédiate",
+    "contact": "Relations médias"
   },
   "documentEditorial": {
     "telecharger": "Télécharger le PDF"

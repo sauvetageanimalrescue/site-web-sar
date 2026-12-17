@@ -433,21 +433,31 @@ export const PAGES_FR: CataloguePages = {
           alt: "Entrevue accordée à une équipe de télévision sur le terrain",
         },
       },
-      {
-        titre: "Revue de presse",
-        composant: "presse",
-      },
+
       {
         titre: "Demandes médias et entrevues",
         texte: [
           "Les journalistes et représentants des médias qui souhaitent réaliser une entrevue, valider une information, obtenir un commentaire ou mieux comprendre nos opérations peuvent communiquer directement avec Sauvetage Animal Rescue. Il est également possible, selon la nature de la demande et les contraintes opérationnelles, d'organiser une présence ou une période d'observation sur le terrain afin de documenter notre travail de façon plus immersive. Pour toute demande médiatique, communiquez directement avec la direction générale à e.dussault@sar.quebec",
         ],
       },
+      { titre: "Rejoignez la liste de diffusion", composant: "diffusion" },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
-      { href: "/serie-televisee", libelle: "Série télévisée" },
+      { href: "/communiques-de-presse", libelle: "Communiqués de presse", principal: true },
+      { href: "/revue-de-presse", libelle: "Revue de presse" },
     ],
+  },
+
+  "revue-de-presse": {
+    titre: "Revue de presse",
+    image: "/images/medias-entrevue-cbc.jpg",
+    blocs: [{ composant: "presse" }],
+  },
+
+  "communiques-de-presse": {
+    titre: "Communiqués de presse",
+    image: "/images/medias-entrevue-cbc.jpg",
+    blocs: [{ composant: "communiques" }],
   },
 
   "ateliers/primaire": {

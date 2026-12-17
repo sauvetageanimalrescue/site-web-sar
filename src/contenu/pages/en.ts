@@ -113,15 +113,41 @@ export const PAGES_EN: CataloguePages = {
     titre: "In the media",
     intro:
       "Television reports, press articles and radio interviews about the work of Sauvetage Animal Rescue. Every piece of coverage is a chance to carry the animal cause beyond our own community.",
-    image: "/images/services-urgence.png",
+    image: "/images/medias-entrevue-cbc.jpg",
+    imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+    imagePosition: "right -230px",
     blocs: [
       {
+        titre: "Our expertise in the news",
         texte: [
           "Our interventions have been covered by La Presse, TVA Nouvelles, Courrier du Sud, 107.7 Estrie, 103.3, Info Petite Nation and Le Soleil de Châteauguay, among others. Stories have ranged from the rescue of a dog in whitewater at Plaisance to the organization's positions on urban deer culls.",
+        ],
+      },
+      { image: { fichier: "/images/medias-terrain.jpg", alt: "Television interview in the field" } },
+      {
+        titre: "Media and interview requests",
+        texte: [
           "For interview or press requests, write to the executive director at e.dussault@sar.quebec.",
         ],
       },
+      { titre: "Join the mailing list", composant: "diffusion" },
     ],
+    actions: [
+      { href: "/communiques-de-presse", libelle: "Press releases", principal: true },
+      { href: "/revue-de-presse", libelle: "Press coverage" },
+    ],
+  },
+
+  "revue-de-presse": {
+    titre: "Press coverage",
+    image: "/images/medias-entrevue-cbc.jpg",
+    blocs: [{ composant: "presse" }],
+  },
+
+  "communiques-de-presse": {
+    titre: "Press releases",
+    image: "/images/medias-entrevue-cbc.jpg",
+    blocs: [{ composant: "communiques" }],
   },
 
   "ateliers/primaire": {

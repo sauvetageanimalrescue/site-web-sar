@@ -27,6 +27,8 @@ export const MENU: SectionMenu[] = [
       { cle: "memoriam", href: "/in-memoriam" },
       { cle: "serie", href: "/serie-televisee" },
       { cle: "medias", href: "/medias" },
+      { cle: "communiques", href: "/communiques-de-presse" },
+      { cle: "revue", href: "/revue-de-presse" },
       { cle: "faq", href: "/foire-aux-questions" },
       { cle: "localisateurRefuges", href: "/localisateur-refuges" },
     ],

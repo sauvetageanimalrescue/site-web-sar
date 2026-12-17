@@ -18,7 +18,7 @@ export type BlocPage = {
   };
   // Composant interactif inséré dans une page éditoriale. Un seul pour
   // l'instant : la vérification du territoire desservi.
-  composant?: "territoire" | "presse";
+  composant?: "territoire" | "presse" | "communiques" | "diffusion";
   // Foire aux questions: une question, une réponse repliée derrière un
   // chevron. La réponse accepte **gras** et [libellé](/adresse), comme un
   // paragraphe éditorial.

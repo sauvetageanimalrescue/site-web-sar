@@ -1,3 +1,4 @@
+import { communiques } from "@/contenu/communiques";
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { PAGES_FR } from "@/contenu/pages/fr";
@@ -28,6 +29,7 @@ const ROUTES = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const chemins = [
     ...ROUTES,
+    ...communiques.map((c) => `medias/${c.id}`),
     ...Object.keys(PAGES_FR),
     ...FICHES.map((f) => `informations/${f.slug}`),
     ...POSTES.map((p) => `recrutement/${p.cle}`),

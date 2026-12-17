@@ -4,6 +4,7 @@ import decembre from "./2026001.json";
 type Communique = {
   id: string;
   date: string;
+  photoPortrait?: string;
   contenu: Record<Locale, { titre: string; date: string; texte: string[] }>;
   fichiers: {
     type: "photo" | "video";
@@ -19,6 +20,7 @@ const dossiers: Communique[] = [
     id: "2026001",
     date: "2026-12-17",
     contenu: decembre,
+    photoPortrait: "bernache-signalement.jpeg",
     fichiers: [
       {
         type: "video",

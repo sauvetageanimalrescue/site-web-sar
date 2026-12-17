@@ -36,6 +36,7 @@ export function EnTetePage({
   image,
   imagePosition,
   imageFit = "cover",
+  imagePortrait,
   imageTailleNaturelle,
   imageLargeurComplete,
 }: {
@@ -46,6 +47,7 @@ export function EnTetePage({
   // Décalage du cadrage, ex. "center 200px" pour descendre la photo et
   // révéler ce qu'il y a plus haut dans l'image (des visages, par exemple).
   imagePosition?: string;
+  imagePortrait?: boolean;
   // "contain" : la photo au complet, sans recadrage, sur fond marine — pour
   // une image où rien ne doit être coupé (un objet plutôt qu'une scène).
   imageFit?: "cover" | "contain";
@@ -76,7 +78,13 @@ export function EnTetePage({
           }}
         />
       )}
-      {image && !imageTailleNaturelle && (
+      {image && imagePortrait && (
+        <div className="absolute bottom-0 left-0 h-[368px] w-[145%] translate-y-[122px] sm:h-full [mask-image:linear-gradient(to_bottom,transparent,black_38%)] sm:translate-y-0 sm:left-auto sm:right-0 sm:w-[56%] sm:[mask-image:linear-gradient(to_right,transparent,black_42%)]">
+          <Image src={image} alt="" fill priority sizes="(max-width: 639px) 145vw, 56vw"
+            className="object-cover object-[center_40%] opacity-80" />
+        </div>
+      )}
+      {image && !imagePortrait && !imageTailleNaturelle && (
         <>
           {/* La photo se voit vraiment : le dégradé la couvre à gauche, là où
               se lit le texte, et la laisse respirer à droite. */}
@@ -94,7 +102,7 @@ export function EnTetePage({
       {image && (
         <div className="absolute inset-0 bg-gradient-to-r from-marine via-marine/80 to-marine/35" />
       )}
-      <div className="relative mx-auto w-full max-w-7xl px-4 py-14 sm:py-20">
+      <div className={`relative mx-auto w-full max-w-7xl px-4 py-14 sm:py-20 ${imagePortrait ? "max-sm:pb-36 sm:max-xl:pr-[36%]" : ""}`}>
         {surtitre && (
           <p className="font-[family-name:var(--font-titre)] text-lg font-semibold uppercase tracking-[0.22em] text-lime sm:text-2xl">
             {surtitre}

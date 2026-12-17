@@ -32,9 +32,14 @@ export default async function DossierPresse({ params }: Props) {
       surtitre={`${t("communique")} · ${numero(fiche.id)}`}
       titre={contenu.titre}
       intro={`${contenu.date} · ${t("immediat")}`}
-      image="/images/medias-entrevue-cbc.jpg"
-      imageTailleNaturelle={{ largeur: 2400, hauteur: 1351 }}
-      imagePosition="right -230px"
+      {...(fiche.photoPortrait ? {
+        image: chemin + fiche.photoPortrait,
+        imagePortrait: true,
+      } : {
+        image: "/images/medias-entrevue-cbc.jpg",
+        imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },
+        imagePosition: "right -230px",
+      })}
     />
     <Section largeur="carte">
       {contenu.texte.map(p => <p key={p.slice(0,40)} className="paragraphe mb-5 text-lg leading-relaxed">{p}</p>)}

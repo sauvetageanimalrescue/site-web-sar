@@ -85,6 +85,16 @@ function ColonneMenu({ cles }: { cles: string[] }) {
   );
 }
 
+const LIENS_UTILES = [
+  { cle: "animAlerte", href: "https://animalerte.ca" },
+  { cle: "spcaMontreal", href: "https://www.spca.com/" },
+  { cle: "spcaLaurentides", href: "https://spcall.ca/" },
+  { cle: "spcaLanaudiere", href: "https://spcalanaudiere.org/" },
+  { cle: "proanima", href: "https://www.proanima.com/" },
+  { cle: "spcaRoussillon", href: "https://spcaroussillon.com/" },
+  { cle: "bergerBlanc", href: "https://bergerblanc.com/" },
+] as const;
+
 function LiensUtiles() {
   const t = useTranslations("nav");
   return (
@@ -93,26 +103,13 @@ function LiensUtiles() {
         {t("liens")}
       </p>
       <ul className="mt-3 space-y-2 text-sm">
-        <li>
-          <a
-            href="https://animalerte.ca"
-            target="_blank"
-            rel="noreferrer"
-            className="transition hover:text-white"
-          >
-            {t("animAlerte")}
-          </a>
-        </li>
-        <li>
-          <a
-            href="https://www.spca.com/"
-            target="_blank"
-            rel="noreferrer"
-            className="transition hover:text-white"
-          >
-            {t("spcaMontreal")}
-          </a>
-        </li>
+        {LIENS_UTILES.map(({ cle, href }) => (
+          <li key={cle}>
+            <a href={href} target="_blank" rel="noreferrer" className="transition hover:text-white">
+              {t(cle)}
+            </a>
+          </li>
+        ))}
       </ul>
     </div>
   );

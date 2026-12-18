@@ -11,7 +11,7 @@ import {
 } from "@tabler/icons-react";
 import { OptionsPied } from "@/components/options-pied";
 import { Link } from "@/i18n/navigation";
-import { menuLocalise } from "@/lib/menu";
+import { MEDIAS, menuLocalise } from "@/lib/menu";
 import { ORGANISATION, lienTelephone } from "@/lib/constantes";
 
 const RESEAUX = [
@@ -29,7 +29,7 @@ const RESEAUX = [
 function ColonneMenu({ cles }: { cles: string[] }) {
   const t = useTranslations("nav");
   const langue = useLocale();
-  const MENU = menuLocalise(langue, t);
+  const MENU = [...menuLocalise(langue, t), MEDIAS];
   return (
     <div className="space-y-8">
       {cles.map((cle) => {
@@ -181,7 +181,7 @@ export function PiedSite() {
               sections plus courtes s'empilent sous Organisation pour
               équilibrer la hauteur des deux colonnes. */}
           <div className="grid grid-cols-2 gap-8 lg:col-span-2">
-            <ColonneMenu cles={["organisation", "contribuer", "formations", "fiches", "boutique"]} />
+            <ColonneMenu cles={["organisation", MEDIAS.cle, "contribuer", "formations", "fiches", "boutique"]} />
             <div className="space-y-8">
               <ColonneMenu cles={["services", "solutions"]} />
               <LiensUtiles />

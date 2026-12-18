@@ -25,10 +25,6 @@ export const MENU: SectionMenu[] = [
       { cle: "missionsNationales", href: "/missions-nationales" },
       { cle: "distinctions", href: "/distinctions" },
       { cle: "memoriam", href: "/in-memoriam" },
-      { cle: "serie", href: "/serie-televisee" },
-      { cle: "medias", href: "/medias" },
-      { cle: "communiques", href: "/communiques-de-presse" },
-      { cle: "revue", href: "/revue-de-presse" },
       { cle: "faq", href: "/foire-aux-questions" },
       { cle: "localisateurRefuges", href: "/localisateur-refuges" },
     ],
@@ -120,8 +116,17 @@ export const LIENS_DIRECTS: LienMenu[] = [
   ...(!BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique" }] : []),
 ];
 
+export const MEDIAS = {
+  cle: "medias",
+  href: "/medias",
+  liens: [
+    { cle: "communiques", href: "/communiques-de-presse" },
+    { cle: "revue", href: "/revue-de-presse" },
+    { cle: "serie", href: "/serie-televisee" },
+  ],
+} satisfies SectionMenu;
+
 export const RACCOURCIS: LienMenu[] = [
-  { cle: "medias", href: "/medias" },
   { cle: "contact", href: "/contact" },
   { cle: "connexionIntervenant", href: "https://sar-intranet.com" },
 ];

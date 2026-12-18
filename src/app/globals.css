@@ -69,3 +69,36 @@ body {
   text-align: justify;
   hyphens: none;
 }
+
+html:not([data-theme="sombre"]) .vers-clair,
+html[data-theme="sombre"] .vers-sombre {
+  display: none;
+}
+
+html[data-theme="sombre"] {
+  color-scheme: dark;
+  --background: #071725;
+  --surface: #10283b;
+  --surface-2: #17364e;
+  --foreground: #f1f6fb;
+  --muted: #b1c4d3;
+  --border: #385570;
+  --ciel-doux: #123754;
+  --vert-doux: #103929;
+  --urgence-doux: #482630;
+}
+
+/* Les boutons lime conservent leur encre marine, même en mode sombre. */
+@layer utilities {
+  :where(html[data-theme="sombre"]) {
+    & .text-marine:not(.bg-lime), & .hover\:text-marine:hover { color: #edf6ff; }
+    & .text-marine\/70 { color: var(--muted); }
+    & .text-ciel { color: #83cdfb; }
+    & .text-vert { color: #87e2a5; }
+    & .text-urgence, & .text-red-700 { color: #ffaca6; }
+    & .text-amber-800 { color: #ffda88; }
+    & .bg-white { background-color: var(--surface); }
+    & .border-marine, & .border-marine\/40 { border-color: #7694ad; }
+    & :is(input, select, textarea) { color-scheme: dark; }
+  }
+}

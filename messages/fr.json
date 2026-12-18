@@ -457,6 +457,10 @@
     "soutienB": "Faire un don"
   },
   "pied": {
+    "clair": "Mode clair",
+    "sombre": "Mode sombre",
+    "enLigne": "{total, plural, one {# visiteur en ligne} other {# visiteurs en ligne}}",
+    "periode": "Navigateurs actifs au cours des 60 dernières secondes",
     "ou": "ou",
     "organisation": "L'organisation",
     "agir": "Agir",

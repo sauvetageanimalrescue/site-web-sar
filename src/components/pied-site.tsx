@@ -9,6 +9,7 @@ import {
   IconMail,
   IconPhone,
 } from "@tabler/icons-react";
+import { OptionsPied } from "@/components/options-pied";
 import { Link } from "@/i18n/navigation";
 import { menuLocalise } from "@/lib/menu";
 import { ORGANISATION, lienTelephone } from "@/lib/constantes";
@@ -145,15 +146,15 @@ export function PiedSite() {
       <div className="mx-auto max-w-7xl px-4 py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="w-fit">
-            {/* Le PNG comporte des marges transparentes inégales en haut et en bas. */}
-            <div className="mx-auto h-[136px] w-36 overflow-clip">
+            {/* Les marges transparentes du PNG sont exclues pour aligner l’insigne sur les icônes. */}
+            <div className="h-[136px] w-[100px] overflow-clip">
               <Image
                 src="/images/insigne-2027.png"
                 alt={ORGANISATION.nom}
                 width={2550}
                 height={3300}
                 sizes="144px"
-                className="h-auto w-full -translate-y-4"
+                className="h-auto w-36 max-w-none -translate-x-[22px] -translate-y-4"
               />
             </div>
             <div className="mt-5 flex gap-2">
@@ -170,6 +171,7 @@ export function PiedSite() {
                 </a>
               ))}
             </div>
+            <OptionsPied />
           </div>
 
           {/* Deux colonnes explicites plutôt qu'une grille en tableau : la

@@ -457,6 +457,10 @@
     "soutienB": "Hacer una donación"
   },
   "pied": {
+    "clair": "Modo claro",
+    "sombre": "Modo oscuro",
+    "enLigne": "{total, plural, one {# visitante en línea} other {# visitantes en línea}}",
+    "periode": "Navegadores activos en los últimos 60 segundos",
     "ou": "o",
     "organisation": "La organización",
     "agir": "Actuar",

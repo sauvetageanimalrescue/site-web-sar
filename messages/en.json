@@ -457,6 +457,10 @@
     "soutienB": "Make a donation"
   },
   "pied": {
+    "clair": "Light mode",
+    "sombre": "Dark mode",
+    "enLigne": "{total, plural, one {# visitor online} other {# visitors online}}",
+    "periode": "Browsers active in the last 60 seconds",
     "ou": "or",
     "organisation": "The organization",
     "agir": "Take action",

@@ -64,8 +64,14 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
+      suppressHydrationWarning
       className={`${inter.variable} ${barlow.variable} h-full antialiased`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html:
+          'try{if(localStorage.getItem("sar-theme")==="sombre")document.documentElement.dataset.theme="sombre"}catch{}'
+        }} />
+      </head>
       <body className="flex min-h-full flex-col">
         <NextIntlClientProvider>
           <EnteteSite />

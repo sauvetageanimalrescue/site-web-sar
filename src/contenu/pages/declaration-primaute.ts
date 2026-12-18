@@ -63,7 +63,7 @@ export const DECLARATION_PRIMAUTE: PageEditoriale = {
   "actions": [
     {
       "href": "/membre",
-      "libelle": "Devenir membre",
+      "libelle": "Devenez membre",
       "principal": true
     },
     {

@@ -83,7 +83,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/direction", libelle: "Le mot du directeur général" },
     ],
   },
@@ -156,7 +156,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/equipe", libelle: "L'équipe" },
     ],
   },
@@ -197,7 +197,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/mission", libelle: "Notre mission" },
     ],
   },
@@ -245,7 +245,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/missions-nationales", libelle: "Missions nationales" },
     ],
   },
@@ -333,7 +333,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/missions-internationales", libelle: "Missions internationales" },
     ],
   },
@@ -407,7 +407,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/contact", libelle: "Nous joindre" },
     ],
   },
@@ -656,7 +656,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/services/secours-animalier", libelle: "Secours animalier" },
     ],
   },
@@ -713,7 +713,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/services/secours-animalier", libelle: "Secours animalier" },
     ],
   },
@@ -917,7 +917,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/signalement", libelle: "Signaler un animal" },
     ],
   },
@@ -980,7 +980,7 @@ export const PAGES_FR: CataloguePages = {
       },
     ],
     actions: [
-      { href: "/membre", libelle: "Devenir membre", principal: true },
+      { href: "/membre", libelle: "Devenez membre", principal: true },
       { href: "/services/secours-animalier", libelle: "Secours animalier" },
     ],
   },

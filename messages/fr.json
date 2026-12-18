@@ -277,7 +277,7 @@
     "statistiques": "Statistiques",
     "recrutement": "Recrutement",
     "stages": "Stages d'observation",
-    "membre": "Devenir membre",
+    "membre": "Devenez membre",
     "dons": "Faire un don",
     "loterie": "Loterie Tirage-O-SAR",
     "partenariat": "Devenir partenaire",
@@ -350,7 +350,7 @@
     "documentsTitre": "Documents officiels",
     "reglements": "Règlement du concours",
     "licence": "Licence de loterie",
-    "membreBouton": "Devenir membre",
+    "membreBouton": "Devenez membre",
     "donBouton": "Faire un don"
   },
   "compteur": {
@@ -369,7 +369,7 @@
     "heroTitre": "Personne d'autre n'y va,\nnous y allons.",
     "heroTexte": "Dans les arbres, sur les toits, dans les égouts et sur les glaces. Une équipe formée au secours et au sauvetage technique intervient auprès des animaux en détresse partout dans la Communauté Métropolitaine de Montréal.",
     "heroSignaler": "Signaler un animal en détresse",
-    "heroMembre": "Devenir membre",
+    "heroMembre": "Devenez membre",
     "heroDons": "Faire un don",
     "sectionsTitre": "Par où commencer",
     "sectionsTexte": "Quatre portes d'entrée, selon ce qui vous amène ici.",
@@ -379,7 +379,7 @@
         "texte": "Un animal coincé, blessé ou en danger? Notre ligne est ouverte en tout temps."
       },
       "membre": {
-        "titre": "Devenir membre",
+        "titre": "Devenez membre",
         "texte": "Trente dollars par année, versés directement sur le terrain."
       },
       "recrutement": {
@@ -548,7 +548,7 @@
     "entrevueTitre": "En entrevue",
     "rejoindreBouton": "Recrutement",
     "retourBouton": "Retour à l'équipe",
-    "membreBouton": "Devenir membre",
+    "membreBouton": "Devenez membre",
     "categories": {
       "secouristes": {
         "titre": "Secouristes",
@@ -946,7 +946,7 @@
     "intro": "Nos intervenants sont bénévoles et ne reçoivent aucun salaire. Pour souligner leur engagement, leur bravoure et leur dévouement, Sauvetage Animal Rescue a mis en place un programme de reconnaissance qui célèbre chaque contribution exceptionnelle.",
     "aVenirTitre": "Reconnaître ceux qui s'engagent",
     "aVenirTexte": "Derrière chaque intervention se trouvent des personnes qui choisissent de donner leur temps, leur énergie et parfois de faire face à des situations particulièrement exigeantes pour venir en aide aux animaux. Notre programme de reconnaissance permet de souligner cet engagement de différentes façons: actes méritoires ou de bravoure, nombre d'animaux secourus, années de service, participation à un déploiement lors d'un sinistre ou à une mission nationale ou internationale, ainsi que mentions particulières décernées par la direction générale. Ces distinctions permettent de garder une trace des contributions exceptionnelles de nos intervenants et, surtout, de reconnaître officiellement celles et ceux qui font vivre notre mission sur le terrain.",
-    "membreBouton": "Devenir membre",
+    "membreBouton": "Devenez membre",
     "equipeBouton": "L'équipe"
   },
   "memoriam": {
@@ -955,7 +955,7 @@
     "dedicace": "Une organisation, ce sont des personnes. Cette page est dédiée à celles qui ont porté Sauvetage Animal Rescue et qui ne sont plus parmi nous. Leur travail continue à travers chaque mission.",
     "aucun": "Les hommages sont ajoutés à cette page avec l'accord des proches.",
     "contact": "Pour proposer un hommage, écrivez à la direction générale à e.dussault@sar.quebec.",
-    "membreBouton": "Devenir membre",
+    "membreBouton": "Devenez membre",
     "equipeBouton": "L'équipe"
   },
   "serie": {
@@ -965,7 +965,7 @@
     "episode": "Épisode {numero}",
     "voirYoutube": "La saison complète sur YouTube",
     "voirUrbania": "La série chez Urbania",
-    "membreBouton": "Devenir membre",
+    "membreBouton": "Devenez membre",
     "mediasBouton": "Médias"
   },
   "localisateur": {

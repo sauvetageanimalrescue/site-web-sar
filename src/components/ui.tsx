@@ -123,14 +123,12 @@ export function EnTetePage({
 
 export function Section({
   titre,
-  secondaire = false,
   children,
   fond = false,
   etroite = false,
   largeur,
 }: {
   titre?: string;
-  secondaire?: boolean;
   children: ReactNode;
   fond?: boolean;
   etroite?: boolean;
@@ -145,7 +143,7 @@ export function Section({
     <section className={fond ? "bg-surface-2 py-14" : "py-14"}>
       <div className={`mx-auto px-4 ${cadre}`}>
         {titre && (
-          <h2 className={`mb-6 font-[family-name:var(--font-titre)] text-3xl font-bold uppercase tracking-wide text-marine ${secondaire ? "lg:text-2xl" : ""}`}>
+          <h2 className="mb-6 font-[family-name:var(--font-titre)] text-3xl font-bold uppercase tracking-wide text-marine">
             {titre}
           </h2>
         )}

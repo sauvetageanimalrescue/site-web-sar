@@ -208,7 +208,7 @@ export default async function PageFiche({
       )}
 
       {texte.sources && (
-        <Section titre={t("sources")} secondaire fond largeur="texte">
+        <Section titre={t("sources")} fond largeur="texte">
           <ul className="space-y-3">
             {texte.sources.map((source) => (
               <li key={source.href}>

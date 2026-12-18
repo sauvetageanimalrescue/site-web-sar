@@ -5,7 +5,7 @@ import type { PartieEditoriale } from "@/contenu/fiches/types";
 
 export function FicheEditoriale({ sections, image }: { sections: PartieEditoriale[]; image: string }) {
   return sections.map(({ titre, blocs }, index) => (
-    <Section key={titre} titre={titre} secondaire={blocs.some(bloc => bloc.type === "lien")} largeur="carte" fond={index % 2 === 1}>
+    <Section key={titre} titre={titre} largeur="carte" fond={index % 2 === 1}>
       <div className="space-y-4">
         {blocs.map(({ type, texte, href, detail, accent, valeurs }, i) => {
           if (type === "image") return (

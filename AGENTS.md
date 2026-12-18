@@ -42,7 +42,8 @@ Toute nouvelle page se compose de ces blocs. Ne pas en inventer d'autres sans ra
 
 ## Le texte
 
-- Les paragraphes portent la classe **`paragraphe`** : justifiés, **sans césure**. Un mot coupé en fin de ligne dérange plus que l'espacement un peu large qu'il évite. Ne pas justifier un texte court et centré.
+- Les paragraphes de contenu portent la classe **`paragraphe`** et sont alignés à gauche, sans justification ni césure. Le texte courant et les liens de référence font 16 px sur mobile et 14 px à partir de 1 024 px. Les héros gardent leur propre typographie.
+- Tous les titres du composant `Section` font 30 px sur mobile et ordinateur, y compris « Pour aller plus loin » et « Sources ». Dans les fiches, les sous-titres comme « Études et rapports » font 18 px sur mobile et 16 px sur ordinateur.
 - **Ponctuation** : jamais d'espace entre la dernière lettre d'un mot et la ponctuation qui suit, y compris les deux points, le point-virgule, le point d'interrogation et le point d'exclamation. Seuls les guillemets français gardent leurs espaces intérieures.
 - **Les légendes de photo** suivent toujours la forme `AAAA - qui ou quoi`, année en chiffres, trait d'union simple, aucun point final. Elles nomment, elles ne racontent pas : « 2012 - Eric Dussault accompagné de Milo, le chat, et son propriétaire ».
 - **Éviter les millésimes dans la prose** : « à l'époque », « l'année suivante », « dans la foulée » plutôt qu'une date, sauf quand l'année elle-même est l'information.

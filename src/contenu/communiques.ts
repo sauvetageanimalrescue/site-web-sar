@@ -4,10 +4,10 @@ import decembre from "./2026001.json";
 type Communique = {
   id: string;
   date: string;
-  photoPortrait?: string;
   contenu: Record<Locale, { titre: string; date: string; texte: string[] }>;
   fichiers: {
     type: "photo" | "video";
+    enTete?: "portrait" | "paysage";
     nom: string;
     vignette: string;
     apercu?: string;
@@ -15,12 +15,17 @@ type Communique = {
   }[];
 };
 
+// Sans choix explicite, la première photo du dossier sert de fond dans les trois langues.
+export function photoEnTete(fichiers: Communique["fichiers"]) {
+  const photos = fichiers.filter(f => f.type === "photo");
+  return photos.find(f => f.enTete) ?? photos[0];
+}
+
 const dossiers: Communique[] = [
   {
     id: "2026001",
     date: "2026-12-17",
     contenu: decembre,
-    photoPortrait: "bernache-signalement.jpeg",
     fichiers: [
       {
         type: "video",
@@ -35,6 +40,7 @@ const dossiers: Communique[] = [
       {
         type: "photo",
         nom: "bernache-signalement.jpeg",
+        enTete: "portrait",
         vignette: "bernache-signalement.webp",
         legende: {
           fr: "Des citoyens ont envoyé cette photo à notre équipe pour signaler une bernache du Canada blessée.",

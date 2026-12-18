@@ -2,7 +2,7 @@ import { GaleriePresse } from "@/components/galerie-presse";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
-import { communiques, numero } from "@/contenu/communiques";
+import { communiques, numero, photoEnTete } from "@/contenu/communiques";
 import { AppelAction, EnTetePage, Section } from "@/components/ui";
 
 type Props = PageProps<"/[locale]/medias/[numero]">;
@@ -27,14 +27,15 @@ export default async function DossierPresse({ params }: Props) {
   const t = await getTranslations("medias");
   const nav = await getTranslations("nav");
   const chemin = `/medias/${fiche.id}/`;
+  const photo = photoEnTete(fiche.fichiers);
   return <article>
     <EnTetePage
       surtitre={`${t("communique")} · ${numero(fiche.id)}`}
       titre={contenu.titre}
       intro={`${contenu.date} · ${t("immediat")}`}
-      {...(fiche.photoPortrait ? {
-        image: chemin + fiche.photoPortrait,
-        imagePortrait: true,
+      {...(photo ? {
+        image: chemin + photo.nom,
+        imagePortrait: photo.enTete === "portrait",
       } : {
         image: "/images/medias-entrevue-cbc.jpg",
         imageTailleNaturelle: { largeur: 2400, hauteur: 1351 },

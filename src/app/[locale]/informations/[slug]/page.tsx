@@ -83,7 +83,7 @@ export default async function PageFiche({
       />
 
       {texte.editorial ? (
-        <FicheEditoriale sections={texte.editorial} image={fiche.image} compact={slug === "pelage-et-froid"} />
+        <FicheEditoriale sections={texte.editorial} image={fiche.image} />
       ) : (
       <>
       <Section largeur="texte">
@@ -208,11 +208,11 @@ export default async function PageFiche({
       )}
 
       {texte.sources && (
-        <Section titre={t("sources")} fond largeur="texte">
+        <Section titre={t("sources")} secondaire fond largeur="texte">
           <ul className="space-y-3">
             {texte.sources.map((source) => (
               <li key={source.href}>
-                <a href={source.href} target="_blank" rel="noreferrer" className="font-semibold text-ciel underline-offset-4 hover:underline">
+                <a href={source.href} target="_blank" rel="noreferrer" className="font-medium text-ciel underline-offset-4 hover:underline">
                   {source.libelle}
                 </a>
               </li>

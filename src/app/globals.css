@@ -62,12 +62,25 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Paragraphe justifié : les deux marges sont droites, la dernière ligne
-   reste alignée à gauche. Aucune césure : un mot coupé en fin de ligne est
-   plus dérangeant que l'espacement un peu large qu'il évite. */
+/* Les paragraphes gardent un espacement naturel entre les mots. */
 .paragraphe {
-  text-align: justify;
+  text-align: left;
   hyphens: none;
+}
+
+@media (width >= 64rem) {
+  .paragraphe,
+  main p.text-base.leading-relaxed {
+    font-size: var(--text-sm);
+  }
+}
+
+@layer base {
+  @media (width >= 64rem) {
+    main :where(ul, ol) {
+      font-size: var(--text-sm);
+    }
+  }
 }
 
 html:not([data-theme="sombre"]) .vers-clair,

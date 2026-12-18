@@ -30,6 +30,17 @@ export const MENU: SectionMenu[] = [
     ],
   },
   {
+    cle: "contribuer",
+    liens: [
+      { cle: "membre", href: "/membre" },
+      { cle: "dons", href: "/dons" },
+      { cle: "loterie", href: "/loterie" },
+      { cle: "partenariat", href: "/partenariat" },
+      { cle: "stages", href: "/stages" },
+      { cle: "recrutement", href: "/recrutement" },
+    ],
+  },
+  {
     cle: "services",
     liens: [
       { cle: "secoursAnimalier", href: "/services/secours-animalier" },
@@ -61,17 +72,6 @@ export const MENU: SectionMenu[] = [
       { cle: "toursCellulaires" },
       { cle: "telecommunications" },
       { cle: "cimetieres" },
-    ],
-  },
-  {
-    cle: "contribuer",
-    liens: [
-      { cle: "membre", href: "/membre" },
-      { cle: "dons", href: "/dons" },
-      { cle: "loterie", href: "/loterie" },
-      { cle: "partenariat", href: "/partenariat" },
-      { cle: "stages", href: "/stages" },
-      { cle: "recrutement", href: "/recrutement" },
     ],
   },
   {

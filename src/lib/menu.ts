@@ -120,15 +120,8 @@ export const LIENS_DIRECTS: LienMenu[] = [
   ...(!BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique" }] : []),
 ];
 
-// Connexion : trois portes distinctes, parce que ce ne sont ni les mêmes
-// personnes, ni les mêmes comptes, ni les mêmes bases de données. Les
-// membres et les partenaires vivent dans le site public ; les intervenants
-// dans le registre des missions, qui est une application séparée.
-export const MENU_CONNEXION: SectionMenu = {
-  cle: "connexion",
-  liens: [
-    // Les espaces membre et partenaire viendront quand leur authentification
-    // sera en place ; inutile d'annoncer une porte qui ne s'ouvre pas.
-    { cle: "connexionIntervenant", href: "https://sar-intranet.com" },
-  ],
-};
+export const RACCOURCIS: LienMenu[] = [
+  { cle: "medias", href: "/medias" },
+  { cle: "contact", href: "/contact" },
+  { cle: "connexionIntervenant", href: "https://sar-intranet.com" },
+];

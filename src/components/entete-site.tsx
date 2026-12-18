@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import {
-  IconArrowRight,
   IconChevronDown,
   IconMenu2,
   IconX,
@@ -11,16 +10,14 @@ import {
 import { Link, usePathname } from "@/i18n/navigation";
 import { Logo } from "@/components/logo";
 import { SelecteurLangue } from "@/components/selecteur-langue";
-import { menuLocalise, LIENS_DIRECTS, MENU_CONNEXION, type SectionMenu } from "@/lib/menu";
+import { menuLocalise, LIENS_DIRECTS, RACCOURCIS } from "@/lib/menu";
 
-// Le menu Connexion se comporte comme les autres, mais il est rendu à la
-// suite des liens directs pour rester le dernier avant le sélecteur de langue.
+const boutonAction = "flex min-h-10 items-center justify-center rounded-md px-1.5 py-1 text-center text-xs font-semibold text-white transition sm:min-h-9 sm:px-4 sm:py-2 sm:text-sm";
 
 export function EnteteSite() {
   const t = useTranslations("nav");
   const langue = useLocale();
   const MENU = menuLocalise(langue, t);
-  const SECTIONS_DEROULANTES: SectionMenu[] = [...MENU, MENU_CONNEXION];
   const chemin = usePathname();
   const [mobileOuvert, setMobileOuvert] = useState(false);
   const [sectionOuverte, setSectionOuverte] = useState<string | null>(null);
@@ -60,7 +57,7 @@ export function EnteteSite() {
         target="_blank"
         rel="noreferrer"
         className={className}
-        onClick={() => setSectionOuverte(null)}
+        onClick={() => { setSectionOuverte(null); setMobileOuvert(false); }}
       >
         {children}
       </a>
@@ -80,57 +77,19 @@ export function EnteteSite() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-surface/95 backdrop-blur">
-      {/* Rangée blanche: logo, don, connexion, langue. Toujours là, peu
-          importe la taille d'écran ; c'est la rangée du dessous, le menu, qui
-          change de forme selon la place disponible. */}
-      <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3">
+      <div className="mx-auto flex max-w-7xl items-center gap-1 px-2 py-3 sm:gap-3 sm:px-4 sm:max-lg:[&>a>span]:hidden">
         <Logo />
-
-        <div className="ml-auto flex items-center gap-2">
-          <Link
-            href="/dons"
-            aria-label={t("dons")}
-            className="flex items-center gap-2 rounded-md bg-urgence p-2.5 text-sm font-semibold text-white transition hover:bg-urgence/90 sm:px-4 sm:py-2"
-          >
-            <span>{t("dons")}</span>
-          </Link>
-
-          {/* Connexion : à côté du sélecteur de langue plutôt que dans le
-              menu, elle mène ailleurs qu'aux pages du site (registre des
-              missions). */}
-          <div
-            className="relative hidden lg:block"
-            onMouseEnter={() => setSectionOuverte(MENU_CONNEXION.cle)}
-            onMouseLeave={() => setSectionOuverte(null)}
-          >
-            <button
-              type="button"
-              aria-expanded={sectionOuverte === MENU_CONNEXION.cle}
-              onClick={() =>
-                setSectionOuverte(
-                  sectionOuverte === MENU_CONNEXION.cle ? null : MENU_CONNEXION.cle,
-                )
-              }
-              className="flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium text-foreground transition hover:bg-surface-2"
-            >
-              {t(MENU_CONNEXION.cle)}
-              <IconChevronDown className="size-4 text-muted" aria-hidden />
-            </button>
-            {sectionOuverte === MENU_CONNEXION.cle && (
-              <div className="absolute right-0 top-full w-64 rounded-lg border border-border bg-surface p-2 shadow-lg">
-                {MENU_CONNEXION.liens.map((lien) => (
-                  <LienMenu
-                    key={lien.cle}
-                    href={lien.href}
-                    className="block rounded-md px-3 py-2 text-sm text-foreground transition hover:bg-surface-2"
-                  >
-                    {t(lien.cle)}
-                  </LienMenu>
-                ))}
-              </div>
-            )}
+        <div className="ml-auto flex items-center gap-1 sm:gap-2">
+          <div className="flex gap-1 sm:gap-2">
+            <Link href="/membre" onClick={() => setMobileOuvert(false)}
+              className={`${boutonAction} bg-marine hover:bg-marine-clair`}>
+              {t("devenezMembre")}
+            </Link>
+            <Link href="/dons" onClick={() => setMobileOuvert(false)}
+              className={`${boutonAction} bg-urgence hover:bg-urgence/90`}>
+              {t("dons")}
+            </Link>
           </div>
-
           <SelecteurLangue />
 
           <button
@@ -150,17 +109,12 @@ export function EnteteSite() {
       </div>
 
       <nav aria-label={t("raccourcis")} className="border-t border-marine bg-marine text-white">
-        <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 text-xs font-medium sm:gap-6 sm:text-sm">
-          <LienMenu href="/medias" className="flex h-10 items-center hover:text-lime">
-            {t("medias")}
-          </LienMenu>
-          <LienMenu href="/contact" className="flex h-10 items-center hover:text-lime">
-            {t("contact")}
-          </LienMenu>
-          <LienMenu href="/membre" className="ml-auto flex h-10 items-center gap-1.5 font-semibold text-lime hover:underline">
-            {t("membre")}
-            <IconArrowRight className="size-4" aria-hidden />
-          </LienMenu>
+        <div className="mx-auto flex max-w-7xl items-center justify-end gap-5 px-4 text-sm font-medium sm:gap-6">
+          {RACCOURCIS.map(lien => (
+            <LienMenu key={lien.cle} href={lien.href} className="flex h-10 items-center hover:text-lime">
+              {t(lien.cle)}
+            </LienMenu>
+          ))}
         </div>
       </nav>
 
@@ -270,7 +224,7 @@ export function EnteteSite() {
           aria-label={t("menu")}
         >
           <div className="mx-auto max-w-7xl px-4 py-3">
-            {SECTIONS_DEROULANTES.filter((s) => s.liens.length > 0).map((section) => {
+            {MENU.filter((s) => s.liens.length > 0).map((section) => {
               const ouverte = sectionMobileOuverte === section.cle;
               return (
                 <div key={section.cle} className="border-t border-border py-2">

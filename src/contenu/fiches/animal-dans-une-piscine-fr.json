@@ -1,0 +1,78 @@
+{
+  "titre": "Un animal sauvage dans votre piscine",
+  "resume": "Un raton laveur ou une mouffette peut nager jusqu’au bord sans réussir à en sortir. Une rampe stable et un peu d’espace peuvent l’aider à retrouver la terre ferme.",
+  "sections": [
+    {
+      "titre": "Une sortie à sa portée",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Les parois lisses d’une piscine offrent peu de prise aux griffes. Si l’animal se débat ou reste coincé, appelez sans tarder un service de sauvetage animal. Gardez les enfants et les animaux domestiques à distance. Restez hors de l’eau et évitez de saisir l’animal."
+        },
+        {
+          "type": "image",
+          "texte": "Un raton laveur remonte une planche à traverses inclinée dans la piscine, tandis qu’une femme reste à distance."
+        }
+      ]
+    },
+    {
+      "titre": "Une rampe stable",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si vous pouvez le faire sans vous mettre en danger, utilisez une planche rugueuse. Faites tremper une extrémité dans l’eau et fixez solidement l’autre au bord de la piscine. La planche doit offrir une pente douce et rester en place lorsque l’animal y prend appui. Reculez et laissez le passage libre pour qu’il puisse sortir et s’éloigner."
+        },
+        {
+          "type": "h3",
+          "texte": "En attendant les secours"
+        },
+        {
+          "type": "p",
+          "texte": "En attendant les secours, une plaque de styromousse intacte, assez large et stable, peut servir d’appui temporaire à un petit animal. Si vous pouvez le faire sans risque, fixez-la au bord, au niveau de l’eau. Pour une mouffette ou un raton laveur, privilégiez une rampe solide qui offre une bonne prise."
+        }
+      ]
+    },
+    {
+      "titre": "Sur la terre ferme",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Observez l’animal de loin, sans le manipuler. Le voir se relever et repartir de lui-même est encourageant. S’il a du mal à marcher ou à respirer, paraît épuisé ou présente une blessure, communiquez sans attendre avec un centre de réhabilitation de la faune."
+        },
+        {
+          "type": "h3",
+          "texte": "Faciliter la sortie"
+        },
+        {
+          "type": "p",
+          "texte": "Installez une rampe de sortie adaptée aux petits animaux et vérifiez régulièrement qu’elle reste accessible à la surface de l’eau."
+        }
+      ]
+    },
+    {
+      "titre": "Pour aller plus loin",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Fiches informatives connexes"
+        },
+        {
+          "type": "lien",
+          "texte": "Un animal peut-il se sécher même par temps froid ?",
+          "detail": "",
+          "href": "/informations/pelage-et-froid"
+        },
+        {
+          "type": "h3",
+          "texte": "Liens externes"
+        },
+        {
+          "type": "lien",
+          "texte": "Signaler un animal sauvage blessé, malade ou mort",
+          "detail": "· Gouvernement du Québec · en français",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        }
+      ]
+    }
+  ]
+}

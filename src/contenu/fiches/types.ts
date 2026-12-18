@@ -23,7 +23,13 @@ export type Fiche = {
   especes: string[];
 };
 
+export type PartieEditoriale = {
+  titre: string;
+  blocs: { type: string; texte: string; accent?: string; detail?: string; href?: string; valeurs?: string[][] }[];
+};
+
 export type TexteFiche = {
+  editorial?: PartieEditoriale[];
   titre: string;
   resume: string;
   intro: string[];

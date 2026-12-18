@@ -1,0 +1,184 @@
+{
+  "titre": "¿Puede un animal secarse cuando hace frío?",
+  "resume": "Sí. En segundos, un animal puede sacudirse gran parte del agua del pelaje. Una vez a cubierto, puede seguir secándose incluso cuando hace frío.",
+  "sections": [
+    {
+      "titre": "Una mofeta en la piscina",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Apenas hacía 1 °C cuando llegó nuestro equipo. Una mofeta rayada había logrado apoyarse en un escalón de la piscina. Una vez en tierra firme, se sacudió y siguió su camino. Fue alentador verla alejarse por sus propios medios. Pero ¿cómo terminaría de secarse con tanto frío?"
+        },
+        {
+          "type": "image",
+          "texte": "Una mofeta que se sacude el agua"
+        }
+      ]
+    },
+    {
+      "titre": "Incluso con frío",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "¿Alguna vez te ha empapado un perro al sacudirse? Las gotas que te alcanzaron no tuvieron que evaporarse para desprenderse del pelo. La piel flexible del perro amplifica el movimiento. Cada vez que cambia de dirección, las gotas siguen su trayectoria y se desprenden. Los investigadores reprodujeron este efecto con mechones de pelo de ciervo. Las ratas que estudiaron expulsaron casi el 70 % del agua en promedio al sacudirse.",
+          "accent": "casi el 70 % del agua"
+        }
+      ]
+    },
+    {
+      "titre": "Después de sacudirse",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Imagina un mechón de pelo mojado. Al agruparse los pelos, el agua se desplaza hacia las puntas, donde se evapora al contacto con el aire. Así lo observaron los investigadores en muestras de pelaje de rata. Las muestras con pelo incluso se secaron antes que las de piel rasurada."
+        },
+        {
+          "type": "h3",
+          "texte": "¿Pelo largo o corto?"
+        },
+        {
+          "type": "p",
+          "texte": "La longitud del pelo solo explica una parte. Bajo los pelos protectores, la capa interna puede atrapar aire cerca de la piel. Este aire ayuda a conservar el calor. La cantidad de aire retenido depende en parte de la densidad del pelaje."
+        }
+      ]
+    },
+    {
+      "titre": "Bajo cero",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un equipo estudió el pelaje de invierno del visón americano tras una inmersión simulada de diez segundos. A −2 °C, la mitad del agua retenida se había evaporado en 20 minutos. El visón está adaptado a la vida acuática. Sus pelos protectores se aplanan sobre la capa interna y limitan la entrada de agua. No sabemos cuánto tardó nuestra mofeta en secarse, pero el estudio demuestra que la evaporación puede continuar bajo cero.",
+          "accent": "−2 °C"
+        }
+      ]
+    },
+    {
+      "titre": "¿Quién se sacude más rápido?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "¡El ratón! Al estudiar 33 mamíferos de 16 especies, los investigadores observaron que los más pequeños suelen sacudirse más rápido. Como el cuerpo del ratón es más estrecho, su pelo recorre menos distancia en cada movimiento. Lo compensa acelerando el ritmo."
+        },
+        {
+          "type": "graphique",
+          "texte": "Ciclos aproximados de ida y vuelta por segundo",
+          "valeurs": [
+            [
+              "Ratón",
+              "30"
+            ],
+            [
+              "Rata",
+              "18"
+            ],
+            [
+              "Ardilla gris",
+              "15"
+            ],
+            [
+              "Gato",
+              "9,4"
+            ],
+            [
+              "Perro",
+              "4,5 a 8"
+            ],
+            [
+              "Oso",
+              "4"
+            ]
+          ]
+        },
+        {
+          "type": "small",
+          "texte": "Los valores corresponden a los animales estudiados. En los perros, el ritmo depende, entre otras cosas, del tamaño."
+        }
+      ]
+    },
+    {
+      "titre": "Al salir del agua",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Dos mofetas pueden parecer igual de mojadas. La que pudo apoyarse en un escalón tuvo tiempo de recobrar el aliento. La que nadó sin parar para mantenerse a flote gastó mucha más energía. Observa al animal a distancia. Si le cuesta levantarse o respirar, parece agotado o está herido, llama de inmediato a un centro de rehabilitación de fauna silvestre."
+        },
+        {
+          "type": "p",
+          "texte": "Si un perro o un gato estuvo a punto de ahogarse o pudo haber inhalado agua, llama de inmediato a urgencias veterinarias, aunque parezca haberse recuperado.",
+          "accent": "Si un perro o un gato"
+        }
+      ]
+    },
+    {
+      "titre": "Para saber más",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Estudios e informes"
+        },
+        {
+          "type": "lien",
+          "texte": "Cómo se sacuden el agua los mamíferos",
+          "detail": "· Dickerson, Mills y Hu, 2012 · PDF",
+          "href": "https://hu.gatech.edu/Publications/Hu12-dog.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "El papel del pelo en el secado de las ratas",
+          "detail": "· Scientific Reports, 2024",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/39426994/"
+        },
+        {
+          "type": "lien",
+          "texte": "La densidad del pelaje y el aire retenido",
+          "detail": "· Aquatic Mammals, 2002 · PDF",
+          "href": "https://www.aquaticmammalsjournal.org/wp-content/uploads/2009/12/28-02_Fish.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "El secado del pelaje del visón en invierno",
+          "detail": "· Animal Science, 2002",
+          "href": "https://doi.org/10.1017/S1357729800052449"
+        },
+        {
+          "type": "lien",
+          "texte": "Adaptaciones del visón a la vida semiacuática",
+          "detail": "· Comisión Europea, 2001 · PDF",
+          "href": "https://www.eurogroupforanimals.org/files/eurogroupforanimals/2023-03/EC_welfare_animals_fur_production_SCAHAW_2001.pdf#page=13"
+        },
+        {
+          "type": "h3",
+          "texte": "Fichas relacionadas"
+        },
+        {
+          "type": "lien",
+          "texte": "Un animal silvestre en tu piscina",
+          "detail": "",
+          "href": "/informations/animal-dans-une-piscine"
+        },
+        {
+          "type": "h3",
+          "texte": "Enlaces externos"
+        },
+        {
+          "type": "lien",
+          "texte": "Notificar un animal silvestre herido, enfermo o muerto",
+          "detail": "· Gobierno de Quebec · en francés",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        },
+        {
+          "type": "lien",
+          "texte": "Ahogamiento en perros",
+          "detail": "· PetMD",
+          "href": "https://www.petmd.com/dog/conditions/respiratory/c_dg_drowning"
+        },
+        {
+          "type": "lien",
+          "texte": "Ahogamiento en gatos",
+          "detail": "· PetMD",
+          "href": "https://www.petmd.com/cat/emergency/accidents-injuries/drowning-and-near-drowning-in-cats"
+        }
+      ]
+    }
+  ]
+}

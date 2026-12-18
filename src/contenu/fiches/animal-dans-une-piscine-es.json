@@ -1,0 +1,78 @@
+{
+  "titre": "Un animal silvestre en tu piscina",
+  "resume": "Un mapache o una mofeta pueden nadar hasta el borde de una piscina sin lograr salir. Una rampa firme y un poco de espacio pueden ayudarles a llegar a tierra firme.",
+  "sections": [
+    {
+      "titre": "Una salida a su alcance",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Las garras resbalan en las paredes lisas de la piscina. Si el animal se debate o no puede salir, llama de inmediato a un servicio de rescate animal. Mantén alejados a los niños y a las mascotas. No entres al agua ni intentes agarrar al animal."
+        },
+        {
+          "type": "image",
+          "texte": "Un mapache que sale por una rampa"
+        }
+      ]
+    },
+    {
+      "titre": "Una rampa firme",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si puedes hacerlo sin riesgo, usa una tabla rugosa. Sumerge un extremo y fija bien el otro al borde de la piscina. La inclinación debe ser suave y la tabla debe mantenerse firme al soportar el peso del animal. Aléjate y deja libre el paso para que pueda salir y marcharse."
+        },
+        {
+          "type": "h3",
+          "texte": "Mientras llega la ayuda"
+        },
+        {
+          "type": "p",
+          "texte": "Mientras llega la ayuda, una placa de poliestireno expandido intacta, ancha y estable puede servir de apoyo temporal a un animal pequeño. Si puedes hacerlo sin riesgo, fíjala al borde a nivel del agua. Para una mofeta o un mapache, utiliza una rampa firme con buena adherencia."
+        }
+      ]
+    },
+    {
+      "titre": "En tierra firme",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Observa al animal de lejos sin tocarlo. Es alentador verlo levantarse y alejarse por sí solo. Si le cuesta caminar o respirar, parece agotado o está herido, llama de inmediato a un centro de rehabilitación de fauna silvestre."
+        },
+        {
+          "type": "h3",
+          "texte": "Facilitar la salida"
+        },
+        {
+          "type": "p",
+          "texte": "Instala una rampa de salida para animales pequeños y comprueba periódicamente que esté a su alcance desde la superficie del agua."
+        }
+      ]
+    },
+    {
+      "titre": "Para saber más",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Fichas relacionadas"
+        },
+        {
+          "type": "lien",
+          "texte": "¿Puede un animal secarse cuando hace frío?",
+          "detail": "",
+          "href": "/informations/pelage-et-froid"
+        },
+        {
+          "type": "h3",
+          "texte": "Enlaces externos"
+        },
+        {
+          "type": "lien",
+          "texte": "Notificar un animal silvestre herido, enfermo o muerto",
+          "detail": "· Gobierno de Quebec · en francés",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        }
+      ]
+    }
+  ]
+}

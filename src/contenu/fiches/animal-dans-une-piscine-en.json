@@ -1,0 +1,78 @@
+{
+  "titre": "A wild animal in your pool",
+  "resume": "A raccoon or skunk may swim to the edge of a pool and still be unable to climb out. A stable ramp and some space can help it reach dry land.",
+  "sections": [
+    {
+      "titre": "A way out",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Smooth pool walls offer little grip for claws. If an animal is struggling or trapped, call an animal rescue service immediately. Keep children and pets away. Stay out of the water and avoid grabbing the animal."
+        },
+        {
+          "type": "image",
+          "texte": "A raccoon climbing out on a ramp"
+        }
+      ]
+    },
+    {
+      "titre": "A stable ramp",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "If you can do so safely, use a rough plank. Lower one end into the water and secure the other to the pool edge. Make sure the slope is gentle and the board stays put under the animal’s weight. Step back and leave a clear path for the animal to climb out and move away."
+        },
+        {
+          "type": "h3",
+          "texte": "While you wait"
+        },
+        {
+          "type": "p",
+          "texte": "While waiting for help, a wide, stable piece of intact foam board can give a small animal a temporary place to rest. If safe, secure it to the pool edge at water level. For a skunk or raccoon, use a sturdy ramp with a good grip."
+        }
+      ]
+    },
+    {
+      "titre": "Back on land",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Watch from a distance without handling the animal. Seeing it stand up and walk away on its own is encouraging. If it struggles to walk or breathe, seems exhausted or appears injured, contact a wildlife rehabilitation centre immediately."
+        },
+        {
+          "type": "h3",
+          "texte": "An easier exit"
+        },
+        {
+          "type": "p",
+          "texte": "Install an escape ramp designed for small animals. Check regularly that they can reach it from the water surface."
+        }
+      ]
+    },
+    {
+      "titre": "Further reading",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Related fact sheets"
+        },
+        {
+          "type": "lien",
+          "texte": "Can animals dry off in cold weather?",
+          "detail": "",
+          "href": "/informations/pelage-et-froid"
+        },
+        {
+          "type": "h3",
+          "texte": "External links"
+        },
+        {
+          "type": "lien",
+          "texte": "Report injured, sick or dead wildlife",
+          "detail": "· Government of Québec · in French",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        }
+      ]
+    }
+  ]
+}

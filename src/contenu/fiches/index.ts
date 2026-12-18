@@ -4,10 +4,24 @@ import { FICHES_FR } from "./fr";
 import { FICHES_EN } from "./en";
 import { FICHES_ES } from "./es";
 
+import froidFr from "./pelage-et-froid-fr.json";
+import froidEn from "./pelage-et-froid-en.json";
+import froidEs from "./pelage-et-froid-es.json";
+import piscineFr from "./animal-dans-une-piscine-fr.json";
+import piscineEn from "./animal-dans-une-piscine-en.json";
+import piscineEs from "./animal-dans-une-piscine-es.json";
+
+function editoriale({ titre, resume, sections }: typeof froidFr | typeof piscineFr): TexteFiche {
+  return {
+    titre, resume, editorial: sections, question: titre, reponse: resume,
+    intro: [], faire: [], eviter: [], appeler: [],
+  };
+}
+
 const CATALOGUES: Record<Locale, CatalogueFiches> = {
-  fr: FICHES_FR,
-  en: FICHES_EN,
-  es: FICHES_ES,
+  fr: { ...FICHES_FR, "pelage-et-froid": editoriale(froidFr), "animal-dans-une-piscine": editoriale(piscineFr) },
+  en: { ...FICHES_EN, "pelage-et-froid": editoriale(froidEn), "animal-dans-une-piscine": editoriale(piscineEn) },
+  es: { ...FICHES_ES, "pelage-et-froid": editoriale(froidEs), "animal-dans-une-piscine": editoriale(piscineEs) },
 };
 
 export { FICHES, trouverFiche } from "./registre";

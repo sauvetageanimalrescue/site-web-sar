@@ -268,6 +268,8 @@
     "fiches": "Informations",
     "estCeUneUrgence": "Est-ce une urgence?",
     "ficheInformative": "Fiches informatives",
+    "pelageFroid": "Pelage mouillé et froid",
+    "animalPiscine": "Animal dans une piscine",
     "animalAutoroute": "Animal sur une autoroute",
     "mission": "Notre mission",
     "direction": "Direction générale",
@@ -738,6 +740,7 @@
     "merciTexte": "Votre confirmation s'en vient par courriel, avec la date, l'heure et le point de rencontre. Notez-les: c'est votre responsabilité de vous présenter au bon moment."
   },
   "fiches": {
+    "pdf": "Version imprimable (PDF)",
     "fiche": "Fiche informative",
     "titre": "Fiches informatives",
     "surtitre": "Quoi faire, qui appeler",

@@ -1,0 +1,184 @@
+{
+  "titre": "Can animals dry off in cold weather?",
+  "resume": "Yes. In seconds, an animal can shake much of the water out of its coat. Once sheltered, it can keep drying even in cold weather.",
+  "sections": [
+    {
+      "titre": "A skunk in a pool",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "It was barely 1 °C when our team arrived. A striped skunk had found a foothold on a pool step. Once on dry land, she shook herself off and went on her way. Seeing her walk away on her own was encouraging. But how would she finish drying in such cold weather?"
+        },
+        {
+          "type": "image",
+          "texte": "A skunk shaking off water"
+        }
+      ]
+    },
+    {
+      "titre": "Even in the cold",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Ever been soaked by a wet dog shaking beside you? The drops that landed on you didn’t need to evaporate to leave the dog’s coat. Loose skin amplifies the motion. Each time the dog changes direction, the droplets keep moving and fly off. Researchers reproduced this effect with tufts of deer hair. The rats they studied shook off nearly 70% of the water on average.",
+          "accent": "nearly 70% of the water"
+        }
+      ]
+    },
+    {
+      "titre": "After the shake",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Picture a tuft of wet fur. As the hairs bunch together, water moves to the tips, where it evaporates into the air. Researchers observed this in rat fur samples. Samples with fur even dried faster than shaved skin."
+        },
+        {
+          "type": "h3",
+          "texte": "Long hair or short hair?"
+        },
+        {
+          "type": "p",
+          "texte": "Hair length tells only part of the story. Beneath the outer guard hairs, the undercoat can trap air close to the skin. This helps retain warmth. The amount of air trapped depends in part on fur density."
+        }
+      ]
+    },
+    {
+      "titre": "Below freezing",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Researchers studied the winter coat of American mink after a ten-second simulated dive. At −2 °C, half the water held in the coat had evaporated within 20 minutes. Mink are adapted to life in water. Their guard hairs lie flat over the undercoat and limit water penetration. We don’t know how long our skunk took to dry, but the mink study shows that evaporation can continue below freezing.",
+          "accent": "−2 °C"
+        }
+      ]
+    },
+    {
+      "titre": "Who shakes fastest?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "The mouse! Researchers studying 33 mammals from 16 species found that smaller animals generally shake faster. A mouse’s narrow body means its fur travels a shorter distance with each movement. A faster rhythm makes up for this."
+        },
+        {
+          "type": "graphique",
+          "texte": "Approximate back-and-forth cycles per second",
+          "valeurs": [
+            [
+              "Mouse",
+              "30"
+            ],
+            [
+              "Rat",
+              "18"
+            ],
+            [
+              "Gray squirrel",
+              "15"
+            ],
+            [
+              "Cat",
+              "9.4"
+            ],
+            [
+              "Dog",
+              "4.5 to 8"
+            ],
+            [
+              "Bear",
+              "4"
+            ]
+          ]
+        },
+        {
+          "type": "small",
+          "texte": "Figures reflect the animals studied. In dogs, size is one factor that affects the rhythm."
+        }
+      ]
+    },
+    {
+      "titre": "Out of the water",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Two skunks may look equally wet. One that rested on a step had a chance to catch its breath. One that kept swimming to stay afloat used much more energy. Watch from a distance. If the animal struggles to stand or breathe, looks exhausted or appears injured, contact a wildlife rehabilitation centre immediately."
+        },
+        {
+          "type": "p",
+          "texte": "If a dog or cat nearly drowned or may have inhaled water, contact an emergency veterinarian immediately, even if the animal seems to have recovered.",
+          "accent": "If a dog or cat"
+        }
+      ]
+    },
+    {
+      "titre": "Further reading",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Studies and reports"
+        },
+        {
+          "type": "lien",
+          "texte": "How mammals shake off water",
+          "detail": "· Dickerson, Mills and Hu, 2012 · PDF",
+          "href": "https://hu.gatech.edu/Publications/Hu12-dog.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "How fur helps rats dry off",
+          "detail": "· Scientific Reports, 2024",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/39426994/"
+        },
+        {
+          "type": "lien",
+          "texte": "Fur density and trapped air",
+          "detail": "· Aquatic Mammals, 2002 · PDF",
+          "href": "https://www.aquaticmammalsjournal.org/wp-content/uploads/2009/12/28-02_Fish.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "How mink fur dries in winter",
+          "detail": "· Animal Science, 2002",
+          "href": "https://doi.org/10.1017/S1357729800052449"
+        },
+        {
+          "type": "lien",
+          "texte": "Mink adaptations to life in and out of water",
+          "detail": "· European Commission, 2001 · PDF",
+          "href": "https://www.eurogroupforanimals.org/files/eurogroupforanimals/2023-03/EC_welfare_animals_fur_production_SCAHAW_2001.pdf#page=13"
+        },
+        {
+          "type": "h3",
+          "texte": "Related fact sheets"
+        },
+        {
+          "type": "lien",
+          "texte": "A wild animal in your pool",
+          "detail": "",
+          "href": "/informations/animal-dans-une-piscine"
+        },
+        {
+          "type": "h3",
+          "texte": "External links"
+        },
+        {
+          "type": "lien",
+          "texte": "Report injured, sick or dead wildlife",
+          "detail": "· Government of Québec · in French",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        },
+        {
+          "type": "lien",
+          "texte": "Drowning in dogs",
+          "detail": "· PetMD",
+          "href": "https://www.petmd.com/dog/conditions/respiratory/c_dg_drowning"
+        },
+        {
+          "type": "lien",
+          "texte": "Drowning in cats",
+          "detail": "· PetMD",
+          "href": "https://www.petmd.com/cat/emergency/accidents-injuries/drowning-and-near-drowning-in-cats"
+        }
+      ]
+    }
+  ]
+}

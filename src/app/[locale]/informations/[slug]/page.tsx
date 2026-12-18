@@ -1,3 +1,4 @@
+import { FicheEditoriale } from "@/components/fiche-editoriale";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { setRequestLocale, getTranslations } from "next-intl/server";
@@ -5,6 +6,7 @@ import {
   IconCircleCheckFilled,
   IconCircleXFilled,
   IconPhoneFilled,
+  IconFileTypePdf,
 } from "@tabler/icons-react";
 import { Link } from "@/i18n/navigation";
 import { EnTetePage, Section } from "@/components/ui";
@@ -80,6 +82,10 @@ export default async function PageFiche({
         image={fiche.image}
       />
 
+      {texte.editorial ? (
+        <FicheEditoriale sections={texte.editorial} image={fiche.image} />
+      ) : (
+      <>
       <Section largeur="texte">
         {!ficheEstTraduite(slug, langue) && (
           <p className="mb-6 rounded-md border border-border bg-surface-2 px-4 py-3 text-sm text-muted">
@@ -215,7 +221,22 @@ export default async function PageFiche({
         </Section>
       )}
 
-      <Section titre={t("autresFiches")} largeur="pleine">
+      </>
+      )}
+      {ficheEstTraduite(slug, langue) && (
+        <div className="mx-auto max-w-2xl px-4 py-8 print:hidden">
+          <a
+            href={texte.editorial ? `/documents/fiches/${slug}-${locale}.pdf` : `/${locale}/informations/${slug}/pdf`}
+            download={`${slug}-${locale}.pdf`}
+            className="inline-flex items-center gap-2 rounded-md bg-marine px-6 py-3 font-semibold text-white hover:bg-marine-clair"
+          >
+            <IconFileTypePdf className="size-5" aria-hidden />
+            {t("pdf")}
+          </a>
+        </div>
+      )}
+
+      {!texte.editorial && <Section titre={t("autresFiches")} largeur="pleine">
         <GrilleCartes colonnes={3}>
           {autres.map((autre) => {
             const texteAutre = texteFiche(autre.slug, langue);
@@ -223,7 +244,7 @@ export default async function PageFiche({
             return <CarteImage key={autre.slug} href={`/informations/${autre.slug}`} image={autre.image} titre={texteAutre.titre} sousTitre={t(`categories.${autre.categorie}`)} taille="(max-width: 640px) 100vw, 33vw" />;
           })}
         </GrilleCartes>
-      </Section>
+      </Section>}
     </>
   );
 }

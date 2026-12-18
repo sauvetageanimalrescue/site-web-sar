@@ -268,6 +268,8 @@
     "fiches": "Información",
     "estCeUneUrgence": "¿Es una emergencia?",
     "ficheInformative": "Fichas informativas",
+    "pelageFroid": "Pelaje mojado y frío",
+    "animalPiscine": "Animal en una piscina",
     "animalAutoroute": "Animal en una autopista",
     "mission": "Nuestra misión",
     "direction": "Dirección general",
@@ -738,6 +740,7 @@
     "merciTexte": "Su confirmación va en camino por correo, con la fecha, la hora y el punto de encuentro. Anótelos: presentarse a la hora correcta es su responsabilidad."
   },
   "fiches": {
+    "pdf": "Versión para imprimir (PDF)",
     "fiche": "Ficha informativa",
     "titre": "Fichas informativas",
     "surtitre": "Qué hacer, a quién llamar",

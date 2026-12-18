@@ -1,0 +1,184 @@
+{
+  "titre": "Un animal peut-il se sécher même par temps froid ?",
+  "resume": "Oui. En quelques secondes, un animal qui s’ébroue chasse une bonne partie de l’eau de son pelage. À l’abri, il peut continuer à sécher même par temps froid.",
+  "sections": [
+    {
+      "titre": "Mouffette dans une piscine",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Il faisait à peine 1 °C quand notre équipe est arrivée. Une mouffette rayée avait réussi à prendre appui sur une marche de la piscine. Une fois sur la terre ferme, elle s’est secouée et a repris son chemin. La voir repartir par ses propres moyens était encourageant. Mais comment allait-elle finir de sécher par un temps aussi froid ?"
+        },
+        {
+          "type": "image",
+          "texte": "Au bord de la piscine, une mouffette s’ébroue sous le regard d’une femme qui se tient à distance."
+        }
+      ]
+    },
+    {
+      "titre": "Même au froid",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Vous avez déjà reçu une bonne douche en vous tenant à côté d’un chien mouillé ? Les gouttes qui ont atterri sur vous n’ont pas eu besoin de s’évaporer pour quitter son pelage. Quand le chien se secoue, sa peau souple amplifie le mouvement. Chaque fois qu’il change de direction, les gouttes poursuivent leur course et se détachent des poils. Des chercheurs ont reproduit cet effet sur des touffes de poils de cerf. Chez les rats qu’ils ont étudiés, les secousses ont chassé près de 70 % de l’eau en moyenne.",
+          "accent": "près de 70 % de l’eau"
+        }
+      ]
+    },
+    {
+      "titre": "Après les secousses",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Imaginez une mèche de poils mouillés. À mesure que les poils se regroupent, l’eau se déplace vers leur pointe. Là, au contact de l’air, elle s’évapore. C’est ce que des chercheurs ont observé sur des échantillons de pelage de rat. Ils ont même constaté que les échantillons couverts de poils séchaient plus vite que ceux de peau rasée."
+        },
+        {
+          "type": "h3",
+          "texte": "Poil long ou poil court ?"
+        },
+        {
+          "type": "p",
+          "texte": "La longueur des poils qu’on voit ne dit pas tout. Sous les poils de garde, qui forment la couche extérieure, le sous-poil peut emprisonner de l’air près de la peau. Cet air aide à conserver la chaleur. La quantité d’air retenue varie notamment selon la densité du pelage."
+        }
+      ]
+    },
+    {
+      "titre": "Sous zéro",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Chez le vison d’Amérique, des chercheurs ont mesuré le séchage du pelage d’hiver après une immersion simulée de dix secondes. À −2 °C, la moitié de l’eau retenue par la fourrure s’était évaporée en 20 minutes. Le vison est adapté à la vie dans l’eau. Ses poils de garde se couchent sur le sous-poil et limitent la quantité d’eau qui y pénètre. Le temps de séchage de notre mouffette reste inconnu, mais l’expérience du vison montre que l’évaporation peut se poursuivre même sous zéro.",
+          "accent": "−2 °C"
+        }
+      ]
+    },
+    {
+      "titre": "Qui se secoue le plus vite ?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "La souris ! En étudiant 33 mammifères de 16 espèces, des chercheurs ont constaté que les plus petits s’ébrouent généralement plus vite. Comme le corps d’une souris est plus étroit, ses poils parcourent moins de distance à chaque mouvement. Elle compense en accélérant le rythme."
+        },
+        {
+          "type": "graphique",
+          "texte": "Nombre approximatif d’allers-retours par seconde",
+          "valeurs": [
+            [
+              "Souris",
+              "30"
+            ],
+            [
+              "Rat",
+              "18"
+            ],
+            [
+              "Écureuil gris",
+              "15"
+            ],
+            [
+              "Chat",
+              "9,4"
+            ],
+            [
+              "Chien",
+              "4,5 à 8"
+            ],
+            [
+              "Ours",
+              "4"
+            ]
+          ]
+        },
+        {
+          "type": "small",
+          "texte": "Les valeurs correspondent aux animaux étudiés. Chez le chien, le rythme varie entre autres selon la taille."
+        }
+      ]
+    },
+    {
+      "titre": "À la sortie de l’eau",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Deux mouffettes peuvent avoir l’air aussi trempées l’une que l’autre. Celle qui a pu s’appuyer sur une marche a eu l’occasion de reprendre son souffle. Celle qui a nagé sans arrêt pour garder la tête hors de l’eau a dépensé beaucoup plus d’énergie. Observez l’animal à distance. S’il peine à se relever, respire difficilement ou semble épuisé ou blessé, communiquez sans tarder avec un centre de réhabilitation de la faune."
+        },
+        {
+          "type": "p",
+          "texte": "Pour un chien ou un chat qui a failli se noyer ou qui a pu inhaler de l’eau, contactez immédiatement une urgence vétérinaire, même s’il semble avoir repris des forces.",
+          "accent": "Pour un chien ou un chat"
+        }
+      ]
+    },
+    {
+      "titre": "Pour aller plus loin",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Études et rapports"
+        },
+        {
+          "type": "lien",
+          "texte": "Comment les mammifères s’ébrouent",
+          "detail": "· Dickerson, Mills et Hu, 2012 · PDF",
+          "href": "https://hu.gatech.edu/Publications/Hu12-dog.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "Le rôle des poils dans le séchage chez le rat",
+          "detail": "· Scientific Reports, 2024",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/39426994/"
+        },
+        {
+          "type": "lien",
+          "texte": "La densité des poils et l’air retenu dans la fourrure",
+          "detail": "· Aquatic Mammals, 2002 · PDF",
+          "href": "https://www.aquaticmammalsjournal.org/wp-content/uploads/2009/12/28-02_Fish.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "Le séchage du pelage du vison en hiver",
+          "detail": "· Animal Science, 2002",
+          "href": "https://doi.org/10.1017/S1357729800052449"
+        },
+        {
+          "type": "lien",
+          "texte": "Les adaptations du vison à la vie semi-aquatique",
+          "detail": "· Commission européenne, 2001 · PDF",
+          "href": "https://www.eurogroupforanimals.org/files/eurogroupforanimals/2023-03/EC_welfare_animals_fur_production_SCAHAW_2001.pdf#page=13"
+        },
+        {
+          "type": "h3",
+          "texte": "Fiches informatives connexes"
+        },
+        {
+          "type": "lien",
+          "texte": "Un animal sauvage dans votre piscine",
+          "detail": "",
+          "href": "/informations/animal-dans-une-piscine"
+        },
+        {
+          "type": "h3",
+          "texte": "Liens externes"
+        },
+        {
+          "type": "lien",
+          "texte": "Signaler un animal sauvage blessé, malade ou mort",
+          "detail": "· Gouvernement du Québec · en français",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        },
+        {
+          "type": "lien",
+          "texte": "La noyade chez le chien",
+          "detail": "· PetMD",
+          "href": "https://www.petmd.com/dog/conditions/respiratory/c_dg_drowning"
+        },
+        {
+          "type": "lien",
+          "texte": "La noyade chez le chat",
+          "detail": "· PetMD",
+          "href": "https://www.petmd.com/cat/emergency/accidents-injuries/drowning-and-near-drowning-in-cats"
+        }
+      ]
+    }
+  ]
+}

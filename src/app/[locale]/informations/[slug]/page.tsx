@@ -83,7 +83,7 @@ export default async function PageFiche({
       />
 
       {texte.editorial ? (
-        <FicheEditoriale sections={texte.editorial} image={fiche.image} />
+        <FicheEditoriale sections={texte.editorial} image={fiche.image} compact={slug === "pelage-et-froid"} />
       ) : (
       <>
       <Section largeur="texte">

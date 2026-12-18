@@ -3,7 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
 import type { PartieEditoriale } from "@/contenu/fiches/types";
 
-export function FicheEditoriale({ sections, image }: { sections: PartieEditoriale[]; image: string }) {
+export function FicheEditoriale({ sections, image, compact = false }: { sections: PartieEditoriale[]; image: string; compact?: boolean }) {
   return sections.map(({ titre, blocs }, index) => (
     <Section key={titre} titre={titre} largeur="carte" fond={index % 2 === 1}>
       <div className="space-y-4">
@@ -40,7 +40,7 @@ export function FicheEditoriale({ sections, image }: { sections: PartieEditorial
             </figure>
           );
           const [avant, apres] = accent ? texte.split(accent) : [texte];
-          return <p key={i} className="paragraphe text-base leading-relaxed text-foreground/90">{avant}{accent && <strong>{accent}</strong>}{apres}</p>;
+          return <p key={i} className={`paragraphe ${compact ? "text-sm" : "text-base"} leading-relaxed text-foreground/90`}>{avant}{accent && <strong>{accent}</strong>}{apres}</p>;
         })}
       </div>
     </Section>

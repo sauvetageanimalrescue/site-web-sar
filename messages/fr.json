@@ -246,6 +246,7 @@
     "action": "Signaler maintenant"
   },
   "nav": {
+    "raccourcis": "Accès rapide",
     "boutiqueTous": "Tous les produits",
     "boutiqueAutocollants": "Autocollants",
     "boutiqueChandails": "Chandails",

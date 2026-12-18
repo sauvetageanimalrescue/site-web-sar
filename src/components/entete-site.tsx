@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import {
+  IconArrowRight,
   IconChevronDown,
   IconMenu2,
   IconX,
@@ -148,6 +149,21 @@ export function EnteteSite() {
         </div>
       </div>
 
+      <nav aria-label={t("raccourcis")} className="border-t border-marine bg-marine text-white">
+        <div className="mx-auto flex max-w-7xl items-center gap-4 px-4 text-xs font-medium sm:gap-6 sm:text-sm">
+          <LienMenu href="/medias" className="flex h-10 items-center hover:text-lime">
+            {t("medias")}
+          </LienMenu>
+          <LienMenu href="/contact" className="flex h-10 items-center hover:text-lime">
+            {t("contact")}
+          </LienMenu>
+          <LienMenu href="/membre" className="ml-auto flex h-10 items-center gap-1.5 font-semibold text-lime hover:underline">
+            {t("membre")}
+            <IconArrowRight className="size-4" aria-hidden />
+          </LienMenu>
+        </div>
+      </nav>
+
       {/* Rangée grise: la racine du menu, visible en entier sur un écran
           assez large. En dessous du seuil, elle disparaît complètement, le
           hamburger de la rangée du haut prend le relais. */}
@@ -214,7 +230,7 @@ export function EnteteSite() {
                 </button>
               </div>
               {sectionOuverte === section.cle && (
-                <div className="absolute left-0 top-full w-64 rounded-lg border border-border bg-surface p-2 shadow-lg">
+                <div className="absolute left-0 top-full max-h-[calc(100dvh-164px)] w-64 overflow-y-auto rounded-lg border border-border bg-surface p-2 shadow-lg">
                   {section.liens.map((lien) => (
                     <LienMenu
                       key={lien.cle}
@@ -250,7 +266,7 @@ export function EnteteSite() {
 
       {mobileOuvert && (
         <nav
-          className="max-h-[calc(100dvh-4.25rem)] overflow-y-auto border-t border-border bg-surface lg:hidden"
+          className="max-h-[calc(100dvh-110px)] sm:max-h-[calc(100dvh-122px)] overflow-y-auto border-t border-border bg-surface lg:hidden"
           aria-label={t("menu")}
         >
           <div className="mx-auto max-w-7xl px-4 py-3">

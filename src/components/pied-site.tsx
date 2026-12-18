@@ -7,6 +7,7 @@ import {
   IconBrandYoutube,
   IconBrandPatreon,
   IconMail,
+  IconPhone,
 } from "@tabler/icons-react";
 import { Link } from "@/i18n/navigation";
 import { menuLocalise } from "@/lib/menu";
@@ -121,6 +122,18 @@ export function PiedSite() {
 
   return (
     <footer className="mt-20 bg-marine text-white/80">
+      <div className="bg-marine-clair text-white">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 px-4 py-5 text-center sm:flex-row sm:gap-6">
+          <Link href="/signalement" className="text-lg font-semibold hover:underline sm:text-xl">
+            {t("signalerBouton")}
+          </Link>
+          <a href={lienTelephone(telephones.signalement)}
+            className="inline-flex items-center gap-2 whitespace-nowrap text-2xl font-bold text-lime hover:underline sm:border-l sm:border-white/30 sm:pl-6">
+            <IconPhone className="size-6" aria-hidden />
+            {telephones.signalement}
+          </a>
+        </div>
+      </div>
       <div className="mx-auto max-w-7xl px-4 py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>

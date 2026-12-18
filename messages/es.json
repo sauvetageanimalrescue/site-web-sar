@@ -246,6 +246,7 @@
     "action": "Avisar ahora"
   },
   "nav": {
+    "raccourcis": "Accesos rápidos",
     "boutiqueTous": "Todos los productos",
     "boutiqueAutocollants": "Pegatinas",
     "boutiqueChandails": "Camisetas",

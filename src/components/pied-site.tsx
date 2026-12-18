@@ -115,6 +115,11 @@ function LiensUtiles() {
   );
 }
 
+// Regroupe les chiffres en 3-2-2-3 pour faciliter la mémorisation des deux lignes.
+function numeroSignalement(numero: string) {
+  return numero.replace(/\D/g, "").replace(/^(\d{3})(\d{2})(\d{2})(\d{3})$/, "$1-$2-$3-$4");
+}
+
 export function PiedSite() {
   const t = useTranslations("nav");
   const p = useTranslations("pied");
@@ -123,15 +128,18 @@ export function PiedSite() {
   return (
     <footer className="mt-20 bg-marine text-white/80">
       <div className="bg-marine-clair text-white">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-2 px-4 py-5 text-center sm:flex-row sm:gap-6">
-          <Link href="/signalement" className="text-lg font-semibold hover:underline sm:text-xl">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-1.5 px-2 py-4 text-center md:flex-row md:gap-5">
+          <span className="text-sm font-semibold md:text-base">
             {t("signalerBouton")}
-          </Link>
-          <a href={lienTelephone(telephones.signalement)}
-            className="inline-flex items-center gap-2 whitespace-nowrap text-2xl font-bold text-lime hover:underline sm:border-l sm:border-white/30 sm:pl-6">
-            <IconPhone className="size-6" aria-hidden />
-            {telephones.signalement}
-          </a>
+          </span>
+          <span className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-base font-bold leading-[1.625rem] text-lime sm:gap-x-3 sm:text-[1.2rem] md:border-l md:border-white/30 md:pl-5">
+            <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+              <IconPhone className="size-5" aria-hidden />
+              {numeroSignalement(telephones.signalement)}
+            </span>
+            <span className="text-xs font-medium text-white">{p("ou")}</span>
+            <span className="whitespace-nowrap">{numeroSignalement(telephones.sansFrais)}</span>
+          </span>
         </div>
       </div>
       <div className="mx-auto max-w-7xl px-4 py-14">

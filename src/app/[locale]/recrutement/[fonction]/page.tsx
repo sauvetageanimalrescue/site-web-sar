@@ -50,7 +50,7 @@ export default async function PageFonction({
       />
 
       <Section largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {fiche.description}
         </p>
       </Section>

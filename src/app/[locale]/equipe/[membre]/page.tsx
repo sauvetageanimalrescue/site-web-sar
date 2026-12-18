@@ -52,7 +52,7 @@ export default async function PageMembre({
           {m.texte.slice(1).map((p) => (
             <p
               key={p.slice(0, 40)}
-              className="paragraphe mb-4 text-lg leading-relaxed text-foreground/90"
+              className="paragraphe mb-4 text-base leading-relaxed text-foreground/90"
             >
               {p}
             </p>
@@ -62,7 +62,7 @@ export default async function PageMembre({
 
       {m.sauvetageMarquant && (
         <Section titre={t("marquantTitre")} largeur="carte">
-          <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+          <p className="paragraphe text-base leading-relaxed text-foreground/90">
             {m.sauvetageMarquant}
           </p>
         </Section>

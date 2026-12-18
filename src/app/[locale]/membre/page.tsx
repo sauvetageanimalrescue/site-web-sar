@@ -23,7 +23,7 @@ export default async function PageMembre({
       />
 
       <Section titre={t("pourquoiTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("pourquoiTexte")}
         </p>
       </Section>

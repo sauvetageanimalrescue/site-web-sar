@@ -94,7 +94,7 @@ export default async function PageFiche({
         )}
         <div className="space-y-4">
           {texte.intro.map((paragraphe) => (
-            <p key={paragraphe.slice(0, 40)} className="paragraphe text-lg leading-relaxed text-foreground/90">
+            <p key={paragraphe.slice(0, 40)} className="paragraphe text-base leading-relaxed text-foreground/90">
               {paragraphe}
             </p>
           ))}
@@ -170,7 +170,7 @@ export default async function PageFiche({
           <Section titre={section.titre} fond={index % 2 === 1} largeur="texte">
             <div className="space-y-4">
               {section.texte.map((paragraphe) => (
-                <p key={paragraphe.slice(0, 40)} className="paragraphe text-lg leading-relaxed text-foreground/90">
+                <p key={paragraphe.slice(0, 40)} className="paragraphe text-base leading-relaxed text-foreground/90">
                   {paragraphe}
                 </p>
               ))}
@@ -181,7 +181,7 @@ export default async function PageFiche({
 
       {!texte.sources && (
         <Section titre={texte.question} fond={(texte.sections?.length ?? 0) % 2 === 0} largeur="texte">
-          <p className="paragraphe text-lg leading-relaxed text-foreground/90">{texte.reponse}</p>
+          <p className="paragraphe text-base leading-relaxed text-foreground/90">{texte.reponse}</p>
         </Section>
       )}
 

@@ -5,5 +5,5 @@ export default async function MerciFormation({ params }: { params: Promise<{ loc
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("paiementFormation");
-  return <><EnTetePage titre={t("retourTitre")} intro={t("retourIntro")} /><Section largeur="carte"><p className="paragraphe text-lg leading-relaxed text-foreground/90">{t("retourAide")}</p></Section></>;
+  return <><EnTetePage titre={t("retourTitre")} intro={t("retourIntro")} /><Section largeur="carte"><p className="paragraphe text-base leading-relaxed text-foreground/90">{t("retourAide")}</p></Section></>;
 }

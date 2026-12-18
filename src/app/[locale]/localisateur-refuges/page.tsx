@@ -9,7 +9,7 @@ export default async function PageLocalisateurRefuges({ params }: { params: Prom
   return <>
     <EnTetePage surtitre={t("surtitre")} titre={t("titre")} intro={t("intro")} />
     <Section titre={t("commentTitre")} largeur="carte">
-      <p className="paragraphe text-lg leading-relaxed text-foreground/90">{t("commentTexte")}</p>
+      <p className="paragraphe text-base leading-relaxed text-foreground/90">{t("commentTexte")}</p>
       <aside className="mt-6 space-y-3 text-red-700" aria-labelledby="avertissement-refuges">
         <h3 id="avertissement-refuges" className="font-bold">{t("avertissementTitre")}</h3>
         <p className="paragraphe">{t("restrictions")}</p>

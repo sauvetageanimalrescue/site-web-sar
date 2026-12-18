@@ -43,7 +43,7 @@ export default async function DossierPresse({ params }: Props) {
       })}
     />
     <Section largeur="carte">
-      {contenu.texte.map(p => <p key={p.slice(0,40)} className="paragraphe mb-5 text-lg leading-relaxed">{p}</p>)}
+      {contenu.texte.map(p => <p key={p.slice(0,40)} className="paragraphe mb-5 text-base leading-relaxed">{p}</p>)}
       <p className="mt-8 font-semibold">{t("contact")}</p>
       <p>Eric Dussault · <a className="underline" href="mailto:e.dussault@sar.quebec">e.dussault@sar.quebec</a></p>
     </Section>
@@ -54,7 +54,7 @@ export default async function DossierPresse({ params }: Props) {
       </div>
     </Section>
     <Section largeur="carte" titre={t("fichiers")}>
-      <p className="paragraphe mb-5 text-lg leading-relaxed">{t("conditions")}</p>
+      <p className="paragraphe mb-5 text-base leading-relaxed">{t("conditions")}</p>
       {(["photo", "video"] as const).map(type => {
         const fichiers = fiche.fichiers.filter(f => f.type === type);
         if (!fichiers.length) return null;

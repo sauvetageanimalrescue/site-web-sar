@@ -23,7 +23,7 @@ export default async function PageDistinctions({
           ne sont pas décernées serait faux. Le détail des barrettes reste
           dans src/contenu/distinctions.ts, à titre de proposition. */}
       <Section titre={t("aVenirTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("aVenirTexte")}
         </p>
       </Section>

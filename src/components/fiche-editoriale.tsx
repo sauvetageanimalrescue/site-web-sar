@@ -40,7 +40,7 @@ export function FicheEditoriale({ sections, image }: { sections: PartieEditorial
             </figure>
           );
           const [avant, apres] = accent ? texte.split(accent) : [texte];
-          return <p key={i} className="paragraphe text-lg leading-relaxed text-foreground/90">{avant}{accent && <strong>{accent}</strong>}{apres}</p>;
+          return <p key={i} className="paragraphe text-base leading-relaxed text-foreground/90">{avant}{accent && <strong>{accent}</strong>}{apres}</p>;
         })}
       </div>
     </Section>

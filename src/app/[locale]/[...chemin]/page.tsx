@@ -84,7 +84,7 @@ function Bloc({ bloc }: { bloc: BlocPage }) {
       {bloc.texte?.map((paragraphe) => (
         <p
           key={paragraphe.slice(0, 40)}
-          className="paragraphe mb-4 text-lg leading-relaxed text-foreground/90"
+          className="paragraphe mb-4 text-base leading-relaxed text-foreground/90"
         >
           <TexteRiche texte={paragraphe} />
         </p>

@@ -53,7 +53,7 @@ export default async function PageStages({
       />
 
       <Section titre={t("equipesTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("equipesTexte")}
         </p>
       </Section>
@@ -67,7 +67,7 @@ export default async function PageStages({
       <Section titre={t("chaineTitre")} largeur="carte">
         <div className="space-y-4">
           {chaineTexte.map((p) => (
-            <p key={p.slice(0, 40)} className="paragraphe text-lg leading-relaxed text-foreground/90">
+            <p key={p.slice(0, 40)} className="paragraphe text-base leading-relaxed text-foreground/90">
               {p}
             </p>
           ))}
@@ -81,7 +81,7 @@ export default async function PageStages({
       />
 
       <Section titre={t("engagerTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("engagerTexte")}
         </p>
       </Section>
@@ -89,7 +89,7 @@ export default async function PageStages({
       <Section fond titre={t("limiteeTitre")} largeur="carte">
         <div className="space-y-4">
           {limiteeTexte.map((p) => (
-            <p key={p.slice(0, 40)} className="paragraphe text-lg leading-relaxed text-foreground/90">
+            <p key={p.slice(0, 40)} className="paragraphe text-base leading-relaxed text-foreground/90">
               {p}
             </p>
           ))}
@@ -106,13 +106,13 @@ export default async function PageStages({
       </Section>
 
       <Section titre={t("horaireTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("horaireTexte")}
         </p>
       </Section>
 
       <Section fond titre={t("souvenirTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("souvenirTexte")}
         </p>
       </Section>
@@ -127,7 +127,7 @@ export default async function PageStages({
       </Section>
 
       <Section titre={t("reservationTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("reservationTexte")}
         </p>
       </Section>

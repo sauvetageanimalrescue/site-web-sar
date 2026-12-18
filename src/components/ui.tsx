@@ -156,7 +156,7 @@ export function Section({
 // Bloc de texte long : interlignage confortable, largeur de lecture limitée.
 export function Prose({ children }: { children: ReactNode }) {
   return (
-    <div className="paragraphe max-w-3xl space-y-4 text-lg leading-relaxed text-foreground/90">
+    <div className="paragraphe max-w-3xl space-y-4 text-base leading-relaxed text-foreground/90">
       {children}
     </div>
   );
@@ -283,7 +283,7 @@ export function SectionAlternee({
           <h2 className="mt-2 whitespace-pre-line font-[family-name:var(--font-titre)] text-3xl font-bold uppercase leading-tight tracking-wide text-marine sm:text-4xl">
             {titre}
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-muted">{texte}</p>
+          <p className="mt-4 text-base leading-relaxed text-muted">{texte}</p>
 
           {actions && actions.length > 0 && (
             <div className="mt-8 flex flex-wrap gap-3">
@@ -399,7 +399,7 @@ export function Declaration({
         <h2 className="whitespace-pre-line font-[family-name:var(--font-titre)] text-4xl font-bold uppercase leading-tight tracking-wide text-marine sm:text-5xl">
           {titre}
         </h2>
-        <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+        <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted">
           {texte}
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">

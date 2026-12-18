@@ -16,7 +16,7 @@ export function DiffusionMedias() {
   const [etat, action, attente] = useActionState(inscrireMedia, "");
   return (
     <div>
-      <p className="mb-6 text-lg leading-relaxed">{t("invitation")}</p>
+      <p className="mb-6 text-base leading-relaxed">{t("invitation")}</p>
       {etat !== "succes" && (
         <form action={action} className="grid gap-5 sm:grid-cols-2">
           <input type="text" name="site" hidden tabIndex={-1} autoComplete="off" />

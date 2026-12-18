@@ -42,13 +42,13 @@ export default async function PageEquipe({
       </Section>
 
       <Section titre={t("quiTitre")} fond largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("quiTexte")}
         </p>
       </Section>
 
       <Section titre={t("engagementTitre")} largeur="carte">
-        <p className="paragraphe text-lg leading-relaxed text-foreground/90">
+        <p className="paragraphe text-base leading-relaxed text-foreground/90">
           {t("engagementTexte")}
         </p>
       </Section>

@@ -144,25 +144,18 @@ export function PiedSite() {
       </div>
       <div className="mx-auto max-w-7xl px-4 py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
-          <div>
-            <div className="flex items-center gap-3">
+          <div className="w-fit">
+            {/* Le PNG comporte des marges transparentes inégales en haut et en bas. */}
+            <div className="mx-auto h-[136px] w-36 overflow-clip">
               <Image
-                src="/images/logo-ecusson.png"
-                alt=""
-                width={56}
-                height={56}
-                className="size-14"
+                src="/images/insigne-2027.png"
+                alt={ORGANISATION.nom}
+                width={2550}
+                height={3300}
+                sizes="144px"
+                className="h-auto w-full -translate-y-4"
               />
-              <span className="font-[family-name:var(--font-titre)] text-lg font-bold uppercase leading-[1.05] tracking-wide text-white">
-                Sauvetage
-                <br />
-                Animal
-                <br />
-                Rescue
-              </span>
             </div>
-            {/* L'adresse postale a rejoint la colonne « Nous joindre » : elle
-                appartient aux coordonnées, pas à la signature. */}
             <div className="mt-5 flex gap-2">
               {RESEAUX.map(({ href, Icone, nom }) => (
                 <a
@@ -171,7 +164,7 @@ export function PiedSite() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={nom}
-                  className="rounded-md bg-white/10 p-2 transition hover:bg-lime hover:text-marine"
+                  className="rounded-md bg-white/10 p-2 transition-colors hover:bg-white/15 hover:text-white/90"
                 >
                   <Icone className="size-5" aria-hidden />
                 </a>
@@ -253,14 +246,6 @@ export function PiedSite() {
                   <IconMail className="size-4" aria-hidden />
                   {courriels.general}
                 </a>
-              </li>
-              <li>
-                <Link
-                  href="/dons"
-                  className="mt-7 flex w-fit items-center gap-2 rounded-md bg-urgence px-4 py-2 text-sm font-semibold text-white transition hover:bg-urgence/90"
-                >
-                  {t("dons")}
-                </Link>
               </li>
               <li className="pt-5">
                 <p className="font-[family-name:var(--font-titre)] text-sm font-semibold uppercase tracking-wider text-lime">

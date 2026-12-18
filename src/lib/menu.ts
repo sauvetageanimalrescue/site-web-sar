@@ -87,16 +87,6 @@ export const MENU: SectionMenu[] = [
       { cle: "organiserFormation", href: "/formations/organiser-une-formation" },
     ],
   },
-  {
-    // La page regroupe les fiches sous forme de sujets consultables. Les
-    // nouvelles fiches informatives et les fiches d'urgence y vivent au même
-    // endroit, sans détour par un deuxième niveau de menu.
-    cle: "fiches",
-    href: "/informations",
-    liens: [
-      { cle: "animalAutoroute", href: "/informations/animal-autoroute" },
-    ],
-  },
   ...(BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique", liens: [
     { cle: "boutiqueTous", href: "/boutique" },
     ...CATEGORIES_DEMO.map(c => ({ cle: CLE_MENU_CATEGORIE[c], href: `/boutique/categorie/${c}` })),
@@ -115,6 +105,14 @@ export function menuLocalise(langue: string, traduire: (cle: string) => string):
 export const LIENS_DIRECTS: LienMenu[] = [
   ...(!BOUTIQUE_DEMO_ACTIVE ? [{ cle: "boutique" }] : []),
 ];
+
+export const INFORMATIONS = {
+  cle: "fiches",
+  href: "/informations",
+  liens: [
+    { cle: "animalAutoroute", href: "/informations/animal-autoroute" },
+  ],
+} satisfies SectionMenu;
 
 export const MEDIAS = {
   cle: "medias",

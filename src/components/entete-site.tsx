@@ -10,10 +10,13 @@ import {
 import { Link, usePathname } from "@/i18n/navigation";
 import { Logo } from "@/components/logo";
 import { SelecteurLangue } from "@/components/selecteur-langue";
-import { menuLocalise, LIENS_DIRECTS, MEDIAS, RACCOURCIS } from "@/lib/menu";
+import { menuLocalise, LIENS_DIRECTS, INFORMATIONS, MEDIAS, RACCOURCIS } from "@/lib/menu";
 
-const raccourci = "flex h-10 items-center gap-1 rounded-md px-2.5 transition-colors hover:bg-white/15 focus-visible:bg-white/15 sm:px-3";
-const liensMedias = [{ cle: "espaceMedias", href: MEDIAS.href }, ...MEDIAS.liens];
+const raccourci = "flex h-10 items-center gap-0.5 rounded-md px-1 transition-colors min-[380px]:px-2.5 hover:bg-white/15 focus-visible:bg-white/15 sm:px-3";
+const menusBleus = [
+  { ...MEDIAS, liens: [{ cle: "espaceMedias", href: MEDIAS.href }, ...MEDIAS.liens] },
+  INFORMATIONS,
+];
 
 const boutonAction = "flex min-h-10 items-center justify-center rounded-md px-1.5 py-1 text-center text-xs font-semibold text-white transition sm:min-h-9 sm:px-4 sm:py-2 sm:text-sm";
 
@@ -32,18 +35,20 @@ export function EnteteSite() {
     MENU[0]?.cle ?? null,
   );
 
-  const zoneMedias = useRef<HTMLDivElement>(null);
-  const boutonMedias = useRef<HTMLButtonElement>(null);
-  const mediasOuverts = sectionOuverte === MEDIAS.cle || sectionOuverte === "survolMedias";
+  const zoneOuverte = useRef<HTMLDivElement>(null);
+  const boutonOuvert = useRef<HTMLButtonElement>(null);
+  const menuBleuOuvert = menusBleus.some(({ cle }) =>
+    sectionOuverte === cle || sectionOuverte === "survol-" + cle
+  );
 
   useEffect(() => {
-    if (!mediasOuverts) return;
+    if (!menuBleuOuvert) return;
     function fermerDehors(e: Event) {
-      if (!zoneMedias.current?.contains(e.target as Node)) setSectionOuverte(null);
+      if (!zoneOuverte.current?.contains(e.target as Node)) setSectionOuverte(null);
     }
     function fermerClavier(e: KeyboardEvent) {
       if (e.key !== "Escape") return;
-      if (zoneMedias.current?.contains(document.activeElement)) boutonMedias.current?.focus();
+      if (zoneOuverte.current?.contains(document.activeElement)) boutonOuvert.current?.focus();
       setSectionOuverte(null);
     }
     document.addEventListener("pointerdown", fermerDehors);
@@ -54,7 +59,7 @@ export function EnteteSite() {
       document.removeEventListener("focusin", fermerDehors);
       document.removeEventListener("keydown", fermerClavier);
     };
-  }, [mediasOuverts]);
+  }, [menuBleuOuvert]);
 
   const actif = (href: string) =>
     chemin === href || chemin.startsWith(`${href}/`);
@@ -136,34 +141,53 @@ export function EnteteSite() {
       </div>
 
       <nav aria-label={t("raccourcis")} className="border-t border-marine bg-marine text-white">
-        <div className="relative mx-auto flex max-w-7xl items-center justify-end gap-1 px-2 text-sm font-medium sm:px-4">
-          <div ref={zoneMedias} className="sm:relative"
-            onPointerEnter={e => {
-              if (e.pointerType === "mouse" && !mediasOuverts) setSectionOuverte("survolMedias");
-            }}
-            onPointerLeave={e => {
-              if (e.pointerType === "mouse" && !e.currentTarget.contains(document.activeElement)) setSectionOuverte(null);
-            }}>
-            <button ref={boutonMedias} type="button" className={raccourci + " aria-expanded:bg-white/15"}
-              aria-expanded={mediasOuverts} aria-controls="liens-medias"
-              onClick={() => {
-                setMobileOuvert(false);
-                setSectionOuverte(sectionOuverte === MEDIAS.cle ? null : MEDIAS.cle);
-              }}>
-              {t(MEDIAS.cle)}
-              <IconChevronDown className="size-4" aria-hidden />
-            </button>
-            <div id="liens-medias" hidden={!mediasOuverts}
-              className="absolute right-2 top-full z-10 max-h-[calc(100dvh-124px)] w-64 max-w-[calc(100vw-1rem)] overflow-y-auto rounded-lg border border-border bg-surface p-2 text-foreground shadow-lg sm:right-auto sm:left-0">
-              {liensMedias.map(lien => (
-                <Link key={lien.cle} href={lien.href}
-                  className="block rounded-md px-3 py-2 hover:bg-surface-2 focus-visible:bg-surface-2"
-                  onClick={() => { setSectionOuverte(null); setMobileOuvert(false); }}>
-                  {t(lien.cle)}
-                </Link>
-              ))}
-            </div>
-          </div>
+        <div className="relative mx-auto flex max-w-7xl items-center justify-end gap-0 px-1 text-xs font-medium min-[380px]:gap-1 min-[380px]:px-2 min-[420px]:text-sm sm:px-4">
+          {menusBleus.map(({ cle, href, liens }) => {
+            const survol = "survol-" + cle;
+            const ouvert = sectionOuverte === cle || sectionOuverte === survol;
+            const direct = cle === INFORMATIONS.cle;
+            return (
+              <div key={cle} ref={ouvert ? zoneOuverte : null}
+                className="flex sm:relative"
+                onPointerEnter={e => {
+                  if (e.pointerType === "mouse" && !ouvert) setSectionOuverte(survol);
+                }}
+                onPointerLeave={e => {
+                  if (e.pointerType === "mouse" && !e.currentTarget.contains(document.activeElement)) {
+                    setSectionOuverte(valeur => valeur === survol || valeur === cle ? null : valeur);
+                  }
+                }}>
+                <div className={raccourci + (ouvert ? " bg-white/15" : "")}>
+                  {direct && (
+                    <Link href={href} className="flex h-full items-center"
+                      onClick={() => { setSectionOuverte(null); setMobileOuvert(false); }}>
+                      {t(cle)}
+                    </Link>
+                  )}
+                  <button ref={ouvert ? boutonOuvert : null} type="button"
+                    className={direct ? "flex h-full w-5 items-center justify-center sm:w-6" : "flex h-full items-center gap-1"}
+                    aria-label={t(cle)} aria-expanded={ouvert} aria-controls={"liens-" + cle}
+                    onClick={() => {
+                      setMobileOuvert(false);
+                      setSectionOuverte(sectionOuverte === cle ? null : cle);
+                    }}>
+                    {!direct && t(cle)}
+                    <IconChevronDown className="size-4" aria-hidden />
+                  </button>
+                </div>
+                <div id={"liens-" + cle} hidden={!ouvert}
+                  className="absolute right-2 top-full z-10 max-h-[calc(100dvh-124px)] w-64 max-w-[calc(100vw-1rem)] overflow-y-auto rounded-lg border border-border bg-surface p-2 text-sm text-foreground shadow-lg sm:right-auto sm:left-0">
+                  {liens.map(lien => (
+                    <Link key={lien.cle} href={lien.href}
+                      className="block rounded-md px-3 py-2 hover:bg-surface-2 focus-visible:bg-surface-2"
+                      onClick={() => { setSectionOuverte(null); setMobileOuvert(false); }}>
+                      {t(lien.cle)}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
           {RACCOURCIS.map(lien => (
             <LienMenu key={lien.cle} href={lien.href} className={raccourci}>
               {t(lien.cle)}

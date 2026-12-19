@@ -1,0 +1,117 @@
+{
+  "titre": "Un animal en la autopista",
+  "resume": "Un pequeño mapache entra en la carretera. Ya lo ha pasado y se pregunta cómo ayudarlo. Incluso sin una foto, unas pocas referencias pueden orientar a los equipos.",
+  "sections": [
+    {
+      "titre": "¿A quién llamar?",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "911 en caso de peligro inmediato"
+        },
+        {
+          "type": "p",
+          "texte": "¿Hay un perro corriendo entre los autos, conductores que se desvían bruscamente o alguien caminando entre los vehículos? Pida a un pasajero que llame al 911. Si conduce sin compañía, mantenga la vista en la carretera y deténgase en un lugar seguro fuera de la autopista para llamar."
+        },
+        {
+          "type": "h3",
+          "texte": "Québec 511, opción 2"
+        },
+        {
+          "type": "p",
+          "texte": "Si el animal camina junto a la barrera, permanece en la mediana o parece herido en el arcén sin peligro inmediato para las personas, llame al 511, opción 2. Este servicio provincial funciona las 24 horas, también en el 1-888-355-0511. En una calle municipal, contacte con el municipio o su servicio de animales."
+        }
+      ]
+    },
+    {
+      "titre": "Al volante",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Reduzca la velocidad de forma gradual teniendo en cuenta a los vehículos que vienen detrás. Evite los volantazos. Aunque el mapache se detenga en la línea blanca, podría correr en cualquier dirección. No se detenga en el arcén ni en una rampa para seguirlo, fotografiarlo o capturarlo."
+        },
+        {
+          "type": "image",
+          "texte": "Un mapache joven cruza la línea blanca junto a una barrera de seguridad."
+        }
+      ]
+    },
+    {
+      "titre": "Puntos de referencia",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "«Voy por la autopista 20 hacia el este. Hace dos minutos, justo después de la salida 115, vi un mapache pequeño en el carril derecho. Iba hacia la mediana». Es un aviso útil. El sentido de circulación permite llegar al lado correcto. Si no recuerda la salida, mencione un puente, un área de descanso o la última localidad por la que pasó."
+        },
+        {
+          "type": "h3",
+          "texte": "¿Y si no se mueve?"
+        },
+        {
+          "type": "p",
+          "texte": "Describa lo que vio aunque desconozca la especie. El tamaño, la cantidad de animales y su ubicación son datos útiles. Basta con decir que el animal estaba inmóvil. No vuelva para comprobar si respira ni intente moverlo."
+        }
+      ]
+    },
+    {
+      "titre": "Animales grandes",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Al amanecer y al anochecer, observe ambos lados de la carretera, especialmente cerca de curvas y bosques. Si cruza un ciervo, mantenga una velocidad reducida porque puede seguirlo otro. Si aparece un alce o un ciervo, frene de forma progresiva sin dar volantazos."
+        }
+      ]
+    },
+    {
+      "titre": "Tras una colisión",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si atropella a un animal, deténgase de forma segura en el lugar y encienda las luces de emergencia. Llame al 911 si hay heridos o persiste el peligro. Manténgase lejos del animal. En Quebec, si el animal pesa más de 25 kg y no puede localizar a su dueño o representante en el lugar o cerca de allí, debe avisar de inmediato a la comisaría más cercana."
+        }
+      ]
+    },
+    {
+      "titre": "Nuestra función",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Para llegar hasta un animal cerca del tránsito, necesitamos autorización o colaboración del Ministerio de Transportes o de la Sûreté du Québec. Las autoridades evalúan cómo proteger la zona. Llamar a Sauvetage Animal Rescue no sustituye el aviso a las autoridades ni confirma el envío de un equipo."
+        }
+      ]
+    },
+    {
+      "titre": "Para saber más",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Fichas relacionadas"
+        },
+        {
+          "type": "lien",
+          "href": "/informations/oiseau-blesse",
+          "texte": "Ave herida"
+        },
+        {
+          "type": "h3",
+          "texte": "Enlaces externos"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.quebec.ca/gouvernement/ministeres-organismes/transports/coordonnees-structure/generales",
+          "texte": "Québec 511 y avisos"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.quebec.ca/transports/circulation-securite-routiere/regles-conseils-vehicules/presence-grande-faune",
+          "texte": "Conducir cerca de animales grandes"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2#se:171",
+          "texte": "Código de Seguridad Vial, artículo 171"
+        }
+      ]
+    }
+  ]
+}

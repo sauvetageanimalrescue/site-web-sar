@@ -1,0 +1,117 @@
+{
+  "titre": "Animal sur une autoroute",
+  "resume": "Un petit raton laveur s’avance sur la chaussée. Vous l’avez déjà dépassé et vous vous demandez comment l’aider. Même sans photo, quelques repères suffisent pour guider les équipes.",
+  "sections": [
+    {
+      "titre": "Qui appeler?",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "911 en cas de danger immédiat"
+        },
+        {
+          "type": "p",
+          "texte": "Un chien court entre les voitures, des conducteurs font des écarts ou une personne s’avance sur les voies? Demandez à un passager de composer le 911. Si vous êtes seul au volant, gardez les yeux sur la route et arrêtez-vous en lieu sûr, hors de l’autoroute, pour téléphoner."
+        },
+        {
+          "type": "h3",
+          "texte": "Québec 511, option 2"
+        },
+        {
+          "type": "p",
+          "texte": "Si l’animal longe la glissière, reste dans le terre-plein ou semble blessé en bordure de l’autoroute sans danger immédiat pour les personnes, signalez-le au 511, option 2. Ce service du ministère des Transports est accessible en tout temps, aussi au 1-888-355-0511. Sur une rue municipale, communiquez plutôt avec la municipalité ou son service animalier."
+        }
+      ]
+    },
+    {
+      "titre": "Au volant",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "À la vue d’un animal, ralentissez progressivement en tenant compte des véhicules derrière vous. Évitez les coups de volant. Même si le petit raton s’immobilise près de la ligne blanche, il peut repartir dans un sens comme dans l’autre. Ne vous arrêtez pas sur l’accotement ou dans une bretelle pour le suivre, le photographier ou le capturer."
+        },
+        {
+          "type": "image",
+          "texte": "Un jeune raton laveur traverse la ligne blanche près d’une glissière de sécurité."
+        }
+      ]
+    },
+    {
+      "titre": "Les bons repères",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "« Je roule sur la 20 en direction est. Il y a deux minutes, juste après la sortie 115, j’ai vu un petit raton sur la voie de droite. Il se dirigeait vers le terre-plein. » Voilà un signalement utile. Sur une autoroute séparée, le sens de circulation permet aux équipes d’arriver du bon côté. Si vous avez oublié le numéro de sortie, indiquez un pont, une halte ou la dernière ville traversée."
+        },
+        {
+          "type": "h3",
+          "texte": "Et si l’animal ne bouge pas?"
+        },
+        {
+          "type": "p",
+          "texte": "Décrivez ce que vous avez vu, même si vous ne connaissez pas l’espèce. La taille, le nombre d’animaux et leur position sont utiles. Dites simplement que l’animal était immobile. Inutile de revenir vérifier s’il respire ou de tenter de le déplacer."
+        }
+      ]
+    },
+    {
+      "titre": "La grande faune",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "À l’aube et au crépuscule, surveillez les deux côtés de la route, surtout à l’approche d’une courbe ou d’un boisé. Un premier chevreuil vient de traverser? Gardez une vitesse réduite, car un autre peut le suivre. Si un orignal ou un cerf surgit, freinez progressivement sans donner de coup de volant."
+        }
+      ]
+    },
+    {
+      "titre": "Après une collision",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si vous avez heurté un animal, immobilisez votre véhicule en sécurité sur les lieux et allumez vos feux de détresse. Appelez le 911 si quelqu’un est blessé ou si le danger persiste. Restez à distance de l’animal. Au Québec, si l’animal pèse plus de 25 kg et que vous ne pouvez joindre son propriétaire ou son représentant sur place ou à proximité, vous devez signaler sans délai l’accident au poste de police le plus proche."
+        }
+      ]
+    },
+    {
+      "titre": "Notre rôle",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Pour rejoindre un animal près des voies, notre équipe doit d’abord obtenir l’autorisation ou la collaboration du ministère des Transports ou de la Sûreté du Québec. Les autorités évaluent comment sécuriser les lieux. C’est pourquoi un appel à Sauvetage Animal Rescue ne remplace pas le signalement aux autorités et ne confirme pas le départ d’une équipe."
+        }
+      ]
+    },
+    {
+      "titre": "Pour aller plus loin",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Fiches informatives connexes"
+        },
+        {
+          "type": "lien",
+          "href": "/informations/oiseau-blesse",
+          "texte": "Oiseau blessé"
+        },
+        {
+          "type": "h3",
+          "texte": "Liens externes"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.quebec.ca/gouvernement/ministeres-organismes/transports/coordonnees-structure/generales",
+          "texte": "Québec 511 et signalements"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.quebec.ca/transports/circulation-securite-routiere/regles-conseils-vehicules/presence-grande-faune",
+          "texte": "Circuler en présence de la grande faune"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2#se:171",
+          "texte": "Code de la sécurité routière, article 171"
+        }
+      ]
+    }
+  ]
+}

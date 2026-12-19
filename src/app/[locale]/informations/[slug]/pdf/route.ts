@@ -23,7 +23,10 @@ export async function GET(
     return new Response(null, { status: 404 });
   }
   const fiche = texteFiche(slug, langue);
-  if (!fiche || fiche.editorial) return new Response(null, { status: 404 });
+  if (fiche?.editorial) {
+    return new Response(null, { status: 307, headers: { Location: `/documents/fiches/${slug}-${locale}.pdf` } });
+  }
+  if (!fiche) return new Response(null, { status: 404 });
   const t = await getTranslations({ locale, namespace: "fiches" });
   const pdf = await genererFiche(fiche, langue, {
     fiche: t("fiche"), faire: t("faire"), eviter: t("eviter"),

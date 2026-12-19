@@ -21,13 +21,7 @@ export const FICHES: Fiche[] = [
     slug: "animal-autoroute",
     categorie: "general",
     urgence: "urgente",
-    image: "/images/fiche-animal-autoroute-ville.jpg",
-    illustrations: [
-      "/images/fiche-animal-autoroute-ville.jpg",
-      "/images/fiche-animal-autoroute-raton.jpg",
-      "/images/fiche-animal-autoroute-bordure.jpg",
-      "/images/fiche-animal-autoroute-chevreuil.jpg",
-    ],
+    image: "/images/fiche-animal-autoroute.webp",
     especes: [],
   },
   {

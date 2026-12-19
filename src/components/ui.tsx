@@ -138,7 +138,7 @@ export function Section({
 }) {
   const choix = largeur ?? (etroite ? "texte" : "pleine");
   const cadre =
-    choix === "carte" ? "max-w-2xl" : choix === "texte" ? "max-w-3xl" : "max-w-7xl";
+    choix === "pleine" ? "max-w-7xl" : "max-w-2xl";
   return (
     <section className={fond ? "bg-surface-2 py-14" : "py-14"}>
       <div className={`mx-auto px-4 ${cadre}`}>
@@ -156,7 +156,7 @@ export function Section({
 // Bloc de texte long : interlignage confortable, largeur de lecture limitée.
 export function Prose({ children }: { children: ReactNode }) {
   return (
-    <div className="paragraphe max-w-3xl space-y-4 text-base leading-relaxed text-foreground/90">
+    <div className="paragraphe max-w-2xl space-y-4 text-base leading-relaxed text-foreground/90">
       {children}
     </div>
   );
@@ -188,7 +188,7 @@ export function ListePuces({
   teinte?: string;
 }) {
   return (
-    <ul className="max-w-3xl space-y-2.5">
+    <ul className="max-w-2xl space-y-2.5">
       {items.map((item) => (
         <li key={item} className="flex gap-3 text-foreground/90">
           <span

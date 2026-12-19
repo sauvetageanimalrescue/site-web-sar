@@ -1,0 +1,117 @@
+{
+  "titre": "Animal on a highway",
+  "resume": "A young raccoon steps onto the highway. You’ve already passed it and wonder how to help. Even without a photo, a few landmarks can guide responders.",
+  "sections": [
+    {
+      "titre": "Who should you call?",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "911 for immediate danger"
+        },
+        {
+          "type": "p",
+          "texte": "Is a dog running between cars, are drivers swerving or is someone walking into traffic? Ask a passenger to call 911. If you’re driving alone, keep your eyes on the road and pull over somewhere safe off the highway to make the call."
+        },
+        {
+          "type": "h3",
+          "texte": "Québec 511, option 2"
+        },
+        {
+          "type": "p",
+          "texte": "If the animal is walking along the guardrail, staying in the median or appears injured on the shoulder without posing an immediate danger to people, call 511, option 2. This provincial service is available around the clock, also at 1-888-355-0511. On a municipal street, contact the municipality or its animal service."
+        }
+      ]
+    },
+    {
+      "titre": "Behind the wheel",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Slow down gradually, keeping traffic behind you in mind. Avoid sudden turns. Even if the raccoon pauses at the white line, it could dart either way. Don’t stop on the shoulder or on a ramp to follow, photograph or catch it."
+        },
+        {
+          "type": "image",
+          "texte": "A young raccoon crosses the white line near a guardrail."
+        }
+      ]
+    },
+    {
+      "titre": "Helpful landmarks",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "“I’m heading east on Highway 20. Two minutes ago, just past exit 115, I saw a small raccoon in the right lane moving toward the median.” That’s a useful report. On a divided highway, the direction helps crews reach the correct side. If you missed the exit number, mention a bridge, rest area or the last town you passed."
+        },
+        {
+          "type": "h3",
+          "texte": "What if it isn’t moving?"
+        },
+        {
+          "type": "p",
+          "texte": "Describe what you saw, even if you don’t know the species. Size, number and position all help. Simply say the animal was motionless. Don’t go back to check for breathing or try to move it."
+        }
+      ]
+    },
+    {
+      "titre": "Large wildlife",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "At dawn and dusk, scan both roadsides, especially near bends and wooded areas. If one deer crosses, keep your speed down as another may follow. If a moose or deer suddenly appears, brake progressively without swerving."
+        }
+      ]
+    },
+    {
+      "titre": "After a collision",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "If you hit an animal, stop safely at the scene and switch on your hazard lights. Call 911 if anyone is hurt or danger persists. Stay away from the animal. In Québec, if the animal weighs more than 25 kg and you cannot reach its owner or their representative at or near the scene, you must immediately report the collision to the nearest police station."
+        }
+      ]
+    },
+    {
+      "titre": "Our role",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Before we can reach an animal near traffic, we need permission or assistance from the transport ministry or the Sûreté du Québec. Authorities assess how to secure the area. Calling Sauvetage Animal Rescue does not replace reporting to the authorities or confirm that a team is on its way."
+        }
+      ]
+    },
+    {
+      "titre": "Further reading",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Related fact sheets"
+        },
+        {
+          "type": "lien",
+          "href": "/informations/oiseau-blesse",
+          "texte": "Injured bird"
+        },
+        {
+          "type": "h3",
+          "texte": "External links"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.quebec.ca/gouvernement/ministeres-organismes/transports/coordonnees-structure/generales",
+          "texte": "Québec 511 and reporting"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.quebec.ca/transports/circulation-securite-routiere/regles-conseils-vehicules/presence-grande-faune",
+          "texte": "Driving near large wildlife"
+        },
+        {
+          "type": "lien",
+          "href": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2#se:171",
+          "texte": "Highway Safety Code, section 171"
+        }
+      ]
+    }
+  ]
+}

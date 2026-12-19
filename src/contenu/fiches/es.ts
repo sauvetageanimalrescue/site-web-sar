@@ -1,55 +1,6 @@
 import type { CatalogueFiches } from "./types";
 
 export const FICHES_ES: CatalogueFiches = {
-  "animal-autoroute": {
-    titre: "Un animal en la autopista",
-    resume: "Un animal en la autopista puede correr peligro y poner en riesgo a conductores y equipos de rescate. Aprende a avisar a las autoridades desde un lugar seguro.",
-    intro: [
-      "Un animal en la autopista o en el arcén puede estar herido, desorientado o intentando cruzar. Sin ponerte en peligro, fíjate en los detalles que puedas observar y avisa al servicio responsable de la vía. Las autoridades evaluarán cómo actuar según la ubicación, el tráfico y el comportamiento del animal. Nunca te detengas en los carriles ni en las rampas de acceso para acercarte.",
-    ],
-    contact: {
-      titre: "A quién llamar",
-      texte: "Para avisar de la presencia de un animal en la autopista o junto a ella, llama a Québec 511.",
-      lignes: ["Ministère des Transports et de la Mobilité durable du Québec", "Québec 511 para informar de una situación peligrosa", "511, opción 2", "1-888-355-0511, opción 2", "Las 24 horas, todos los días"],
-      actions: [
-        { href: "tel:511", libelle: "Llamar a Québec 511", principal: true },
-        { href: "tel:+18883550511", libelle: "1-888-355-0511" },
-        { href: "tel:911", libelle: "En caso de peligro inmediato, llama al 911" },
-      ],
-    },
-    faire: [
-      "Indica el número de la vía y el sentido de circulación.",
-      "Da el número de la salida, el punto kilométrico u otra referencia.",
-      "Indica si está en un carril, en el arcén, en la mediana o al borde de la vía.",
-      "Describe el tipo de animal, su tamaño aproximado, cuántos hay y su estado aparente sin acercarte.",
-      "Indica la hora, la dirección en la que se mueve y los riesgos para el tráfico.",
-      "Llama al 911 si hay peligro inmediato para las personas o si los vehículos frenan o dan volantazos.",
-    ],
-    eviter: [
-      "Perseguir al animal o intentar capturarlo entre los vehículos.",
-      "Invadir los carriles, improvisar una barrera o detenerte para observarlo o fotografiarlo.",
-      "Volver a la calzada para completar la información o sacar una foto.",
-      "Mover al animal si parece muerto. Que esté inmóvil no confirma que haya muerto.",
-    ],
-    appeler: [],
-    sections: [
-      { titre: "La intervención requiere coordinación", texte: [
-        "Para intervenir junto a una autopista, Sauvetage Animal Rescue necesita la colaboración o, al menos, la autorización del Ministerio de Transportes o de la Sûreté du Québec. El tráfico exige coordinación antes de intentar una captura.",
-        "Un aviso a nuestro equipo no garantiza un despliegue inmediato. Incluso con autorización, debemos evaluar las circunstancias de la intervención.",
-      ] },
-      { titre: "Grandes mamíferos, animales inmóviles y vías municipales", texte: [
-        "El Gobierno de Quebec también recomienda llamar al 511 ante una situación peligrosa o inusual con un ciervo, un alce u otro gran mamífero. Observa los márgenes de la vía, respeta los límites de velocidad y, si la colisión es inminente, reduce la velocidad y frena progresivamente sin maniobras bruscas.",
-        "Si el animal parece muerto, informa de su ubicación y estado aparente sin exponerte para comprobar si respira. En una calle municipal, consulta con tu municipio o con el servicio local de animales.",
-      ] },
-    ],
-    sources: [
-      { libelle: "Contacto y avisos al Ministerio de Transportes", href: "https://www.quebec.ca/gouvernement/ministeres-organismes/transports/coordonnees-structure/generales" },
-      { libelle: "Conducir en presencia de grandes mamíferos", href: "https://www.quebec.ca/transports/circulation-securite-routiere/regles-conseils-vehicules/presence-grande-faune" },
-      { libelle: "Restricciones para detenerse en la vía pública", href: "https://www.quebec.ca/transports/circulation-securite-routiere/regles-conseils-vehicules/arreter-vehicule-chemin-public" },
-    ],
-    question: "¿A quién llamar si hay un animal en la autopista?",
-    reponse: "Llama a Québec 511, opción 2. Si hay peligro inmediato para las personas o el tráfico, llama al 911. No intentes capturar al animal ni te detengas en los carriles.",
-  },
   "chat-dans-un-arbre": {
     titre: "Un gato está atrapado en un árbol",
     resume:

@@ -1,17 +1,22 @@
 {
-  "titre": "Un animal silvestre en tu piscina",
-  "resume": "Un mapache o una mofeta pueden nadar hasta el borde de una piscina sin lograr salir. Una rampa firme y un poco de espacio pueden ayudarles a llegar a tierra firme.",
+  "titre": "Un animal silvestre en la piscina",
+  "resume": "Una ardilla nada junto a la pared y pasa una y otra vez por el mismo sitio. Tal vez solo necesite un punto de apoyo. Así puede facilitarle la salida y saber cuándo pedir ayuda.",
   "sections": [
     {
-      "titre": "Una salida a su alcance",
+      "titre": "Primeros pasos",
       "blocs": [
         {
           "type": "p",
-          "texte": "Las garras resbalan en las paredes lisas de la piscina. Si el animal se debate o no puede salir, llama de inmediato a un servicio de rescate animal. Mantén alejados a los niños y a las mascotas. No entres al agua ni intentes agarrar al animal."
-        },
+          "texte": "Quédese fuera del agua, lleve al perro adentro y aleje a los niños. Si el animal apenas mantiene la cabeza a flote, se hunde repetidamente o está atrapado bajo una cubierta, llame enseguida a Sauvetage Animal Rescue al 514-773-3911 o al 833-773-3911. Indique la dirección, cómo acceder al patio y lo que observa. No espere a encontrar una tabla para llamar."
+        }
+      ]
+    },
+    {
+      "titre": "Al borde del agua",
+      "blocs": [
         {
-          "type": "image",
-          "texte": "Un mapache que sale por una rampa"
+          "type": "p",
+          "texte": "Una mofeta puede llegar a la escalera y quedarse en el primer peldaño. Observe la distancia entre el agua y el borde. Unos centímetros de pared lisa pueden impedirle salir aunque nade bien. Si descansa en un escalón, déjela allí y despeje el paso hacia el patio. Evite que vuelva al agua por miedo."
         }
       ]
     },
@@ -20,32 +25,46 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Si puedes hacerlo sin riesgo, usa una tabla rugosa. Sumerge un extremo y fija bien el otro al borde de la piscina. La inclinación debe ser suave y la tabla debe mantenerse firme al soportar el peso del animal. Aléjate y deja libre el paso para que pueda salir y marcharse."
+          "texte": "Desde un lugar firme, si puede hacerlo sin acercarse al animal, sujete una tabla rugosa al borde. Sumerja un extremo junto a la pared que sigue el animal. Una tabla más larga permite una pendiente más suave. Un mapache necesita apoyar las patas delanteras y subir con todo su peso sin que la tabla se vuelque ni resbale."
         },
         {
-          "type": "h3",
-          "texte": "Mientras llega la ayuda"
-        },
-        {
-          "type": "p",
-          "texte": "Mientras llega la ayuda, una placa de poliestireno expandido intacta, ancha y estable puede servir de apoyo temporal a un animal pequeño. Si puedes hacerlo sin riesgo, fíjala al borde a nivel del agua. Para una mofeta o un mapache, utiliza una rampa firme con buena adherencia."
+          "type": "image",
+          "texte": "Un mapache sube por una tabla con travesaños mientras una mujer se mantiene a distancia."
         }
       ]
     },
     {
-      "titre": "En tierra firme",
+      "titre": "Un apoyo temporal",
       "blocs": [
         {
           "type": "p",
-          "texte": "Observa al animal de lejos sin tocarlo. Es alentador verlo levantarse y alejarse por sí solo. Si le cuesta caminar o respirar, parece agotado o está herido, llama de inmediato a un centro de rehabilitación de fauna silvestre."
+          "texte": "Una ardilla sobre un objeto flotante puede recuperar el aliento y seguir atrapada en medio de la piscina. Mientras llega la ayuda, si es seguro, fije al borde una plataforma flotante estable, como una placa intacta de poliestireno expandido que pueda sostenerla. No retire el apoyo que ya usa. Compruebe que haya una rampa del agua a tierra firme."
         },
         {
           "type": "h3",
-          "texte": "Facilitar la salida"
+          "texte": "Si el animal duda"
         },
         {
           "type": "p",
-          "texte": "Instala una rampa de salida para animales pequeños y comprueba periódicamente que esté a su alcance desde la superficie del agua."
+          "texte": "Retroceda y observe desde una ventana. Una persona al final de la rampa puede disuadir a un animal asustado. Si pasa varias veces sin conseguir subir, pida ayuda. No lo persiga con una red ni lo agarre con las manos desnudas."
+        }
+      ]
+    },
+    {
+      "titre": "Fuera del agua",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Es alentador ver a un mapache sacudirse y caminar con paso firme hacia un refugio. Déjelo ir. Si le cuesta respirar, se cae al caminar, permanece tendido sin reaccionar o está herido, contacte de inmediato con un centro de rehabilitación de fauna. Indique cuánto tiempo lo vio en el agua y si llegó a sumergirse."
+        }
+      ]
+    },
+    {
+      "titre": "Cómo prevenir accidentes",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Antes de nadar, revise los escalones, las esquinas y la parte inferior de los bordes. Una rampa para animales pequeños debe quedar accesible aunque baje el nivel del agua. Después de la lluvia o de un vaciado parcial, compruebe su altura y sujeción. Una cubierta floja puede atrapar a un animal debajo."
         }
       ]
     },
@@ -58,9 +77,8 @@
         },
         {
           "type": "lien",
-          "texte": "¿Puede un animal secarse cuando hace frío?",
-          "detail": "",
-          "href": "/informations/pelage-et-froid"
+          "href": "/informations/pelage-et-froid",
+          "texte": "¿Puede un animal secarse cuando hace frío?"
         },
         {
           "type": "h3",
@@ -68,9 +86,13 @@
         },
         {
           "type": "lien",
-          "texte": "Notificar un animal silvestre herido, enfermo o muerto",
-          "detail": "· Gobierno de Quebec · en francés",
-          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
+          "texte": "Notificar un animal silvestre herido, enfermo o muerto"
+        },
+        {
+          "type": "lien",
+          "href": "https://spca.bc.ca/article/pool-and-water-safety-for-wildlife/",
+          "texte": "Seguridad de la fauna en piscinas · BC SPCA (en inglés)"
         }
       ]
     }

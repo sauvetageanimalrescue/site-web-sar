@@ -3,11 +3,11 @@
   "resume": "An animal is swimming in your pool but can’t climb out. How can you help from the poolside, and when should you call for help?",
   "sections": [
     {
-      "titre": "A raccoon in the pool",
+      "titre": "An animal in the pool",
       "blocs": [
         {
           "type": "p",
-          "texte": "From the window, you watch a raccoon swim along the pool wall. Each time it gets its front paws over the edge, its back paws slip and it falls back into the water. Then it reaches a board that slopes into the pool. This time, its claws find a grip on the wood. One paw at a time, it climbs the crosspieces to the pool deck."
+          "texte": "From the window, you see an animal swimming along the wall of your pool. Several times it tries to pull itself over the edge, only to slip back into the water. Then it reaches a board that slopes into the pool. This time, it finds a foothold on the crosspieces and slowly makes its way out."
         },
         {
           "type": "image",
@@ -29,7 +29,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "A skunk may reach the steps and stay on the first one. Look at the gap between the water and the rim. Even a good swimmer can struggle to climb a few inches of smooth wall. If the skunk is resting on a step, leave it there and clear a path into the yard. Avoid driving it back into the water."
+          "texte": "An animal may reach the steps and stay on the first one. Look at the gap between the water and the rim. Even a good swimmer can struggle to climb a few inches of smooth wall. If the animal is resting on a step, leave it there and clear a path into the yard. Avoid driving it back into the water."
         }
       ]
     },
@@ -38,7 +38,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "From a secure spot, if you can do so without approaching the animal, fasten a rough board to the pool edge. Submerge one end next to the wall the animal follows. A longer board allows for a gentler slope. A raccoon needs to place its front paws on the board and pull its full weight up without tipping or shifting it."
+          "texte": "From a secure spot, if you can do so without approaching the animal, fasten a rough board to the pool edge. Submerge one end next to the wall the animal follows. A longer board allows for a gentler slope. The board should support the animal’s full weight without tipping or shifting."
         }
       ]
     },
@@ -47,7 +47,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "A squirrel on a floating object can catch its breath but still be stranded in the middle of the pool. While help is on the way, if safe, secure a stable floating platform at the edge, such as an intact sheet of foam wide enough to support it. Leave its existing support in place. Check that a ramp leads from the water to dry ground."
+          "texte": "A small animal on a floating object can catch its breath but still be stranded in the middle of the pool. While help is on the way, if safe, secure a stable floating platform at the edge, such as an intact sheet of foam wide enough to support it. Leave its existing support in place. Check that a ramp leads from the water to dry ground."
         },
         {
           "type": "h3",
@@ -64,7 +64,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "A raccoon shaking itself dry and walking steadily toward shelter is an encouraging sight. Let it leave. If it struggles to breathe, stumbles, lies unresponsive or appears injured, contact a wildlife rehabilitator immediately. Mention how long you saw it in the water and whether it went under."
+          "texte": "An animal shaking itself dry and walking steadily toward shelter is an encouraging sight. Let it leave. If it struggles to breathe, stumbles, lies unresponsive or appears injured, contact a wildlife rehabilitator immediately. Mention how long you saw it in the water and whether it went under."
         }
       ]
     },

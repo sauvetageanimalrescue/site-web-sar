@@ -3,11 +3,11 @@
   "resume": "Un animal nage dans votre piscine, mais il ne parvient pas à en sortir. Comment lui donner un coup de main depuis le bord et quand faut-il appeler les secours?",
   "sections": [
     {
-      "titre": "Un raton à la piscine",
+      "titre": "Un animal dans la piscine",
       "blocs": [
         {
           "type": "p",
-          "texte": "De la fenêtre, vous voyez un raton laveur longer la paroi de la piscine. Chaque fois qu’il pose les pattes avant sur le rebord, ses pattes arrière glissent et il retombe dans l’eau. Puis il arrive à la hauteur d’une planche qui descend dans le bassin. Cette fois, ses griffes trouvent prise sur le bois. Il s’appuie sur les petites traverses, une patte à la fois, et remonte jusqu’au bord."
+          "texte": "De la fenêtre, vous voyez un animal longer la paroi de votre piscine. À plusieurs reprises, il tente de se hisser sur le rebord, mais il glisse et retombe dans l’eau. Puis il arrive près d’une planche qui descend dans le bassin. Cette fois, il trouve un appui sur les petites traverses et remonte peu à peu jusqu’au bord."
         },
         {
           "type": "image",
@@ -29,7 +29,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Une mouffette peut nager jusqu’à l’escalier et rester sur la première marche. Regardez la distance entre l’eau et le rebord. Ces quelques centimètres de paroi lisse peuvent l’empêcher de se hisser, même si elle nage bien. Si elle se repose sur une marche, laissez-lui cet appui et dégagez le passage vers la cour. Évitez de la pousser à retourner à l’eau."
+          "texte": "Un animal peut nager jusqu’à l’escalier et rester sur la première marche. Regardez la distance entre l’eau et le rebord. Ces quelques centimètres de paroi lisse peuvent l’empêcher de se hisser, même s’il nage bien. S’il se repose sur une marche, laissez-lui cet appui et dégagez le passage vers la cour. Évitez de le pousser à retourner à l’eau."
         }
       ]
     },
@@ -38,7 +38,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Depuis un endroit stable, si vous pouvez le faire sans vous approcher de l’animal, fixez une planche rugueuse au bord. Laissez une extrémité sous la surface, près de la paroi que l’animal longe. Plus la planche est longue, plus la pente peut être douce. Un raton laveur doit pouvoir y poser les pattes avant et tirer tout son poids sans que la planche bascule ou glisse."
+          "texte": "Depuis un endroit stable, si vous pouvez le faire sans vous approcher de l’animal, fixez une planche rugueuse au bord. Laissez une extrémité sous la surface, près de la paroi que l’animal longe. Plus la planche est longue, plus la pente peut être douce. L’animal doit pouvoir y prendre appui de tout son poids sans que la planche bascule ou glisse."
         }
       ]
     },
@@ -47,7 +47,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Un écureuil réfugié sur un objet flottant peut reprendre son souffle tout en restant coincé au milieu du bassin. En attendant les secours, si vous pouvez le faire sans risque, fixez au bord une plateforme flottante stable, par exemple une plaque de styromousse intacte assez large pour le soutenir. Gardez l’appui déjà utilisé en place. Vérifiez qu’une rampe relie l’eau à la terre ferme."
+          "texte": "Un petit animal réfugié sur un objet flottant peut reprendre son souffle tout en restant coincé au milieu du bassin. En attendant les secours, si vous pouvez le faire sans risque, fixez au bord une plateforme flottante stable, par exemple une plaque de styromousse intacte assez large pour le soutenir. Gardez l’appui déjà utilisé en place. Vérifiez qu’une rampe relie l’eau à la terre ferme."
         },
         {
           "type": "h3",
@@ -64,7 +64,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Un raton qui s’ébroue, marche d’un bon pas et gagne un abri donne des signes encourageants. Laissez-le s’éloigner. Si sa respiration semble difficile, s’il tombe en marchant, reste couché sans réagir ou présente une blessure, communiquez sans attendre avec un centre de réhabilitation de la faune. Indiquez combien de temps vous l’avez vu dans l’eau et s’il a été submergé."
+          "texte": "Un animal qui s’ébroue, marche d’un bon pas et gagne un abri donne des signes encourageants. Laissez-le s’éloigner. Si sa respiration semble difficile, s’il tombe en marchant, reste couché sans réagir ou présente une blessure, communiquez sans attendre avec un centre de réhabilitation de la faune. Indiquez combien de temps vous l’avez vu dans l’eau et s’il a été submergé."
         }
       ]
     },

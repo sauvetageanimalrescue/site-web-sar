@@ -3,11 +3,11 @@
   "resume": "Un animal nada en su piscina, pero no consigue salir. ¿Cómo puede ayudarlo desde el borde y cuándo debe pedir ayuda?",
   "sections": [
     {
-      "titre": "Un mapache en la piscina",
+      "titre": "Un animal en la piscina",
       "blocs": [
         {
           "type": "p",
-          "texte": "Desde la ventana, ve a un mapache nadar junto a la pared de la piscina. Cada vez que apoya las patas delanteras en el borde, le resbalan las traseras y vuelve a caer al agua. Entonces llega a una tabla inclinada que se adentra en el agua. Esta vez, sus garras se aferran a la madera. Apoyándose en los travesaños, pata a pata, consigue salir de la piscina."
+          "texte": "Desde la ventana, ve a un animal nadar junto a la pared de su piscina. Intenta varias veces subir al borde, pero resbala y vuelve a caer al agua. Entonces llega a una tabla inclinada que se adentra en el agua. Esta vez encuentra apoyo en los travesaños y poco a poco consigue salir."
         },
         {
           "type": "image",
@@ -29,7 +29,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Una mofeta puede llegar a la escalera y quedarse en el primer peldaño. Observe la distancia entre el agua y el borde. Unos centímetros de pared lisa pueden impedirle salir aunque nade bien. Si descansa en un escalón, déjela allí y despeje el paso hacia el patio. Evite que vuelva al agua por miedo."
+          "texte": "Un animal puede llegar a la escalera y quedarse en el primer peldaño. Observe la distancia entre el agua y el borde. Unos centímetros de pared lisa pueden impedirle salir aunque nade bien. Si descansa en un escalón, déjelo allí y despeje el paso hacia el patio. Evite que vuelva al agua por miedo."
         }
       ]
     },
@@ -38,7 +38,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Desde un lugar firme, si puede hacerlo sin acercarse al animal, sujete una tabla rugosa al borde. Sumerja un extremo junto a la pared que sigue el animal. Una tabla más larga permite una pendiente más suave. Un mapache necesita apoyar las patas delanteras y subir con todo su peso sin que la tabla se vuelque ni resbale."
+          "texte": "Desde un lugar firme, si puede hacerlo sin acercarse al animal, sujete una tabla rugosa al borde. Sumerja un extremo junto a la pared que sigue el animal. Una tabla más larga permite una pendiente más suave. La tabla debe soportar todo el peso del animal sin volcarse ni resbalar."
         }
       ]
     },
@@ -47,7 +47,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Una ardilla sobre un objeto flotante puede recuperar el aliento y seguir atrapada en medio de la piscina. Mientras llega la ayuda, si es seguro, fije al borde una plataforma flotante estable, como una placa intacta de poliestireno expandido que pueda sostenerla. No retire el apoyo que ya usa. Compruebe que haya una rampa del agua a tierra firme."
+          "texte": "Un animal pequeño sobre un objeto flotante puede recuperar el aliento y seguir atrapado en medio de la piscina. Mientras llega la ayuda, si es seguro, fije al borde una plataforma flotante estable, como una placa intacta de poliestireno expandido que pueda sostenerlo. No retire el apoyo que ya usa. Compruebe que haya una rampa del agua a tierra firme."
         },
         {
           "type": "h3",
@@ -64,7 +64,7 @@
       "blocs": [
         {
           "type": "p",
-          "texte": "Es alentador ver a un mapache sacudirse y caminar con paso firme hacia un refugio. Déjelo ir. Si le cuesta respirar, se cae al caminar, permanece tendido sin reaccionar o está herido, contacte de inmediato con un centro de rehabilitación de fauna. Indique cuánto tiempo lo vio en el agua y si llegó a sumergirse."
+          "texte": "Es alentador ver a un animal sacudirse y caminar con paso firme hacia un refugio. Déjelo ir. Si le cuesta respirar, se cae al caminar, permanece tendido sin reaccionar o está herido, contacte de inmediato con un centro de rehabilitación de fauna. Indique cuánto tiempo lo vio en el agua y si llegó a sumergirse."
         }
       ]
     },

@@ -96,12 +96,14 @@
         {
           "type": "lien",
           "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
-          "texte": "Reporting injured, sick or dead wildlife"
+          "texte": "Reporting injured, sick or dead wildlife",
+          "detail": "· Government of Québec · in French"
         },
         {
           "type": "lien",
           "href": "https://spca.bc.ca/article/pool-and-water-safety-for-wildlife/",
-          "texte": "Pool safety for wildlife · BC SPCA"
+          "texte": "Pool safety for wildlife",
+          "detail": "· BC SPCA"
         }
       ]
     }

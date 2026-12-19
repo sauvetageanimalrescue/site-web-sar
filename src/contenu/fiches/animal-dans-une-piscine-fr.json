@@ -96,12 +96,14 @@
         {
           "type": "lien",
           "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
-          "texte": "Signaler un animal sauvage blessé, malade ou mort"
+          "texte": "Signaler un animal sauvage blessé, malade ou mort",
+          "detail": "· Gouvernement du Québec · en français"
         },
         {
           "type": "lien",
           "href": "https://spca.bc.ca/article/pool-and-water-safety-for-wildlife/",
-          "texte": "Sécurité de la faune autour des piscines · BC SPCA (en anglais)"
+          "texte": "Sécurité de la faune autour des piscines",
+          "detail": "· BC SPCA · en anglais"
         }
       ]
     }

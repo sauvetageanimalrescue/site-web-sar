@@ -84,13 +84,15 @@
         },
         {
           "type": "lien",
-          "texte": "Ciclo de vida del mapache · Gobierno de Quebec (francés)",
-          "href": "https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/raton-laveur-cycle-vie.pdf"
+          "texte": "Ciclo de vida del mapache",
+          "href": "https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/raton-laveur-cycle-vie.pdf",
+          "detail": "· Gobierno de Quebec · en francés"
         },
         {
           "type": "lien",
-          "texte": "El letargo en la mofeta rayada · Hwang y colaboradores (inglés)",
-          "href": "https://pubmed.ncbi.nlm.nih.gov/17160886/"
+          "texte": "El letargo en la mofeta rayada",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/17160886/",
+          "detail": "· Hwang y colaboradores · en inglés"
         },
         {
           "type": "h3",
@@ -112,13 +114,15 @@
         },
         {
           "type": "lien",
-          "texte": "Notificar un animal silvestre herido, enfermo o muerto · Quebec (francés)",
-          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+          "texte": "Notificar un animal silvestre herido, enfermo o muerto",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
+          "detail": "· Gobierno de Quebec · en francés"
         },
         {
           "type": "lien",
-          "texte": "Mapache en un balcón o tejado · Toronto Wildlife Centre (inglés)",
-          "href": "https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/conflicts-with-wildlife/common-raccoon-problems/raccoons-sleeping-on-your-balcony-or-roof/"
+          "texte": "Mapache en un balcón o tejado",
+          "href": "https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/conflicts-with-wildlife/common-raccoon-problems/raccoons-sleeping-on-your-balcony-or-roof/",
+          "detail": "· Toronto Wildlife Centre · en inglés"
         }
       ]
     }

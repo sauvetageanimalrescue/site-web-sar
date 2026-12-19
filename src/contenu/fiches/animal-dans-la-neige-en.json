@@ -84,13 +84,15 @@
         },
         {
           "type": "lien",
-          "texte": "Raccoon life cycle · Gouvernement du Québec (French)",
-          "href": "https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/raton-laveur-cycle-vie.pdf"
+          "texte": "Raccoon life cycle",
+          "href": "https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/raton-laveur-cycle-vie.pdf",
+          "detail": "· Gouvernement du Québec · in French"
         },
         {
           "type": "lien",
-          "texte": "Torpor in striped skunks · Hwang et al.",
-          "href": "https://pubmed.ncbi.nlm.nih.gov/17160886/"
+          "texte": "Torpor in striped skunks",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/17160886/",
+          "detail": "· Hwang et al."
         },
         {
           "type": "h3",
@@ -112,13 +114,15 @@
         },
         {
           "type": "lien",
-          "texte": "Report sick, injured or dead wildlife · Québec (French)",
-          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+          "texte": "Report sick, injured or dead wildlife",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
+          "detail": "· Government of Québec · in French"
         },
         {
           "type": "lien",
-          "texte": "Raccoon on a balcony or roof · Toronto Wildlife Centre",
-          "href": "https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/conflicts-with-wildlife/common-raccoon-problems/raccoons-sleeping-on-your-balcony-or-roof/"
+          "texte": "Raccoon on a balcony or roof",
+          "href": "https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/conflicts-with-wildlife/common-raccoon-problems/raccoons-sleeping-on-your-balcony-or-roof/",
+          "detail": "· Toronto Wildlife Centre"
         }
       ]
     }

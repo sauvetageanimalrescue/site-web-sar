@@ -43,6 +43,7 @@ Toute nouvelle page se compose de ces blocs. Ne pas en inventer d'autres sans ra
 ## Le texte
 
 - Les paragraphes de contenu portent la classe **`paragraphe`** et sont alignés à gauche, sans justification ni césure. Le texte courant et les liens de référence font 16 px sur mobile et 14 px à partir de 1 024 px. Les héros gardent leur propre typographie.
+- Dans « Pour aller plus loin », réserver le champ `texte` au titre cliquable. Placer le point médian et la source dans `detail`, hors du lien, y compris dans les PDF. Les fiches connexes conservent leur titre entièrement cliquable.
 - Dans les fiches générales, décrire la situation avec « un animal » dans les titres, le récit et les conseils. Préciser l’espèce quand elle change le conseil, dans un récit d’intervention documenté ou dans le texte alternatif de la photo.
 - Tous les titres du composant `Section` font 30 px sur mobile et ordinateur, y compris « Pour aller plus loin » et « Sources ». Dans les fiches, les sous-titres comme « Études et rapports » font 18 px sur mobile et 16 px sur ordinateur.
 - **Ponctuation** : jamais d'espace entre la dernière lettre d'un mot et la ponctuation qui suit, y compris les deux points, le point-virgule, le point d'interrogation et le point d'exclamation. Seuls les guillemets français gardent leurs espaces intérieures.

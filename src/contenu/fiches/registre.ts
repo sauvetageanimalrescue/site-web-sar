@@ -21,7 +21,7 @@ export const FICHES: Fiche[] = [
     slug: "bernaches-canards-oies",
     categorie: "oiseaux",
     urgence: "moderee",
-    image: "/images/fiche-bernaches-canards-oies.webp",
+    image: "/images/fiche-bernache-aile-tombante.webp",
     especes: [],
   },
   {

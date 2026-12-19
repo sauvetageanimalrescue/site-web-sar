@@ -85,15 +85,6 @@
       "blocs": [
         {
           "type": "h3",
-          "texte": "Fiches informatives connexes"
-        },
-        {
-          "type": "lien",
-          "href": "/informations/oiseau-blesse",
-          "texte": "Oiseau blessé"
-        },
-        {
-          "type": "h3",
           "texte": "Liens externes"
         },
         {

@@ -31,6 +31,10 @@ export const FICHES: Fiche[] = [
     image: "/images/fiche-animal-autoroute.webp",
     especes: [],
   },
+];
+
+// Hors ligne en attendant la refonte. Seul FICHES alimente les pages publiques et le plan du site.
+export const FICHES_A_REFAIRE: Fiche[] = [
   {
     slug: "chat-dans-un-arbre",
     categorie: "domestique",

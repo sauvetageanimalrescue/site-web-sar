@@ -85,15 +85,6 @@
       "blocs": [
         {
           "type": "h3",
-          "texte": "Related fact sheets"
-        },
-        {
-          "type": "lien",
-          "href": "/informations/oiseau-blesse",
-          "texte": "Injured bird"
-        },
-        {
-          "type": "h3",
           "texte": "External links"
         },
         {

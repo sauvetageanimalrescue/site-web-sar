@@ -34,7 +34,7 @@ export default async function PageFiches({
       />
 
       <Section>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {FICHES.map((fiche) => {
             const texte = texteFiche(fiche.slug, langue);
             if (!texte) return null;
@@ -49,7 +49,7 @@ export default async function PageFiches({
                     src={fiche.image}
                     alt=""
                     fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1279px) 50vw, 300px"
                     className="object-cover transition duration-500 group-hover:scale-105"
                   />
                 </div>

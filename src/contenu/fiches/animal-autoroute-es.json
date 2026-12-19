@@ -85,15 +85,6 @@
       "blocs": [
         {
           "type": "h3",
-          "texte": "Fichas relacionadas"
-        },
-        {
-          "type": "lien",
-          "href": "/informations/oiseau-blesse",
-          "texte": "Ave herida"
-        },
-        {
-          "type": "h3",
           "texte": "Enlaces externos"
         },
         {

@@ -29,8 +29,7 @@ export default async function PageFiches({
         surtitre={t("surtitre")}
         titre={t("titre")}
         intro={t("intro")}
-        image="/images/fiches-informatives-hydro-quebec.png"
-        imageTailleNaturelle={{ largeur: 1200, hauteur: 600 }}
+        image="/images/fiche-animal-autoroute.webp"
       />
 
       <Section>

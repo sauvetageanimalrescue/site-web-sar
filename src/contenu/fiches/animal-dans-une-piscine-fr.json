@@ -1,7 +1,20 @@
 {
   "titre": "Un animal sauvage dans votre piscine",
-  "resume": "Un écureuil nage le long de la paroi et repasse sans cesse au même endroit. Il cherche peut-être simplement une prise. Voici comment lui offrir une sortie et reconnaître le moment où il faut appeler à l’aide.",
+  "resume": "Un animal nage dans votre piscine, mais il ne parvient pas à en sortir. Comment lui donner un coup de main depuis le bord et quand faut-il appeler les secours?",
   "sections": [
+    {
+      "titre": "Un raton à la piscine",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "De la fenêtre, vous voyez un raton laveur longer la paroi de la piscine. Chaque fois qu’il pose les pattes avant sur le rebord, ses pattes arrière glissent et il retombe dans l’eau. Puis il arrive à la hauteur d’une planche qui descend dans le bassin. Cette fois, ses griffes trouvent prise sur le bois. Il s’appuie sur les petites traverses, une patte à la fois, et remonte jusqu’au bord."
+        },
+        {
+          "type": "image",
+          "texte": "Un raton laveur remonte une planche munie de traverses pendant qu’une femme se tient à distance."
+        }
+      ]
+    },
     {
       "titre": "Les premiers gestes",
       "blocs": [
@@ -26,10 +39,6 @@
         {
           "type": "p",
           "texte": "Depuis un endroit stable, si vous pouvez le faire sans vous approcher de l’animal, fixez une planche rugueuse au bord. Laissez une extrémité sous la surface, près de la paroi que l’animal longe. Plus la planche est longue, plus la pente peut être douce. Un raton laveur doit pouvoir y poser les pattes avant et tirer tout son poids sans que la planche bascule ou glisse."
-        },
-        {
-          "type": "image",
-          "texte": "Un raton laveur remonte une planche munie de traverses pendant qu’une femme se tient à distance."
         }
       ]
     },

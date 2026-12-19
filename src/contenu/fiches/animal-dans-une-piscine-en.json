@@ -1,7 +1,20 @@
 {
   "titre": "A wild animal in your pool",
-  "resume": "A squirrel swims along the wall, passing the same spot again and again. It may just need a foothold. Here’s how to provide a way out and when to call for help.",
+  "resume": "An animal is swimming in your pool but can’t climb out. How can you help from the poolside, and when should you call for help?",
   "sections": [
+    {
+      "titre": "A raccoon in the pool",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "From the window, you watch a raccoon swim along the pool wall. Each time it gets its front paws over the edge, its back paws slip and it falls back into the water. Then it reaches a board that slopes into the pool. This time, its claws find a grip on the wood. One paw at a time, it climbs the crosspieces to the pool deck."
+        },
+        {
+          "type": "image",
+          "texte": "A raccoon climbs a board with crosspieces while a woman stays back."
+        }
+      ]
+    },
     {
       "titre": "First steps",
       "blocs": [
@@ -26,10 +39,6 @@
         {
           "type": "p",
           "texte": "From a secure spot, if you can do so without approaching the animal, fasten a rough board to the pool edge. Submerge one end next to the wall the animal follows. A longer board allows for a gentler slope. A raccoon needs to place its front paws on the board and pull its full weight up without tipping or shifting it."
-        },
-        {
-          "type": "image",
-          "texte": "A raccoon climbs a board with crosspieces while a woman stays back."
         }
       ]
     },

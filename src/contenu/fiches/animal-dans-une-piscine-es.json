@@ -1,7 +1,20 @@
 {
   "titre": "Un animal silvestre en la piscina",
-  "resume": "Una ardilla nada junto a la pared y pasa una y otra vez por el mismo sitio. Tal vez solo necesite un punto de apoyo. Así puede facilitarle la salida y saber cuándo pedir ayuda.",
+  "resume": "Un animal nada en su piscina, pero no consigue salir. ¿Cómo puede ayudarlo desde el borde y cuándo debe pedir ayuda?",
   "sections": [
+    {
+      "titre": "Un mapache en la piscina",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Desde la ventana, ve a un mapache nadar junto a la pared de la piscina. Cada vez que apoya las patas delanteras en el borde, le resbalan las traseras y vuelve a caer al agua. Entonces llega a una tabla inclinada que se adentra en el agua. Esta vez, sus garras se aferran a la madera. Apoyándose en los travesaños, pata a pata, consigue salir de la piscina."
+        },
+        {
+          "type": "image",
+          "texte": "Un mapache sube por una tabla con travesaños mientras una mujer se mantiene a distancia."
+        }
+      ]
+    },
     {
       "titre": "Primeros pasos",
       "blocs": [
@@ -26,10 +39,6 @@
         {
           "type": "p",
           "texte": "Desde un lugar firme, si puede hacerlo sin acercarse al animal, sujete una tabla rugosa al borde. Sumerja un extremo junto a la pared que sigue el animal. Una tabla más larga permite una pendiente más suave. Un mapache necesita apoyar las patas delanteras y subir con todo su peso sin que la tabla se vuelque ni resbale."
-        },
-        {
-          "type": "image",
-          "texte": "Un mapache sube por una tabla con travesaños mientras una mujer se mantiene a distancia."
         }
       ]
     },

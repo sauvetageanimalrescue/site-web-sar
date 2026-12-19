@@ -43,11 +43,19 @@
       ]
     },
     {
-      "titre": "3. Une aile qui traîne",
+      "titre": "3. Une aile qui traîne ou dévie",
       "blocs": [
         {
           "type": "p",
           "texte": "Quand l’oiseau marche de lui-même, regardez le bout de ses ailes. Si une aile ou les deux traînent au sol à chaque pas, signalez-le, même si l’oiseau réussit encore à nager. Vous n’avez pas besoin de le faire décoller pour vérifier."
+        },
+        {
+          "type": "h3",
+          "texte": "Le syndrome des ailes d’ange"
+        },
+        {
+          "type": "p",
+          "texte": "Même au repos, les longues plumes d’une aile ou des deux pointent vers l’extérieur au lieu de suivre le dos. C’est un signe possible du syndrome des ailes d’ange (angel wing). Cette déformation apparaît pendant la croissance et peut empêcher l’oiseau de voler. Une alimentation déséquilibrée, notamment quand le pain remplace les aliments naturels, peut y contribuer. Des facteurs héréditaires peuvent aussi jouer un rôle. Si vous remarquez cette posture, signalez-la même si l’aile ne touche pas le sol."
         }
       ]
     },
@@ -104,6 +112,12 @@
           "texte": "Un cas d’obstruction de l’œsophage chez une bernache du Canada",
           "href": "https://pubmed.ncbi.nlm.nih.gov/9741719/",
           "detail": "· Australian Veterinary Journal"
+        },
+        {
+          "type": "lien",
+          "texte": "Les ailes d’ange chez les oies",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4852259/",
+          "detail": "· Asian-Australasian Journal of Animal Sciences"
         },
         {
           "type": "h3",

@@ -43,11 +43,19 @@
       ]
     },
     {
-      "titre": "3. A dragging wing",
+      "titre": "3. An unusual wing position",
       "blocs": [
         {
           "type": "p",
           "texte": "When the bird walks on its own, watch its wingtips. If one or both drag along the ground with every step, report it, even if the bird can still swim. Never try to make it fly to check."
+        },
+        {
+          "type": "h3",
+          "texte": "Angel wing syndrome"
+        },
+        {
+          "type": "p",
+          "texte": "Even at rest, the long flight feathers on one or both wings stick out to the side instead of lying along the back. This can be a sign of angel wing syndrome. The deformity develops as the bird grows and can prevent it from flying. An unbalanced diet, especially when bread replaces natural foods, may contribute. Inherited traits may also play a role. Report this posture even if the wing doesn’t touch the ground."
         }
       ]
     },
@@ -104,6 +112,12 @@
           "texte": "A case of esophageal obstruction in a Canada goose",
           "href": "https://pubmed.ncbi.nlm.nih.gov/9741719/",
           "detail": "· Australian Veterinary Journal"
+        },
+        {
+          "type": "lien",
+          "texte": "Angel wing in geese",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4852259/",
+          "detail": "· Asian-Australasian Journal of Animal Sciences"
         },
         {
           "type": "h3",

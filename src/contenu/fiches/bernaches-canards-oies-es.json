@@ -43,11 +43,19 @@
       ]
     },
     {
-      "titre": "3. Un ala que se arrastra",
+      "titre": "3. Un ala en posición anormal",
       "blocs": [
         {
           "type": "p",
           "texte": "Cuando el ave camine por su cuenta, fíjese en las puntas de las alas. Si una o ambas rozan el suelo a cada paso, avísenos aunque el ave todavía pueda nadar. No intente hacerla volar para comprobarlo."
+        },
+        {
+          "type": "h3",
+          "texte": "El síndrome del ala de ángel"
+        },
+        {
+          "type": "p",
+          "texte": "Incluso en reposo, las plumas largas de una o ambas alas apuntan hacia afuera en vez de quedar pegadas al dorso. Puede ser una señal del síndrome del ala de ángel. Esta deformación aparece durante el crecimiento y puede impedir que el ave vuele. Una dieta desequilibrada, sobre todo cuando el pan sustituye a los alimentos naturales, puede contribuir a su aparición. También pueden influir factores hereditarios. Avísenos si observa esta postura, aunque el ala no toque el suelo."
         }
       ]
     },
@@ -104,6 +112,12 @@
           "texte": "Un caso de obstrucción del esófago en un ganso canadiense",
           "href": "https://pubmed.ncbi.nlm.nih.gov/9741719/",
           "detail": "· Australian Veterinary Journal"
+        },
+        {
+          "type": "lien",
+          "texte": "El ala de ángel en los gansos",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4852259/",
+          "detail": "· Asian-Australasian Journal of Animal Sciences"
         },
         {
           "type": "h3",

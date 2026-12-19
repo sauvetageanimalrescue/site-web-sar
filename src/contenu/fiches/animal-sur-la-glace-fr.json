@@ -1,0 +1,113 @@
+{
+  "titre": "Un animal sur la glace",
+  "resume": "Deux cerfs se tiennent sur un îlot de glace au milieu de la rivière. Il y a de l’eau libre tout autour. Comment vont-ils regagner la rive? C’est la question que se posaient bien des gens entre Laval et Terrebonne.",
+  "sections": [
+    {
+      "titre": "Deux cerfs sur un îlot",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un samedi matin, deux cerfs de Virginie se sont retrouvés sur un petit îlot de glace de la rivière des Mille Îles. Sur les deux rives, des passants s’inquiétaient de les voir encore là au fil des heures. Le dimanche, les cerfs y étaient toujours. Le lundi matin, ils se sont mis à l’eau et ont rejoint Terrebonne à la nage, sous la surveillance des agents de protection de la faune."
+        },
+        {
+          "type": "image",
+          "texte": "Deux cerfs de Virginie sur un îlot de glace enneigé entouré d’eau libre."
+        }
+      ]
+    },
+    {
+      "titre": "D’excellents nageurs",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Le cerf de Virginie nage très bien. Comme les deux cerfs de Terrebonne, il peut regagner la rive par ses propres moyens, même quand il y a du courant. S’il se lève, marche librement sur l’îlot et se recouche un peu plus loin, laissons-lui le temps de choisir son moment. En tentant de le faire partir, on risque de le pousser à l’eau à un endroit où le courant est trop fort."
+        }
+      ]
+    },
+    {
+      "titre": "À la dérive",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Dans le secteur des îles de Boucherville, il arrive qu’on nous appelle pour des cerfs qui dérivent sur une plaque de glace. Depuis la rive, choisissez un point de repère, comme un arbre sur la berge opposée. Vous verrez si la plaque se déplace. Regardez ensuite si le cerf change de place sur la plaque elle-même. Il peut attendre qu’elle s’immobilise près d’une rive ou d’un îlot pour en descendre. La dérive à elle seule ne justifie généralement pas une capture."
+        }
+      ]
+    },
+    {
+      "titre": "Et si c’est un chien?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Votre chien s’élance sur la glace à la poursuite d’un oiseau. Restez sur la terre ferme. S’il ne parvient pas à revenir, glisse à répétition ou passe à travers la glace, demandez de l’aide immédiatement, même s’il sait nager. Un chien peut nager jusqu’au bord de la glace et manquer de prise pour se hisser. Gardez-le en vue sans vous avancer. En promenade près d’un plan d’eau, gardez-le en laisse.",
+          "accent": "demandez de l’aide immédiatement, même s’il sait nager"
+        }
+      ]
+    },
+    {
+      "titre": "Pris dans la glace?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un cerf essaie de s’éloigner, mais une patte reste retenue au même endroit. Une bernache du Canada ou une oie des neiges bat des ailes et tire sur son corps sans réussir à se dégager. Voilà des situations qui peuvent nécessiter un sauvetage. Appelez sans attendre si vous voyez ces efforts répétés, si l’animal retombe à chaque tentative ou s’il peine à garder la tête hors de l’eau. Même un excellent nageur peut s’épuiser dans l’eau froide."
+        }
+      ]
+    },
+    {
+      "titre": "Pas un mouvement",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un oiseau couché sur la glace peut tout simplement se reposer. L’avez-vous vu relever la tête, replacer une aile ou changer de position? Si vous l’observez depuis plusieurs heures sans avoir vu le moindre mouvement, même un léger sursaut, signalez-le. Précisez si vous l’avez observé en continu ou seulement à quelques reprises. N’essayez jamais de provoquer une réaction pour en avoir le cœur net."
+        }
+      ]
+    },
+    {
+      "titre": "Qui appeler?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Dans le Grand Montréal, appelez Sauvetage Animal Rescue au 514-773-3911. Indiquez le nom du cours d’eau, la rive où vous êtes, l’accès le plus proche et, si la glace dérive, la direction qu’elle prend. Décrivez ce que l’animal arrive à faire et ce qui semble le retenir. Notre équipe évaluera si un déplacement est nécessaire et si elle peut intervenir en sécurité."
+        },
+        {
+          "type": "p",
+          "texte": "Restez sur la terre ferme, loin du bord. Ne tentez jamais de rejoindre l’animal sur la glace ou à la nage. Si une personne tombe à l’eau ou court un danger immédiat, composez le 911."
+        }
+      ]
+    },
+    {
+      "titre": "Pour aller plus loin",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Fiches informatives connexes"
+        },
+        {
+          "type": "lien",
+          "texte": "Des bernaches en hiver",
+          "href": "/informations/bernaches-en-hiver"
+        },
+        {
+          "type": "lien",
+          "texte": "Bernaches, canards et oies des neiges. Quand intervenir?",
+          "href": "/informations/bernaches-canards-oies"
+        },
+        {
+          "type": "h3",
+          "texte": "Liens externes"
+        },
+        {
+          "type": "lien",
+          "texte": "Les chevreuils de Terrebonne rentrent au bercail",
+          "href": "https://www.tvanouvelles.ca/2021/03/01/les-chevreuils-de-terrebonne-rentrent-au-bercail",
+          "detail": "· Agence QMI, TVA Nouvelles"
+        },
+        {
+          "type": "lien",
+          "texte": "Un samedi chaud pour Sauvetage Animal Rescue",
+          "href": "https://lecontrecourant.ca/2021/02/01/samedi-chaud-sauvetage-animal-rescue/",
+          "detail": "· Le Contrecourant.com"
+        }
+      ]
+    }
+  ]
+}

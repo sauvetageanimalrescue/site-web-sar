@@ -1,0 +1,113 @@
+{
+  "titre": "Un animal sobre el hielo",
+  "resume": "Dos ciervos están de pie en un pequeño islote de hielo en medio del río. Los rodea el agua. ¿Cómo volverán a la orilla? Eso mismo se preguntaban muchas personas entre Laval y Terrebonne.",
+  "sections": [
+    {
+      "titre": "Dos ciervos en el río",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un sábado por la mañana, dos ciervos de cola blanca llegaron a un pequeño islote de hielo en el río des Mille Îles. Pasaban las horas y los vecinos de ambas orillas se inquietaban al verlos allí. El domingo seguían en el mismo lugar. El lunes por la mañana entraron al agua y nadaron hasta la orilla de Terrebonne bajo la mirada de los agentes de protección de la fauna."
+        },
+        {
+          "type": "image",
+          "texte": "Dos ciervos de cola blanca sobre un islote de hielo cubierto de nieve, rodeado de agua."
+        }
+      ]
+    },
+    {
+      "titre": "Excelentes nadadores",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Los ciervos de cola blanca nadan muy bien. Como los dos de Terrebonne, pueden llegar a la orilla por sus propios medios incluso cuando hay corriente. Si un ciervo se levanta, camina libremente por el islote y vuelve a echarse un poco más allá, démosle tiempo para elegir el momento de partir. Si lo asustamos, podría entrar al agua donde la corriente es demasiado fuerte."
+        }
+      ]
+    },
+    {
+      "titre": "A la deriva",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "En la zona de las islas de Boucherville, a veces nos llaman por ciervos que van a la deriva sobre una placa de hielo. Desde la orilla, elija un punto de referencia fijo, como un árbol de la otra ribera. Así podrá ver si la placa se mueve. Observe también si el ciervo cambia de lugar sobre la placa. Puede esperar a que el hielo se detenga cerca de la orilla o de una isla para bajarse. La deriva por sí sola rara vez justifica una captura."
+        }
+      ]
+    },
+    {
+      "titre": "¿Y si es un perro?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Su perro sale corriendo sobre el hielo detrás de un ave. Quédese en tierra firme. Si el perro no logra volver, resbala una y otra vez o cae al agua al romperse el hielo, pida ayuda de inmediato, aunque sepa nadar. Puede llegar nadando hasta el borde del hielo y no encontrar dónde apoyarse para salir. Manténgalo a la vista sin acercarse. Cuando pasee cerca del agua, llévelo con correa.",
+          "accent": "pida ayuda de inmediato, aunque sepa nadar"
+        }
+      ]
+    },
+    {
+      "titre": "¿Atrapado en el hielo?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un ciervo intenta alejarse, pero una pata sigue atrapada en el mismo sitio. Un ganso canadiense o un ganso de las nieves aletea y forcejea sin lograr liberarse. Estos animales podrían necesitar un rescate. Llame de inmediato si observa esfuerzos repetidos por soltarse, si el animal se cae cada vez que intenta levantarse o si le cuesta mantener la cabeza fuera del agua. Hasta un excelente nadador puede agotarse en agua fría."
+        }
+      ]
+    },
+    {
+      "titre": "Ni un movimiento",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un ave echada sobre el hielo puede estar descansando. ¿La ha visto levantar la cabeza, acomodar un ala o cambiar de posición? Si lleva varias horas observándola sin ver el menor movimiento, ni siquiera una sacudida, avísenos. Indique si la observó todo el tiempo o solo en algunos momentos. Nunca intente provocar una reacción para salir de dudas."
+        }
+      ]
+    },
+    {
+      "titre": "¿A quién llamar?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "En el Gran Montreal, llame a Sauvetage Animal Rescue al 514-773-3911. Indique el nombre del río o lago, en qué orilla se encuentra, el acceso más cercano y, si el hielo va a la deriva, en qué dirección se mueve. Describa qué logra hacer el animal y qué parece retenerlo. Nuestro equipo evaluará si es necesario acudir al lugar y si puede intervenir de forma segura."
+        },
+        {
+          "type": "p",
+          "texte": "Permanezca en tierra firme, lejos del borde. Nunca intente llegar hasta el animal caminando sobre el hielo ni a nado. Si una persona cae al agua o corre peligro inmediato, llame al 911."
+        }
+      ]
+    },
+    {
+      "titre": "Para saber más",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Fichas informativas relacionadas"
+        },
+        {
+          "type": "lien",
+          "texte": "Los gansos canadienses en invierno",
+          "href": "/informations/bernaches-en-hiver"
+        },
+        {
+          "type": "lien",
+          "texte": "Gansos canadienses, patos y gansos de las nieves. ¿Cuándo llamar?",
+          "href": "/informations/bernaches-canards-oies"
+        },
+        {
+          "type": "h3",
+          "texte": "Enlaces externos"
+        },
+        {
+          "type": "lien",
+          "texte": "Los ciervos de Terrebonne vuelven a casa",
+          "href": "https://www.tvanouvelles.ca/2021/03/01/les-chevreuils-de-terrebonne-rentrent-au-bercail",
+          "detail": "· Agence QMI, TVA Nouvelles · en francés"
+        },
+        {
+          "type": "lien",
+          "texte": "Un sábado de mucha actividad para Sauvetage Animal Rescue",
+          "href": "https://lecontrecourant.ca/2021/02/01/samedi-chaud-sauvetage-animal-rescue/",
+          "detail": "· Le Contrecourant.com · en francés"
+        }
+      ]
+    }
+  ]
+}

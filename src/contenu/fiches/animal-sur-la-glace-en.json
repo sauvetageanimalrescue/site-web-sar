@@ -1,0 +1,113 @@
+{
+  "titre": "An animal on the ice",
+  "resume": "Two deer stand on a small island of ice in the middle of a river. Open water surrounds them. How will they get back to shore? Many people along the river between Laval and Terrebonne wondered just that.",
+  "sections": [
+    {
+      "titre": "Two deer on the river",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "One Saturday morning, two white-tailed deer found themselves on a small patch of ice in the Rivière des Mille Îles. As the hours passed, people on both banks grew concerned. On Sunday, the deer were still there. On Monday morning, they entered the water and swam back to Terrebonne as wildlife protection officers watched from shore."
+        },
+        {
+          "type": "image",
+          "texte": "Two white-tailed deer stand on a small island of snow-covered ice surrounded by open water."
+        }
+      ]
+    },
+    {
+      "titre": "Strong swimmers",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "White-tailed deer swim very well. Like the two deer in Terrebonne, they can sometimes make it back to shore even in a current. If a deer gets up, walks freely across the ice and lies down again a little farther away, give it time to choose when to leave. Trying to scare it off could drive it into the water where the current is too strong."
+        }
+      ]
+    },
+    {
+      "titre": "Drifting downstream",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Around the Boucherville islands, we sometimes get calls about deer drifting on ice floes. From shore, pick a fixed landmark, such as a tree on the opposite bank. You’ll be able to tell whether the ice is moving. Then watch whether the deer changes position on the floe itself. It may wait until the ice comes to a stop near a bank or island before stepping off. Drifting alone rarely calls for capture."
+        }
+      ]
+    },
+    {
+      "titre": "What if it’s a dog?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Your dog runs out onto the ice after a bird. Stay on solid ground. If your dog can’t get back, keeps slipping or falls through the ice, call for help immediately, even if your dog can swim. A dog may swim to the edge of the ice but struggle to get a grip and climb out. Keep your dog in sight without stepping onto the ice. Use a leash when walking near water.",
+          "accent": "call for help immediately, even if your dog can swim"
+        }
+      ]
+    },
+    {
+      "titre": "Trapped in ice?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "A deer tries to walk away, but one leg stays pinned in place. A Canada goose or snow goose beats its wings and pulls without breaking free. These animals may need rescue. Call right away if you see repeated attempts to get free, if the animal falls each time it tries to stand or if it struggles to keep its head above water. Even a strong swimmer can tire in cold water."
+        }
+      ]
+    },
+    {
+      "titre": "No movement",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "A bird lying on the ice may simply be resting. Have you seen it lift its head, adjust a wing or shift position? If you’ve watched for several hours without seeing the slightest movement, even a twitch, report it. Mention whether you watched continuously or checked only a few times. Never try to provoke a reaction."
+        }
+      ]
+    },
+    {
+      "titre": "Who to call",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "In Greater Montreal, call Sauvetage Animal Rescue at 514-773-3911. Give the name of the body of water, which bank you’re on, the nearest access point and, if the ice is drifting, the direction it’s moving. Describe what the animal can do and what seems to be holding it back. Our team will assess whether a response is needed and whether we can intervene safely."
+        },
+        {
+          "type": "p",
+          "texte": "Stay on solid ground, well back from the edge. Never walk onto the ice or swim out to reach the animal. If someone falls into the water or is in immediate danger, call 911."
+        }
+      ]
+    },
+    {
+      "titre": "Further reading",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Related fact sheets"
+        },
+        {
+          "type": "lien",
+          "texte": "Canada geese in winter",
+          "href": "/informations/bernaches-en-hiver"
+        },
+        {
+          "type": "lien",
+          "texte": "Canada geese, ducks and snow geese. When should you call?",
+          "href": "/informations/bernaches-canards-oies"
+        },
+        {
+          "type": "h3",
+          "texte": "External links"
+        },
+        {
+          "type": "lien",
+          "texte": "The Terrebonne deer return home",
+          "href": "https://www.tvanouvelles.ca/2021/03/01/les-chevreuils-de-terrebonne-rentrent-au-bercail",
+          "detail": "· Agence QMI, TVA Nouvelles · in French"
+        },
+        {
+          "type": "lien",
+          "texte": "A busy Saturday for Sauvetage Animal Rescue",
+          "href": "https://lecontrecourant.ca/2021/02/01/samedi-chaud-sauvetage-animal-rescue/",
+          "detail": "· Le Contrecourant.com · in French"
+        }
+      ]
+    }
+  ]
+}

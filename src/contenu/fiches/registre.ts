@@ -18,6 +18,13 @@ export const FICHES: Fiche[] = [
     especes: [],
   },
   {
+    slug: "bernaches-canards-oies",
+    categorie: "oiseaux",
+    urgence: "moderee",
+    image: "/images/fiche-bernaches-canards-oies.webp",
+    especes: [],
+  },
+  {
     slug: "pelage-et-froid",
     categorie: "general",
     urgence: "faible",

@@ -1,0 +1,136 @@
+{
+  "titre": "Canada geese, ducks and snow geese. When should you call?",
+  "resume": "Why does Sauvetage Animal Rescue send a team to capture one bird but sometimes recommend leaving another nearby alone? For Canada geese, ducks and snow geese, five situations prompt us to consider a capture.",
+  "sections": [
+    {
+      "titre": "In the same spot",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Every morning as you follow the bike path, you see a Canada goose on the same strip of grass. It turns its head, takes a few steps, then returns to its post. In spring, it may be standing guard. While the female incubates the eggs, the male may keep watch up to 100 metres from the nest. You could see him there for days without ever spotting the nest."
+        },
+        {
+          "type": "image",
+          "texte": "A Canada goose walks along the riverbank with the tips of one wing dragging on the ground."
+        }
+      ]
+    },
+    {
+      "titre": "1. No movement at all",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Call us if you’ve observed no movement or change in position for more than 24 hours. Tell us when you were able to watch the bird. Finding it in the same spot the next day doesn’t mean it stayed still between visits. If the bird looks sick, injured or trapped, call right away.",
+          "accent": "If the bird looks sick, injured or trapped, call right away."
+        }
+      ]
+    },
+    {
+      "titre": "2. A tilted head",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "“It looks like its neck is broken.” A bird that keeps its head tilted or its neck twisted even when awake and trying to move can give that impression. A resting bird may turn its head to tuck its bill into its feathers. What concerns us is seeing a bird try to straighten its head and fail."
+        },
+        {
+          "type": "h3",
+          "texte": "Could bread be the cause?"
+        },
+        {
+          "type": "p",
+          "texte": "In these birds, the esophagus, the tube that carries food to the stomach, can stretch to store food. They lack the distinct pouch called a crop that pigeons have. A blockage is possible, but a tilted head alone doesn’t tell us that bread is stuck there. Some diseases, including avian influenza, can affect control of the neck muscles. Keep your distance and avoid feeding the bird."
+        }
+      ]
+    },
+    {
+      "titre": "3. A dragging wing",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "When the bird walks on its own, watch its wingtips. If one or both drag along the ground with every step, report it, even if the bird can still swim. Never try to make it fly to check."
+        }
+      ]
+    },
+    {
+      "titre": "4. A serious leg injury",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "A slight limp or an old injury that still allows the bird to walk, feed and keep up with the flock rarely warrants capture. Call if a leg hangs at an unusual angle, you see a serious wound or the bird collapses each time it tries to stand."
+        }
+      ]
+    },
+    {
+      "titre": "5. Fishing line or a hook",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Fishing line can tighten around a leg, pin a wing or tether the bill to the body. A fishhook can interfere with feeding. Report anything attached to the bird that could injure it or restrict its movements, even if it can still get around. Don’t pull on the line or try to remove a hook."
+        }
+      ]
+    },
+    {
+      "titre": "Who to call",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "In Greater Montreal, call Sauvetage Animal Rescue at 514-773-3911. Tell us where the bird is, how to reach the shore and how to tell it apart from the others. A short video taken from a distance can help us assess the situation. Stay on solid ground and keep your dog away. Before sending a team, we assess whether capture is necessary and feasible."
+        },
+        {
+          "type": "h3",
+          "texte": "Le Nichoir"
+        },
+        {
+          "type": "p",
+          "texte": "For advice on whether a wild bird needs care, we recommend Le Nichoir in Hudson at 450-458-2809. Call before making any trip to check whether the centre can admit the bird. Report sick or dead wild birds to the Quebec government at 1-877-346-6763. Avoid touching the bird."
+        }
+      ]
+    },
+    {
+      "titre": "Further reading",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Studies and reports"
+        },
+        {
+          "type": "lien",
+          "texte": "How waterfowl digest food",
+          "href": "https://www.ducks.org/conservation/waterfowl-research-science/understanding-waterfowl-duck-digestion",
+          "detail": "· Ducks Unlimited"
+        },
+        {
+          "type": "lien",
+          "texte": "A case of esophageal obstruction in a Canada goose",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/9741719/",
+          "detail": "· Australian Veterinary Journal"
+        },
+        {
+          "type": "h3",
+          "texte": "Related fact sheets"
+        },
+        {
+          "type": "lien",
+          "texte": "Canada geese in winter",
+          "href": "/informations/bernaches-en-hiver"
+        },
+        {
+          "type": "h3",
+          "texte": "External links"
+        },
+        {
+          "type": "lien",
+          "texte": "Wild bird assistance",
+          "href": "https://lenichoir.org/",
+          "detail": "· Le Nichoir"
+        },
+        {
+          "type": "lien",
+          "texte": "Report a sick or dead wild bird",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/liste-maladies-animales/grippe-aviaire/surveillance-controle-grippe-aviaire",
+          "detail": "· Government of Quebec · in French"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "titre": "Bernaches, canards et oies des neiges. Quand intervenir?",
+  "resume": "Pourquoi une équipe de Sauvetage Animal Rescue se déplace-t-elle pour capturer un oiseau alors qu’elle recommande parfois de laisser son voisin tranquille? Chez les bernaches, les canards et les oies des neiges, cinq situations nous amènent à envisager une capture.",
+  "sections": [
+    {
+      "titre": "Au même endroit",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Chaque matin, en longeant la piste cyclable, vous voyez une bernache debout sur la même bande de gazon. Elle tourne la tête, fait quelques pas, puis revient à son poste. Au printemps, il se peut qu’elle monte la garde. Chez la bernache du Canada, pendant que la femelle couve, le mâle peut surveiller les alentours à une centaine de mètres du nid. Vous pourriez donc le voir plusieurs jours de suite sans jamais apercevoir le nid."
+        },
+        {
+          "type": "image",
+          "texte": "Une bernache du Canada marche sur la rive, le bout d’une aile traînant sur le gravier."
+        }
+      ]
+    },
+    {
+      "titre": "1. Une immobilité complète",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si, depuis plus de 24 heures, vous n’avez observé aucun mouvement ni aucun déplacement, appelez-nous. Dites-nous à quels moments vous avez pu observer l’oiseau. Le retrouver au même endroit le lendemain ne veut pas forcément dire qu’il n’a pas bougé entre vos visites. Si l’oiseau semble malade, blessé ou pris au piège, appelez sans attendre.",
+          "accent": "Si l’oiseau semble malade, blessé ou pris au piège, appelez sans attendre."
+        }
+      ]
+    },
+    {
+      "titre": "2. La tête de côté",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "« On dirait qu’il a le cou cassé. » C’est parfois l’impression que donne un oiseau qui garde la tête inclinée ou le cou tordu, même lorsqu’il est éveillé et essaie de se déplacer. Au repos, un oiseau peut tourner la tête pour glisser le bec dans ses plumes. Ce qui nous inquiète, c’est de le voir essayer de redresser la tête sans y arriver."
+        },
+        {
+          "type": "h3",
+          "texte": "Est-ce le pain?"
+        },
+        {
+          "type": "p",
+          "texte": "Chez ces oiseaux, l’œsophage, le tube qui conduit la nourriture vers l’estomac, peut se dilater pour garder des aliments en réserve. Ils n’ont pas de poche distincte comme le jabot du pigeon. Un blocage est possible, mais une tête penchée ne permet pas de conclure qu’un amas de pain en est la cause. Certaines maladies, dont la grippe aviaire, peuvent aussi perturber le contrôle des mouvements du cou. Gardez vos distances et évitez de nourrir l’oiseau."
+        }
+      ]
+    },
+    {
+      "titre": "3. Une aile qui traîne",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Quand l’oiseau marche de lui-même, regardez le bout de ses ailes. Si une aile ou les deux traînent au sol à chaque pas, signalez-le, même si l’oiseau réussit encore à nager. Vous n’avez pas besoin de le faire décoller pour vérifier."
+        }
+      ]
+    },
+    {
+      "titre": "4. Une patte gravement blessée",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Une légère boiterie ou une ancienne blessure qui laisse l’oiseau marcher, se nourrir et suivre le groupe ne justifie généralement pas une capture. Appelez si une patte pend à un angle anormal, si vous voyez une plaie importante ou si l’oiseau s’effondre chaque fois qu’il tente de se lever."
+        }
+      ]
+    },
+    {
+      "titre": "5. Un fil ou un hameçon",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Un fil de pêche peut se resserrer autour d’une patte, retenir une aile ou relier le bec au corps. Un hameçon peut gêner l’alimentation. Signalez tout objet accroché à l’oiseau qui risque de le blesser ou de nuire à ses mouvements, même s’il arrive encore à se déplacer. Ne tirez pas sur le fil et ne tentez pas de retirer l’hameçon."
+        }
+      ]
+    },
+    {
+      "titre": "Qui appeler?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Dans le Grand Montréal, appelez Sauvetage Animal Rescue au 514-773-3911. Précisez l’emplacement, le point d’accès à la rive et comment reconnaître l’oiseau parmi les autres. Une courte vidéo prise de loin peut nous aider à évaluer la situation. Restez sur la terre ferme et gardez votre chien à distance. Nous évaluons la nécessité et la faisabilité d’une capture avant de déplacer une équipe."
+        },
+        {
+          "type": "h3",
+          "texte": "Le Nichoir"
+        },
+        {
+          "type": "p",
+          "texte": "Pour savoir si un oiseau sauvage a besoin de soins, notre ressource de référence est Le Nichoir, à Hudson, au 450-458-2809. Appelez avant tout déplacement pour vérifier les possibilités d’accueil. Si l’oiseau semble malade ou si vous trouvez un oiseau mort, signalez-le au gouvernement du Québec au 1-877-346-6763. Ne touchez pas à l’oiseau."
+        }
+      ]
+    },
+    {
+      "titre": "Pour aller plus loin",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Études et rapports"
+        },
+        {
+          "type": "lien",
+          "texte": "La digestion chez les oiseaux aquatiques",
+          "href": "https://www.ducks.org/conservation/waterfowl-research-science/understanding-waterfowl-duck-digestion",
+          "detail": "· Ducks Unlimited"
+        },
+        {
+          "type": "lien",
+          "texte": "Un cas d’obstruction de l’œsophage chez une bernache du Canada",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/9741719/",
+          "detail": "· Australian Veterinary Journal"
+        },
+        {
+          "type": "h3",
+          "texte": "Fiches informatives connexes"
+        },
+        {
+          "type": "lien",
+          "texte": "Des bernaches en hiver",
+          "href": "/informations/bernaches-en-hiver"
+        },
+        {
+          "type": "h3",
+          "texte": "Liens externes"
+        },
+        {
+          "type": "lien",
+          "texte": "Aide aux oiseaux sauvages",
+          "href": "https://lenichoir.org/fr/oiseaux-secours/",
+          "detail": "· Le Nichoir"
+        },
+        {
+          "type": "lien",
+          "texte": "Signaler un oiseau sauvage malade ou mort",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/liste-maladies-animales/grippe-aviaire/surveillance-controle-grippe-aviaire",
+          "detail": "· Gouvernement du Québec"
+        }
+      ]
+    }
+  ]
+}

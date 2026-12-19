@@ -1,0 +1,136 @@
+{
+  "titre": "Gansos canadienses, patos y gansos de las nieves. ¿Cuándo llamar?",
+  "resume": "¿Por qué Sauvetage Animal Rescue envía un equipo para capturar a un ave y a veces recomienda dejar tranquila a otra que está a su lado? En el caso de los gansos canadienses, los patos y los gansos de las nieves, hay cinco situaciones en las que consideramos la captura.",
+  "sections": [
+    {
+      "titre": "En el mismo lugar",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Cada mañana, al pasar por la ciclovía, ve a un ganso canadiense de pie en la misma franja de pasto. Gira la cabeza, da unos pasos y vuelve a su puesto. En primavera, es posible que esté de guardia. Mientras la hembra incuba los huevos, el macho puede vigilar los alrededores hasta a 100 metros del nido. Podría verlo varios días seguidos sin llegar a ver el nido."
+        },
+        {
+          "type": "image",
+          "texte": "Un ganso canadiense camina por la orilla y arrastra por el suelo las puntas de las plumas de un ala."
+        }
+      ]
+    },
+    {
+      "titre": "1. Inmovilidad total",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si lleva más de 24 horas sin observar ningún movimiento ni desplazamiento del ave, llámenos. Cuéntenos en qué momentos pudo observarla. Encontrarla en el mismo sitio al día siguiente no significa que haya permanecido inmóvil entre sus visitas. Si parece enferma, herida o atrapada, llame de inmediato.",
+          "accent": "Si parece enferma, herida o atrapada, llame de inmediato."
+        }
+      ]
+    },
+    {
+      "titre": "2. La cabeza inclinada",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "«Parece que tiene el cuello roto». Esa puede ser la impresión que da un ave que mantiene la cabeza inclinada o el cuello torcido incluso cuando está despierta e intenta desplazarse. Al descansar, puede girar la cabeza para esconder el pico entre las plumas. Lo que nos preocupa es verla intentar enderezar la cabeza sin conseguirlo."
+        },
+        {
+          "type": "h3",
+          "texte": "¿Puede ser por el pan?"
+        },
+        {
+          "type": "p",
+          "texte": "En estas aves, el esófago, el tubo que lleva la comida al estómago, puede dilatarse para almacenar alimento. No tienen una bolsa diferenciada como el buche de la paloma. Puede haber una obstrucción, pero la cabeza inclinada por sí sola no indica que se haya acumulado pan. Algunas enfermedades, como la gripe aviar, también pueden afectar el control de los movimientos del cuello. Mantenga la distancia y evite alimentar al ave."
+        }
+      ]
+    },
+    {
+      "titre": "3. Un ala que se arrastra",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Cuando el ave camine por su cuenta, fíjese en las puntas de las alas. Si una o ambas rozan el suelo a cada paso, avísenos aunque el ave todavía pueda nadar. No intente hacerla volar para comprobarlo."
+        }
+      ]
+    },
+    {
+      "titre": "4. Una lesión grave en una pata",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Una leve cojera o una lesión antigua que aún le permite caminar, alimentarse y seguir al grupo rara vez justifica la captura. Llame si una pata cuelga en un ángulo extraño, si ve una herida grave o si el ave se desploma cada vez que intenta levantarse."
+        }
+      ]
+    },
+    {
+      "titre": "5. Un hilo o un anzuelo",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "El hilo de pesca puede apretarse alrededor de una pata, inmovilizar un ala o sujetar el pico al cuerpo. Un anzuelo puede dificultar la alimentación. Avísenos si el ave lleva enganchado algún objeto que pueda herirla o limitar sus movimientos, aunque todavía pueda desplazarse. No tire del hilo ni intente quitar el anzuelo."
+        }
+      ]
+    },
+    {
+      "titre": "¿A quién llamar?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "En el Gran Montreal, llame a Sauvetage Animal Rescue al 514-773-3911. Indique el lugar, el acceso a la orilla y cómo distinguir al ave de las demás. Un video breve grabado a distancia puede ayudarnos a evaluar la situación. Permanezca en tierra firme y mantenga alejado a su perro. Antes de enviar un equipo, evaluamos si la captura es necesaria y posible."
+        },
+        {
+          "type": "h3",
+          "texte": "Le Nichoir"
+        },
+        {
+          "type": "p",
+          "texte": "Para saber si un ave silvestre necesita atención, recomendamos consultar a Le Nichoir, en Hudson, al 450-458-2809. Antes de desplazarse, llame para confirmar si el centro puede recibirla. Si el ave parece enferma o encuentra un ave muerta, avise al Gobierno de Quebec al 1-877-346-6763. Evite tocarla."
+        }
+      ]
+    },
+    {
+      "titre": "Para saber más",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Estudios e informes"
+        },
+        {
+          "type": "lien",
+          "texte": "La digestión en las aves acuáticas",
+          "href": "https://www.ducks.org/conservation/waterfowl-research-science/understanding-waterfowl-duck-digestion",
+          "detail": "· Ducks Unlimited"
+        },
+        {
+          "type": "lien",
+          "texte": "Un caso de obstrucción del esófago en un ganso canadiense",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/9741719/",
+          "detail": "· Australian Veterinary Journal"
+        },
+        {
+          "type": "h3",
+          "texte": "Fichas informativas relacionadas"
+        },
+        {
+          "type": "lien",
+          "texte": "Los gansos canadienses en invierno",
+          "href": "/informations/bernaches-en-hiver"
+        },
+        {
+          "type": "h3",
+          "texte": "Enlaces externos"
+        },
+        {
+          "type": "lien",
+          "texte": "Ayuda para aves silvestres",
+          "href": "https://lenichoir.org/fr/oiseaux-secours/",
+          "detail": "· Le Nichoir"
+        },
+        {
+          "type": "lien",
+          "texte": "Notificar un ave silvestre enferma o muerta",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/sante-animale/maladies-animales/liste-maladies-animales/grippe-aviaire/surveillance-controle-grippe-aviaire",
+          "detail": "· Gobierno de Quebec · en francés"
+        }
+      ]
+    }
+  ]
+}

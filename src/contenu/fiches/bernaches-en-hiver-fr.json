@@ -1,0 +1,137 @@
+{
+  "titre": "Des bernaches en hiver",
+  "resume": "Le lac commence à geler et quelques bernaches sont encore là. Ont-elles manqué le départ? Pour certaines, le voyage d’automne peut se terminer tout près de chez nous.",
+  "sections": [
+    {
+      "titre": "Sur la rive",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Depuis quelques jours, vous voyez les mêmes trois bernaches au bord de la rivière. Ce matin, deux d’entre elles nagent près de la rive. La troisième marche dans la neige, s’arrête pour brouter un peu de gazon, puis rejoint les deux autres à la nage. Vous ne l’avez pas vue voler une seule fois. Aurait-elle de la difficulté à décoller?"
+        },
+        {
+          "type": "image",
+          "texte": "Une bernache du Canada marche sur la rive enneigée. Deux autres nagent là où la rivière est encore libre de glace."
+        }
+      ]
+    },
+    {
+      "titre": "Regardez ses ailes",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Profitez du moment où elle marche pour regarder, de loin, comment elle tient ses ailes. Si elles restent bien repliées contre son corps, à la même hauteur, qu’elle prend appui sur ses deux pattes et qu’elle se déplace sans difficulté, c’est rassurant. Pour parcourir les quelques mètres qui la séparent de l’eau, une bernache préfère souvent marcher. Laissez-la aller à son rythme, sans vous approcher pour la faire décoller."
+        }
+      ]
+    },
+    {
+      "titre": "Partir ou rester",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Toutes les bernaches du Canada ne font pas le même trajet. Certaines nichent loin au nord et traversent le Québec en migration. D’autres élèvent leurs petits dans le sud du Canada. Quand elles peuvent se reproduire et passer l’hiver dans la même région, on les appelle parfois des bernaches résidentes. Une bernache qui niche ici peut aussi se déplacer plus au sud si ses ressources deviennent difficiles d’accès."
+        }
+      ]
+    },
+    {
+      "titre": "Pourquoi ici?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Même quand le lac voisin est gelé, il arrive que l’eau reste libre de glace dans un secteur de la rivière où le courant est fort. Les bernaches peuvent s’y reposer à l’écart des prédateurs terrestres. Si la neige laisse encore dépasser le gazon sur la rive ou si des grains sont accessibles dans les champs des environs, elles trouvent aussi de quoi manger."
+        }
+      ]
+    },
+    {
+      "titre": "Les pattes au froid",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Comment une bernache peut-elle rester les pattes dans l’eau glacée? Dans ses pattes, les vaisseaux qui amènent le sang chaud vers les pieds passent tout près de ceux qui ramènent le sang froid vers le cœur. En chemin, le sang chaud réchauffe celui qui remonte. La bernache conserve ainsi une bonne partie de sa chaleur. Au repos, elle peut aussi rentrer une patte dans son plumage. Vous la verrez parfois la ressortir tout naturellement pour reprendre sa marche."
+        }
+      ]
+    },
+    {
+      "titre": "À quelques heures de vol",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Une bonne bordée de neige peut changer la donne en recouvrant le gazon et les grains au sol. En migration, une bernache du Canada vole à environ 65 km/h. À cette allure, une bernache qui quitte la région de Montréal peut facilement rejoindre le nord de l’État de New York en quelques heures. Si la neige y est moins abondante, elle pourrait déjà y trouver de la nourriture plus facilement."
+        }
+      ]
+    },
+    {
+      "titre": "Et l’oie des neiges?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "La Grande Oie des neiges qu’on observe notamment au cap Tourmente fait normalement halte le long du Saint-Laurent entre l’Arctique et ses quartiers d’hiver sur la côte est américaine. On ne peut pas lui attribuer les habitudes des bernaches résidentes. La présence d’une oie en hiver mérite qu’on regarde ce qu’elle fait, sans conclure qu’elle est blessée à partir du calendrier."
+        }
+      ]
+    },
+    {
+      "titre": "Une aile qui traîne",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Une aile reste nettement plus basse que l’autre ou traîne dans la neige à chaque pas? La bernache essaie de marcher, mais une patte se dérobe sous elle? Ces signes, tout comme une plaie visible ou des chutes répétées, justifient un appel rapide. Gardez le chien à distance, restez sur la rive et évitez de l’attirer avec de la nourriture."
+        }
+      ]
+    },
+    {
+      "titre": "Qui appeler?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Dans le Grand Montréal, appelez Sauvetage Animal Rescue (SAR) au 514-773-3911 pour une blessure apparente ou un oiseau pris dans un obstacle. Indiquez la rive, le point d’accès et ce qui distingue l’oiseau des autres. L’équipe évalue la situation avant de décider si un sauvetage est possible. Pour un oiseau sauvage malade ou mort, signalez-le au Québec au 1-877-346-6763, sans le toucher."
+        }
+      ]
+    },
+    {
+      "titre": "Pour aller plus loin",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Études et rapports"
+        },
+        {
+          "type": "lien",
+          "texte": "Le froid et les oiseaux",
+          "href": "https://www.fws.gov/story/how-do-birds-keep-warm-winter",
+          "detail": "· U.S. Fish & Wildlife Service"
+        },
+        {
+          "type": "lien",
+          "texte": "Le vol des bernaches",
+          "href": "https://www.iowadnr.gov/news-release/2020-02-24/8-cool-things-you-should-know-about-canada-geese",
+          "detail": "· Iowa Department of Natural Resources"
+        },
+        {
+          "type": "h3",
+          "texte": "Fiches informatives connexes"
+        },
+        {
+          "type": "lien",
+          "texte": "Un animal en boule dans la neige",
+          "href": "/informations/animal-dans-la-neige"
+        },
+        {
+          "type": "h3",
+          "texte": "Liens externes"
+        },
+        {
+          "type": "lien",
+          "texte": "Bernaches et canards",
+          "href": "https://rappel.qc.ca/fiches-informatives/bernaches-et-canards/",
+          "detail": "· RAPPEL"
+        },
+        {
+          "type": "lien",
+          "texte": "Signaler un animal sauvage blessé, malade ou mort",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
+          "detail": "· Gouvernement du Québec · en français"
+        }
+      ]
+    }
+  ]
+}

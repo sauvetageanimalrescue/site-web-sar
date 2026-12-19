@@ -1,0 +1,137 @@
+{
+  "titre": "Canada geese in winter",
+  "resume": "The lake is starting to freeze, but a few Canada geese are still here. Did they miss their chance to fly south? For some, the fall journey ends close to home.",
+  "sections": [
+    {
+      "titre": "On the riverbank",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "For the past few days, you’ve seen the same three geese by the river. This morning, two are swimming near the bank. The third walks across the snow, stops to nibble some grass, then swims over to join the others. You haven’t seen it fly once. Could it be having trouble taking off?"
+        },
+        {
+          "type": "image",
+          "texte": "A Canada goose walks along a snowy riverbank while two others swim in open water."
+        }
+      ]
+    },
+    {
+      "titre": "Watch the wings",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "As the goose walks, look at its wings from a distance. It’s reassuring to see both wings folded snugly against its body at the same height, with the bird bearing weight on both feet and moving easily. Canada geese often prefer walking the few steps to the water. Give the bird space and let it move at its own pace. Never try to make it fly."
+        }
+      ]
+    },
+    {
+      "titre": "Stay or go?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Canada geese follow different routes. Some nest in the far north and pass through Quebec on migration. Others raise their young in southern Canada. Geese that breed and spend the winter in the same area are sometimes called resident geese. Even a goose that nests here may move south if food or open water becomes harder to find."
+        }
+      ]
+    },
+    {
+      "titre": "Why here?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Even when a nearby lake freezes over, a stretch of fast-moving river may stay open. Geese can rest on the water away from land predators. If grass still pokes through the snow along the bank or grain is accessible in nearby fields, they also have a place to feed."
+        }
+      ]
+    },
+    {
+      "titre": "Cold feet",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "How can a goose stand in icy water? In its legs, the vessels carrying warm blood down to the feet run close to those carrying cold blood back to the heart. As the blood travels down, it warms the blood on its way back up. This helps the goose retain much of its body heat. A resting goose may also tuck one foot into its feathers. You may see it put that foot back down as soon as it starts walking."
+        }
+      ]
+    },
+    {
+      "titre": "A few hours away",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "A heavy snowfall can bury the grass and grain. Canada geese fly at about 65 km/h during migration. At that speed, a goose leaving the Montreal area could easily reach northern New York State in a few hours. If there’s less snow there, food may already be easier to reach."
+        }
+      ]
+    },
+    {
+      "titre": "What about snow geese?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "The greater snow geese seen at Cap Tourmente usually stop along the St. Lawrence between the Arctic and their wintering grounds on the U.S. East Coast. Their habits differ from those of resident Canada geese. If you see a snow goose in winter, watch how it moves. The time of year alone won’t tell you whether it’s injured."
+        }
+      ]
+    },
+    {
+      "titre": "A dragging wing",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Does one wing hang much lower than the other or drag in the snow with every step? Does a leg give way when the goose tries to walk? Call promptly if you notice any of these signs, a visible wound or repeated falls. Keep dogs away, stay on shore and avoid luring the bird with food."
+        }
+      ]
+    },
+    {
+      "titre": "Who to call",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "In Greater Montreal, call Sauvetage Animal Rescue (SAR) at 514-773-3911 if a bird appears injured or is caught in something. Describe which bank it’s on, where to access it and how to tell it apart from the others. The team will assess whether a rescue is possible. Report sick or dead wild birds to the Quebec government at 1-877-346-6763. Avoid touching them."
+        }
+      ]
+    },
+    {
+      "titre": "Further reading",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Studies and reports"
+        },
+        {
+          "type": "lien",
+          "texte": "How birds stay warm",
+          "href": "https://www.fws.gov/story/how-do-birds-keep-warm-winter",
+          "detail": "· U.S. Fish & Wildlife Service"
+        },
+        {
+          "type": "lien",
+          "texte": "How fast Canada geese fly",
+          "href": "https://www.iowadnr.gov/news-release/2020-02-24/8-cool-things-you-should-know-about-canada-geese",
+          "detail": "· Iowa Department of Natural Resources"
+        },
+        {
+          "type": "h3",
+          "texte": "Related fact sheets"
+        },
+        {
+          "type": "lien",
+          "texte": "An animal curled up in the snow",
+          "href": "/informations/animal-dans-la-neige"
+        },
+        {
+          "type": "h3",
+          "texte": "External links"
+        },
+        {
+          "type": "lien",
+          "texte": "Canada geese and ducks",
+          "href": "https://rappel.qc.ca/fiches-informatives/bernaches-et-canards/",
+          "detail": "· RAPPEL"
+        },
+        {
+          "type": "lien",
+          "texte": "Report sick, injured or dead wildlife",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
+          "detail": "· Government of Québec · in French"
+        }
+      ]
+    }
+  ]
+}

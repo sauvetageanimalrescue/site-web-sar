@@ -11,6 +11,13 @@ export const FICHES: Fiche[] = [
     especes: [],
   },
   {
+    slug: "bernaches-en-hiver",
+    categorie: "oiseaux",
+    urgence: "faible",
+    image: "/images/fiche-bernaches-en-hiver.webp",
+    especes: [],
+  },
+  {
     slug: "pelage-et-froid",
     categorie: "general",
     urgence: "faible",

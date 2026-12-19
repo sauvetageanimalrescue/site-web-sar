@@ -1,0 +1,137 @@
+{
+  "titre": "Los gansos canadienses en invierno",
+  "resume": "El lago empieza a congelarse y todavía quedan algunos gansos canadienses. ¿Se les hizo tarde para volar al sur? Para algunos, el viaje de otoño termina muy cerca de casa.",
+  "sections": [
+    {
+      "titre": "En la orilla",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Desde hace unos días ve a los mismos tres gansos junto al río. Esta mañana, dos nadan cerca de la orilla. El tercero camina por la nieve, se detiene a comer un poco de pasto y luego nada hasta reunirse con los demás. No lo ha visto volar ni una sola vez. ¿Le costará levantar el vuelo?"
+        },
+        {
+          "type": "image",
+          "texte": "Un ganso canadiense camina por la orilla nevada y otros dos nadan en una zona del río libre de hielo."
+        }
+      ]
+    },
+    {
+      "titre": "Fíjese en las alas",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Mientras el ganso camina, observe sus alas desde lejos. Es buena señal si las mantiene bien plegadas contra el cuerpo, a la misma altura, apoya ambas patas y se desplaza sin dificultad. Para recorrer los pocos metros que lo separan del agua, el ganso suele preferir caminar. Deje que avance a su ritmo y evite acercarse para hacerlo volar."
+        }
+      ]
+    },
+    {
+      "titre": "¿Irse o quedarse?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Los gansos canadienses siguen distintas rutas. Algunos anidan en el extremo norte y cruzan Quebec durante la migración. Otros crían a sus polluelos en el sur de Canadá. A los que se reproducen y pasan el invierno en la misma zona se les suele llamar residentes. Incluso un ganso que anida aquí puede desplazarse hacia el sur si le cuesta encontrar alimento o agua libre de hielo."
+        }
+      ]
+    },
+    {
+      "titre": "¿Por qué aquí?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Aunque el lago vecino esté congelado, en algunos tramos del río la corriente es tan fuerte que el agua sigue libre de hielo. Allí los gansos pueden descansar lejos de los depredadores terrestres. También encuentran alimento si aún asoma pasto entre la nieve de la orilla o quedan granos a su alcance en los campos cercanos."
+        }
+      ]
+    },
+    {
+      "titre": "Las patas y el frío",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "¿Cómo puede un ganso mantener las patas en el agua helada? En las patas, los vasos que llevan la sangre caliente hacia los pies pasan muy cerca de los que devuelven la sangre fría al corazón. Al bajar, la sangre caliente calienta la que sube. Así el ganso conserva buena parte de su calor corporal. Cuando descansa, también puede esconder una pata entre las plumas y volver a apoyarla al caminar."
+        }
+      ]
+    },
+    {
+      "titre": "A pocas horas de vuelo",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Una nevada intensa puede cubrir el pasto y los granos. Durante la migración, un ganso canadiense vuela a unos 65 km/h. A esa velocidad, desde la región de Montreal podría llegar al norte del estado de Nueva York en unas pocas horas. Si allí hay menos nieve, podría encontrar alimento con más facilidad."
+        }
+      ]
+    },
+    {
+      "titre": "¿Y el ganso de las nieves?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Los gansos de las nieves de la subespecie mayor que se observan en Cap Tourmente suelen hacer escala a orillas del río San Lorenzo entre el Ártico y la costa este de Estados Unidos, donde pasan el invierno. Sus hábitos difieren de los del ganso canadiense residente. Si ve uno en invierno, observe cómo se mueve. La época del año por sí sola no indica que esté herido."
+        }
+      ]
+    },
+    {
+      "titre": "Un ala caída",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "¿Un ala cuelga mucho más que la otra o se arrastra por la nieve a cada paso? ¿Al ganso le falla una pata al intentar caminar? Llame cuanto antes si observa estas señales, una herida visible o caídas repetidas. Mantenga a los perros alejados, quédese en la orilla y evite atraer al ave con comida."
+        }
+      ]
+    },
+    {
+      "titre": "¿A quién llamar?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "En el Gran Montreal, llame a Sauvetage Animal Rescue (SAR) al 514-773-3911 si un ave parece herida o se ha quedado atrapada. Indique en qué orilla se encuentra, dónde está el acceso y cómo distinguirla de las demás. El equipo evaluará si es posible realizar un rescate. Si encuentra un ave silvestre enferma o muerta, avise al Gobierno de Quebec al 1-877-346-6763 y evite tocarla."
+        }
+      ]
+    },
+    {
+      "titre": "Para saber más",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Estudios e informes"
+        },
+        {
+          "type": "lien",
+          "texte": "Cómo se protegen las aves del frío",
+          "href": "https://www.fws.gov/story/how-do-birds-keep-warm-winter",
+          "detail": "· U.S. Fish & Wildlife Service"
+        },
+        {
+          "type": "lien",
+          "texte": "La velocidad de vuelo del ganso canadiense",
+          "href": "https://www.iowadnr.gov/news-release/2020-02-24/8-cool-things-you-should-know-about-canada-geese",
+          "detail": "· Iowa Department of Natural Resources"
+        },
+        {
+          "type": "h3",
+          "texte": "Fichas relacionadas"
+        },
+        {
+          "type": "lien",
+          "texte": "Un animal acurrucado en la nieve",
+          "href": "/informations/animal-dans-la-neige"
+        },
+        {
+          "type": "h3",
+          "texte": "Enlaces externos"
+        },
+        {
+          "type": "lien",
+          "texte": "Gansos canadienses y patos",
+          "href": "https://rappel.qc.ca/fiches-informatives/bernaches-et-canards/",
+          "detail": "· RAPPEL"
+        },
+        {
+          "type": "lien",
+          "texte": "Notificar un animal silvestre herido, enfermo o muerto",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort",
+          "detail": "· Gobierno de Quebec · en francés"
+        }
+      ]
+    }
+  ]
+}

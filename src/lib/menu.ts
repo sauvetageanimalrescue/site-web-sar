@@ -111,6 +111,7 @@ export const INFORMATIONS = {
   href: "/informations",
   liens: [
     { cle: "animalNeige", href: "/informations/animal-dans-la-neige" },
+    { cle: "bernachesHiver", href: "/informations/bernaches-en-hiver" },
     { cle: "pelageFroid", href: "/informations/pelage-et-froid" },
     { cle: "animalPiscine", href: "/informations/animal-dans-une-piscine" },
     { cle: "animalAutoroute", href: "/informations/animal-autoroute" },

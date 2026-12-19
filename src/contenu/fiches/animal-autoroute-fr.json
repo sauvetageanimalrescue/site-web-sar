@@ -3,6 +3,19 @@
   "resume": "Un petit raton laveur s’avance sur la chaussée. Vous l’avez déjà dépassé et vous vous demandez comment l’aider. Même sans photo, quelques repères suffisent pour guider les équipes.",
   "sections": [
     {
+      "titre": "Un appel fréquent",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Chez Sauvetage Animal Rescue, on reçoit souvent des appels de gens qui viennent de croiser un animal sur l’autoroute. Ils l’ont perdu de vue et se demandent si on peut envoyer une équipe. Dans la très grande majorité des cas, on ne peut pas intervenir directement. Pour travailler près des voies, il nous faut l’accord et l’assistance du ministère des Transports. Quand on intervient, c’est toujours à la demande du Ministère ou d’un service de police, le plus souvent la Sûreté du Québec. On travaille alors avec eux pour assurer la sécurité de tous."
+        },
+        {
+          "type": "image",
+          "texte": "Un jeune raton laveur traverse la ligne blanche près d’une glissière de sécurité."
+        }
+      ]
+    },
+    {
       "titre": "Qui appeler?",
       "blocs": [
         {
@@ -15,7 +28,7 @@
         },
         {
           "type": "h3",
-          "texte": "Québec 511, option 2"
+          "texte": "Québec 511"
         },
         {
           "type": "p",
@@ -29,10 +42,6 @@
         {
           "type": "p",
           "texte": "À la vue d’un animal, ralentissez progressivement en tenant compte des véhicules derrière vous. Évitez les coups de volant. Même si le petit raton s’immobilise près de la ligne blanche, il peut repartir dans un sens comme dans l’autre. Ne vous arrêtez pas sur l’accotement ou dans une bretelle pour le suivre, le photographier ou le capturer."
-        },
-        {
-          "type": "image",
-          "texte": "Un jeune raton laveur traverse la ligne blanche près d’une glissière de sécurité."
         }
       ]
     },
@@ -68,15 +77,6 @@
         {
           "type": "p",
           "texte": "Si vous avez heurté un animal, immobilisez votre véhicule en sécurité sur les lieux et allumez vos feux de détresse. Appelez le 911 si quelqu’un est blessé ou si le danger persiste. Restez à distance de l’animal. Au Québec, si l’animal pèse plus de 25 kg et que vous ne pouvez joindre son propriétaire ou son représentant sur place ou à proximité, vous devez signaler sans délai l’accident au poste de police le plus proche."
-        }
-      ]
-    },
-    {
-      "titre": "Notre rôle",
-      "blocs": [
-        {
-          "type": "p",
-          "texte": "Pour rejoindre un animal près des voies, notre équipe doit d’abord obtenir l’autorisation ou la collaboration du ministère des Transports ou de la Sûreté du Québec. Les autorités évaluent comment sécuriser les lieux. C’est pourquoi un appel à Sauvetage Animal Rescue ne remplace pas le signalement aux autorités et ne confirme pas le départ d’une équipe."
         }
       ]
     },

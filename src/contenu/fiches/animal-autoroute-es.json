@@ -3,6 +3,19 @@
   "resume": "Un pequeño mapache entra en la carretera. Ya lo ha pasado y se pregunta cómo ayudarlo. Incluso sin una foto, unas pocas referencias pueden orientar a los equipos.",
   "sections": [
     {
+      "titre": "Una llamada frecuente",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "En Sauvetage Animal Rescue recibimos a menudo llamadas de personas que acaban de ver un animal en la autopista. Ya lo han perdido de vista y quieren saber si podemos enviar un equipo. En la gran mayoría de los casos, no podemos intervenir directamente. Para trabajar junto a los carriles, necesitamos tanto la autorización como la ayuda del Ministerio de Transportes de Quebec. Siempre intervenimos a petición del Ministerio o de un cuerpo policial, por lo general la Sûreté du Québec. Trabajamos con ellos para garantizar la seguridad de todos."
+        },
+        {
+          "type": "image",
+          "texte": "Un mapache joven cruza la línea blanca junto a una barrera de seguridad."
+        }
+      ]
+    },
+    {
       "titre": "¿A quién llamar?",
       "blocs": [
         {
@@ -15,7 +28,7 @@
         },
         {
           "type": "h3",
-          "texte": "Québec 511, opción 2"
+          "texte": "Québec 511"
         },
         {
           "type": "p",
@@ -29,10 +42,6 @@
         {
           "type": "p",
           "texte": "Reduzca la velocidad de forma gradual teniendo en cuenta a los vehículos que vienen detrás. Evite los volantazos. Aunque el mapache se detenga en la línea blanca, podría correr en cualquier dirección. No se detenga en el arcén ni en una rampa para seguirlo, fotografiarlo o capturarlo."
-        },
-        {
-          "type": "image",
-          "texte": "Un mapache joven cruza la línea blanca junto a una barrera de seguridad."
         }
       ]
     },
@@ -68,15 +77,6 @@
         {
           "type": "p",
           "texte": "Si atropella a un animal, deténgase de forma segura en el lugar y encienda las luces de emergencia. Llame al 911 si hay heridos o persiste el peligro. Manténgase lejos del animal. En Quebec, si el animal pesa más de 25 kg y no puede localizar a su dueño o representante en el lugar o cerca de allí, debe avisar de inmediato a la comisaría más cercana."
-        }
-      ]
-    },
-    {
-      "titre": "Nuestra función",
-      "blocs": [
-        {
-          "type": "p",
-          "texte": "Para llegar hasta un animal cerca del tránsito, necesitamos autorización o colaboración del Ministerio de Transportes o de la Sûreté du Québec. Las autoridades evalúan cómo proteger la zona. Llamar a Sauvetage Animal Rescue no sustituye el aviso a las autoridades ni confirma el envío de un equipo."
         }
       ]
     },

@@ -3,6 +3,19 @@
   "resume": "A young raccoon steps onto the highway. You’ve already passed it and wonder how to help. Even without a photo, a few landmarks can guide responders.",
   "sections": [
     {
+      "titre": "A call we often get",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "At Sauvetage Animal Rescue, we often hear from people who have just spotted an animal on the highway. They’ve lost sight of it and want to know if we can send a team. In the vast majority of cases, we can’t respond directly. Working near traffic requires both approval and assistance from Québec’s transport ministry. We only respond at the request of the ministry or a police service, most often the Sûreté du Québec. We then work alongside them to keep everyone safe."
+        },
+        {
+          "type": "image",
+          "texte": "A young raccoon crosses the white line near a guardrail."
+        }
+      ]
+    },
+    {
       "titre": "Who should you call?",
       "blocs": [
         {
@@ -15,7 +28,7 @@
         },
         {
           "type": "h3",
-          "texte": "Québec 511, option 2"
+          "texte": "Québec 511"
         },
         {
           "type": "p",
@@ -29,10 +42,6 @@
         {
           "type": "p",
           "texte": "Slow down gradually, keeping traffic behind you in mind. Avoid sudden turns. Even if the raccoon pauses at the white line, it could dart either way. Don’t stop on the shoulder or on a ramp to follow, photograph or catch it."
-        },
-        {
-          "type": "image",
-          "texte": "A young raccoon crosses the white line near a guardrail."
         }
       ]
     },
@@ -68,15 +77,6 @@
         {
           "type": "p",
           "texte": "If you hit an animal, stop safely at the scene and switch on your hazard lights. Call 911 if anyone is hurt or danger persists. Stay away from the animal. In Québec, if the animal weighs more than 25 kg and you cannot reach its owner or their representative at or near the scene, you must immediately report the collision to the nearest police station."
-        }
-      ]
-    },
-    {
-      "titre": "Our role",
-      "blocs": [
-        {
-          "type": "p",
-          "texte": "Before we can reach an animal near traffic, we need permission or assistance from the transport ministry or the Sûreté du Québec. Authorities assess how to secure the area. Calling Sauvetage Animal Rescue does not replace reporting to the authorities or confirm that a team is on its way."
         }
       ]
     },

@@ -4,6 +4,13 @@ import type { Fiche } from "./types";
 // en premier: ce sont celles qui remplissent la ligne de signalement.
 export const FICHES: Fiche[] = [
   {
+    slug: "animal-dans-la-neige",
+    categorie: "faune-urbaine",
+    urgence: "moderee",
+    image: "/images/fiche-animal-dans-la-neige.webp",
+    especes: [],
+  },
+  {
     slug: "pelage-et-froid",
     categorie: "general",
     urgence: "faible",

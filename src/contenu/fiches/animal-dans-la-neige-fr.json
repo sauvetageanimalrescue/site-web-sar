@@ -1,0 +1,126 @@
+{
+  "titre": "Un animal en boule dans la neige",
+  "resume": "Un animal immobile en plein hiver est-il forcément en détresse? Pour savoir quand demander de l’aide, regardez d’abord où il se trouve et comment il bouge de lui-même.",
+  "sections": [
+    {
+      "titre": "Au pied de la haie",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "De la fenêtre, vous apercevez une boule de fourrure au pied de la haie. Quelques flocons se sont déposés sur son dos. Vous regardez de nouveau un peu plus tard. L’animal lève la tête, change de côté et enfouit son museau dans sa queue. Il vient peut-être tout simplement de se trouver un coin tranquille pour faire la sieste. Mais si vous le voyiez plutôt au milieu du stationnement, là où la déneigeuse va passer, que feriez-vous?"
+        },
+        {
+          "type": "image",
+          "texte": "Un raton laveur en boule dans la neige au pied d’une haie de cèdres, le museau blotti dans sa queue annelée."
+        }
+      ]
+    },
+    {
+      "titre": "Pourquoi en boule?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Pensez à ce que vous faites quand le vent se lève. Vous rentrez le menton dans votre foulard et vous ramenez les bras contre vous. En repliant ses pattes et en rapprochant sa tête de son ventre, l’animal expose moins de surface au froid et perd moins de chaleur. Un abri qui coupe le vent, comme le creux d’un arbre, l’aide aussi à conserver sa chaleur."
+        }
+      ]
+    },
+    {
+      "titre": "L’hiver au ralenti",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Le raton laveur passe une bonne partie de l’hiver dans son gîte et vit surtout des réserves de graisse qu’il a accumulées à l’automne. Ce repos, qu’on appelle l’hivernation, laisse place à des périodes d’activité. Après quelques jours de temps doux, vous pourriez retrouver des pistes toutes fraîches dans la neige."
+        },
+        {
+          "type": "h3",
+          "texte": "Une tanière partagée"
+        },
+        {
+          "type": "p",
+          "texte": "Chez la mouffette rayée, la température du corps peut baisser temporairement pour économiser de l’énergie. C’est la torpeur. Au cours d’une étude de 120 jours, les chercheurs ont relevé en moyenne 50 épisodes de torpeur chez les mouffettes logées seules, contre 6 chez celles qui partageaient une tanière. De la fenêtre, impossible de savoir si un animal est en torpeur simplement parce qu’il est en boule."
+        }
+      ]
+    },
+    {
+      "titre": "Quand observer?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si l’animal se repose à l’abri, à l’écart du passage et sans blessure apparente, laissez-lui de l’espace. Observez-le de loin, sans le réveiller, le couvrir ni le nourrir. Gardez les enfants et les animaux domestiques à distance. Dans le cas précis d’un raton laveur qui semble en santé sur un toit ou un balcon, le Toronto Wildlife Centre conseille de demander un avis s’il reste au même endroit plus de 24 heures, nuit comprise."
+        }
+      ]
+    },
+    {
+      "titre": "Quand appeler?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si l’animal reste à découvert dans la neige et que son état vous inquiète, demandez conseil sans attendre. S’il tente de se relever et retombe, respire avec difficulté, saigne ou se trouve sur le trajet d’une déneigeuse, appelez immédiatement Sauvetage Animal Rescue au 514-773-3911 ou au 833-773-3911. Ne tentez pas de le déplacer."
+        },
+        {
+          "type": "h3",
+          "texte": "Au téléphone"
+        },
+        {
+          "type": "p",
+          "texte": "Donnez l’adresse et un repère précis. Une phrase comme « Il a essayé de se lever deux fois et il est retombé » aide notre équipe à comprendre la situation. Précisez depuis quand vous le voyez et s’il a changé de place. Si vous pouvez le filmer de la fenêtre, une courte vidéo peut nous aider."
+        },
+        {
+          "type": "h3",
+          "texte": "Surveillance de la rage"
+        },
+        {
+          "type": "p",
+          "texte": "En Estrie, en Montérégie et au Centre-du-Québec, signalez aussi tout raton laveur, toute mouffette ou tout renard malade ou mort au gouvernement du Québec au 1-877-346-6763 ou en ligne en tout temps."
+        }
+      ]
+    },
+    {
+      "titre": "Pour aller plus loin",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Études et rapports"
+        },
+        {
+          "type": "lien",
+          "texte": "Le cycle de vie du raton laveur · Gouvernement du Québec",
+          "href": "https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/raton-laveur-cycle-vie.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "La torpeur chez la mouffette rayée · Hwang et coll. (en anglais)",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/17160886/"
+        },
+        {
+          "type": "h3",
+          "texte": "Fiches informatives connexes"
+        },
+        {
+          "type": "lien",
+          "texte": "Un animal peut-il se sécher même par temps froid?",
+          "href": "/informations/pelage-et-froid"
+        },
+        {
+          "type": "lien",
+          "texte": "Animal sur une autoroute",
+          "href": "/informations/animal-autoroute"
+        },
+        {
+          "type": "h3",
+          "texte": "Liens externes"
+        },
+        {
+          "type": "lien",
+          "texte": "Signaler un animal sauvage blessé, malade ou mort · Québec",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        },
+        {
+          "type": "lien",
+          "texte": "Un raton sur un balcon ou un toit · Toronto Wildlife Centre (en anglais)",
+          "href": "https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/conflicts-with-wildlife/common-raccoon-problems/raccoons-sleeping-on-your-balcony-or-roof/"
+        }
+      ]
+    }
+  ]
+}

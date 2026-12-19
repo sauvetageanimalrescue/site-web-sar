@@ -1,0 +1,126 @@
+{
+  "titre": "Un animal acurrucado en la nieve",
+  "resume": "¿Está en peligro un animal que permanece inmóvil en invierno? Para saber cuándo pedir ayuda, fíjese en dónde está y cómo se mueve por sí solo.",
+  "sections": [
+    {
+      "titre": "Al pie del seto",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Desde la ventana, ve una bola de pelo al pie del seto. Unos copos de nieve se han posado sobre su lomo. Cuando vuelve a mirar, el animal levanta la cabeza, cambia de lado y esconde el hocico en la cola. Tal vez solo haya encontrado un rincón tranquilo para dormir. ¿Qué haría si lo viera en medio del estacionamiento, justo por donde va a pasar la quitanieves?"
+        },
+        {
+          "type": "image",
+          "texte": "Un mapache acurrucado en la nieve al pie de un seto de cedros, con el hocico escondido en la cola anillada."
+        }
+      ]
+    },
+    {
+      "titre": "¿Por qué se acurruca?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Piense en cómo esconde la barbilla en la bufanda y pega los brazos al cuerpo cuando sopla el viento. Al recoger las patas y acercar la cabeza al vientre, el animal expone menos superficie al frío y pierde menos calor. Un refugio que lo proteja del viento, como el hueco de un árbol, también le ayuda a conservar el calor."
+        }
+      ]
+    },
+    {
+      "titre": "El ritmo del invierno",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "El mapache pasa gran parte del invierno en su refugio y vive principalmente de las reservas de grasa acumuladas en otoño. Este descanso invernal alterna con períodos de actividad. Tras unos días de temperaturas suaves, es posible que encuentre huellas recientes en la nieve."
+        },
+        {
+          "type": "h3",
+          "texte": "Compartir la madriguera"
+        },
+        {
+          "type": "p",
+          "texte": "La mofeta rayada puede reducir temporalmente su temperatura corporal para ahorrar energía. Es lo que se conoce como letargo. En un estudio de 120 días, los investigadores registraron en promedio 50 episodios de letargo en las mofetas alojadas solas y 6 en las que compartían madriguera. Desde la ventana, la postura por sí sola no permite saber si un animal está en letargo."
+        }
+      ]
+    },
+    {
+      "titre": "¿Cuándo observar?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si el animal descansa en un sitio resguardado, lejos del paso de personas y sin heridas visibles, déjele espacio. Obsérvelo de lejos, sin despertarlo, cubrirlo ni alimentarlo. Mantenga alejados a los niños y las mascotas. En el caso concreto de un mapache aparentemente sano en un tejado o balcón, el Toronto Wildlife Centre recomienda pedir orientación si permanece en el mismo sitio más de 24 horas, incluida la noche."
+        }
+      ]
+    },
+    {
+      "titre": "¿Cuándo llamar?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Si el animal sigue a la intemperie en la nieve y le preocupa su estado, pida orientación sin esperar. Si intenta levantarse y se cae, respira con dificultad, sangra o está en el camino de una quitanieves, llame de inmediato a Sauvetage Animal Rescue al 514-773-3911 o al 833-773-3911. No intente moverlo."
+        },
+        {
+          "type": "h3",
+          "texte": "Durante la llamada"
+        },
+        {
+          "type": "p",
+          "texte": "Indique la dirección y un punto de referencia. Un detalle como «Intentó levantarse dos veces y se cayó las dos veces» ayuda a nuestro equipo a entender la situación. Díganos cuándo lo vio por primera vez y si cambió de lugar. Un video corto grabado desde la ventana puede ser útil."
+        },
+        {
+          "type": "h3",
+          "texte": "Vigilancia de la rabia"
+        },
+        {
+          "type": "p",
+          "texte": "En Estrie, Montérégie y Centre-du-Québec, informe también al Gobierno de Quebec de cualquier mapache, mofeta o zorro enfermo o muerto al 1-877-346-6763 o en línea en cualquier momento."
+        }
+      ]
+    },
+    {
+      "titre": "Para saber más",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Estudios e informes"
+        },
+        {
+          "type": "lien",
+          "texte": "Ciclo de vida del mapache · Gobierno de Quebec (francés)",
+          "href": "https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/raton-laveur-cycle-vie.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "El letargo en la mofeta rayada · Hwang y colaboradores (inglés)",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/17160886/"
+        },
+        {
+          "type": "h3",
+          "texte": "Fichas relacionadas"
+        },
+        {
+          "type": "lien",
+          "texte": "¿Puede un animal secarse cuando hace frío?",
+          "href": "/informations/pelage-et-froid"
+        },
+        {
+          "type": "lien",
+          "texte": "Un animal en la autopista",
+          "href": "/informations/animal-autoroute"
+        },
+        {
+          "type": "h3",
+          "texte": "Enlaces externos"
+        },
+        {
+          "type": "lien",
+          "texte": "Notificar un animal silvestre herido, enfermo o muerto · Quebec (francés)",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        },
+        {
+          "type": "lien",
+          "texte": "Mapache en un balcón o tejado · Toronto Wildlife Centre (inglés)",
+          "href": "https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/conflicts-with-wildlife/common-raccoon-problems/raccoons-sleeping-on-your-balcony-or-roof/"
+        }
+      ]
+    }
+  ]
+}

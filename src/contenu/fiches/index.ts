@@ -4,8 +4,11 @@ import { FICHES_FR } from "./fr";
 import { FICHES_EN } from "./en";
 import { FICHES_ES } from "./es";
 
+import neigeFr from "./animal-dans-la-neige-fr.json";
 import froidFr from "./pelage-et-froid-fr.json";
+import neigeEn from "./animal-dans-la-neige-en.json";
 import froidEn from "./pelage-et-froid-en.json";
+import neigeEs from "./animal-dans-la-neige-es.json";
 import froidEs from "./pelage-et-froid-es.json";
 import routeFr from "./animal-autoroute-fr.json";
 import piscineFr from "./animal-dans-une-piscine-fr.json";
@@ -22,9 +25,9 @@ function editoriale({ titre, resume, sections }: typeof froidFr | typeof piscine
 }
 
 const CATALOGUES: Record<Locale, CatalogueFiches> = {
-  fr: { ...FICHES_FR, "animal-autoroute": editoriale(routeFr), "pelage-et-froid": editoriale(froidFr), "animal-dans-une-piscine": editoriale(piscineFr) },
-  en: { ...FICHES_EN, "animal-autoroute": editoriale(routeEn), "pelage-et-froid": editoriale(froidEn), "animal-dans-une-piscine": editoriale(piscineEn) },
-  es: { ...FICHES_ES, "animal-autoroute": editoriale(routeEs), "pelage-et-froid": editoriale(froidEs), "animal-dans-une-piscine": editoriale(piscineEs) },
+  fr: { ...FICHES_FR, "animal-dans-la-neige": editoriale(neigeFr), "animal-autoroute": editoriale(routeFr), "pelage-et-froid": editoriale(froidFr), "animal-dans-une-piscine": editoriale(piscineFr) },
+  en: { ...FICHES_EN, "animal-dans-la-neige": editoriale(neigeEn), "animal-autoroute": editoriale(routeEn), "pelage-et-froid": editoriale(froidEn), "animal-dans-une-piscine": editoriale(piscineEn) },
+  es: { ...FICHES_ES, "animal-dans-la-neige": editoriale(neigeEs), "animal-autoroute": editoriale(routeEs), "pelage-et-froid": editoriale(froidEs), "animal-dans-une-piscine": editoriale(piscineEs) },
 };
 
 export { FICHES, trouverFiche } from "./registre";

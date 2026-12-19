@@ -1,0 +1,126 @@
+{
+  "titre": "An animal curled up in the snow",
+  "resume": "Is an animal lying still in winter always in trouble? Where it is and how it moves on its own can help you decide when to call for help.",
+  "sections": [
+    {
+      "titre": "Under the hedge",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "From your window, you spot a ball of fur under the hedge. A few snowflakes have settled on its back. When you look again, the animal lifts its head, rolls over and tucks its nose into its tail. It may simply have found a quiet place to nap. What if you saw it in the middle of the parking lot instead, right in the path of a snowplow?"
+        },
+        {
+          "type": "image",
+          "texte": "A raccoon curled up in the snow beneath a cedar hedge, its nose tucked into its ringed tail."
+        }
+      ]
+    },
+    {
+      "titre": "Why curl up?",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Think of how you tuck your chin into your scarf and pull your arms close when the wind picks up. By folding its legs and drawing its head toward its belly, an animal exposes less of its body to the cold and loses less heat. A sheltered spot out of the wind, such as a hollow tree, also helps it stay warm."
+        }
+      ]
+    },
+    {
+      "titre": "Slowing down in winter",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "Raccoons spend much of the winter in their dens, relying mainly on fat reserves built up in the fall. Periods of activity interrupt this winter rest. After a few mild days, you might spot fresh tracks in the snow."
+        },
+        {
+          "type": "h3",
+          "texte": "Sharing a den"
+        },
+        {
+          "type": "p",
+          "texte": "Striped skunks can temporarily lower their body temperature to save energy. This is called torpor. In a 120-day study, researchers recorded an average of 50 bouts of torpor in skunks housed alone, compared with 6 in those sharing a den. From your window, a curled posture alone can’t tell you whether an animal is in torpor."
+        }
+      ]
+    },
+    {
+      "titre": "When to watch",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "If the animal is resting in a sheltered spot away from foot traffic with no visible injuries, give it space. Watch from a distance without waking, covering or feeding it. Keep children and pets away. For an apparently healthy raccoon on a roof or balcony specifically, Toronto Wildlife Centre recommends seeking advice if it stays in the same spot for more than 24 hours, including overnight."
+        }
+      ]
+    },
+    {
+      "titre": "When to call",
+      "blocs": [
+        {
+          "type": "p",
+          "texte": "If the animal remains exposed in the snow and you’re unsure how it’s doing, seek advice right away. If it tries to stand but falls back down, struggles to breathe, is bleeding or lies in the path of a snowplow, call Sauvetage Animal Rescue immediately at 514-773-3911 or 833-773-3911. Don’t try to move it."
+        },
+        {
+          "type": "h3",
+          "texte": "On the phone"
+        },
+        {
+          "type": "p",
+          "texte": "Give the address and a nearby landmark. A detail like “It tried to stand twice and fell both times” helps our team understand what’s happening. Tell us when you first saw it and whether it has moved. A short video taken from your window can help."
+        },
+        {
+          "type": "h3",
+          "texte": "Rabies surveillance"
+        },
+        {
+          "type": "p",
+          "texte": "In Estrie, Montérégie and Centre-du-Québec, also report any sick or dead raccoon, skunk or fox to the Québec government at 1-877-346-6763 or online at any time."
+        }
+      ]
+    },
+    {
+      "titre": "Further reading",
+      "blocs": [
+        {
+          "type": "h3",
+          "texte": "Studies and reports"
+        },
+        {
+          "type": "lien",
+          "texte": "Raccoon life cycle · Gouvernement du Québec (French)",
+          "href": "https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/raton-laveur-cycle-vie.pdf"
+        },
+        {
+          "type": "lien",
+          "texte": "Torpor in striped skunks · Hwang et al.",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/17160886/"
+        },
+        {
+          "type": "h3",
+          "texte": "Related fact sheets"
+        },
+        {
+          "type": "lien",
+          "texte": "Can an animal dry off in cold weather?",
+          "href": "/informations/pelage-et-froid"
+        },
+        {
+          "type": "lien",
+          "texte": "Animal on a highway",
+          "href": "/informations/animal-autoroute"
+        },
+        {
+          "type": "h3",
+          "texte": "External links"
+        },
+        {
+          "type": "lien",
+          "texte": "Report sick, injured or dead wildlife · Québec (French)",
+          "href": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/cohabiter-animaux-sauvages/signaler-animal-blesse-malade-mort"
+        },
+        {
+          "type": "lien",
+          "texte": "Raccoon on a balcony or roof · Toronto Wildlife Centre",
+          "href": "https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/conflicts-with-wildlife/common-raccoon-problems/raccoons-sleeping-on-your-balcony-or-roof/"
+        }
+      ]
+    }
+  ]
+}

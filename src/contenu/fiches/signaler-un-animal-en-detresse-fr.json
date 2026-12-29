@@ -59,6 +59,15 @@
           "texte": "Vous pouvez aussi nous écrire sur [Messenger](https://m.me/sauvetageanimalrescue), à partir de la page Facebook officielle de Sauvetage Animal Rescue, pour répondre à nos questions ou nous envoyer une photo ou une vidéo prise à distance, en toute sécurité. Notre équipe analyse votre signalement et communique avec vous pour préciser la situation. La gravité du cas et les ressources disponibles déterminent la suite, y compris la possibilité d’envoyer une équipe."
         }
       ]
+    },
+    {
+      "titre": "Un signalement ne garantit pas une intervention",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Nous évaluons chaque signalement, alors n’hésitez pas à nous faire part de vos observations en cas de doute. Par exemple, certaines bernaches passent l’hiver au Québec et leur présence en plein froid ne suffit pas à conclure qu’elles sont en détresse. Notre équipe d’intervention se compose entièrement de bénévoles, dont le nombre est limité. Selon la gravité du cas, les effectifs de garde et les ressources disponibles, nous pouvons envoyer une équipe, vous conseiller de surveiller l’animal ou vous orienter vers un autre service. Merci à nos membres, dont le soutien rend nos interventions possibles. Vous pouvez aussi [devenir membre](/membre)."
+        }
+      ]
     }
   ]
 }

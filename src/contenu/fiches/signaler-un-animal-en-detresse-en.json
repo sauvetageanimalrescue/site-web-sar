@@ -59,6 +59,15 @@
           "texte": "You can also message us on [Messenger](https://m.me/sauvetageanimalrescue) through the official Sauvetage Animal Rescue Facebook page to answer our questions or send a photo or video taken from a safe distance. Our team reviews your report and contacts you to clarify the situation. What happens next, including whether we can send a team, depends on the severity of the situation and the resources available."
         }
       ]
+    },
+    {
+      "titre": "A report doesn’t guarantee a rescue team will be sent",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "We assess every report, so please tell us what you’ve observed even if you’re unsure. For example, some Canada geese spend the winter in Quebec, so seeing them in freezing weather alone doesn’t mean they’re in distress. Our rescue team is made up entirely of volunteers, and our numbers are limited. Depending on the urgency of the situation, who’s available on call and the resources at hand, we may send a team, suggest keeping an eye on the animal or direct you to another service. Thank you to our members, whose support makes our rescues possible. You can also [become a member](/membre)."
+        }
+      ]
     }
   ]
 }

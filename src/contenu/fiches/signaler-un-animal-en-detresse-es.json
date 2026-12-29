@@ -59,6 +59,15 @@
           "texte": "También puede escribirnos por [Messenger](https://m.me/sauvetageanimalrescue) desde la página oficial de Sauvetage Animal Rescue en Facebook para responder a nuestras preguntas o enviarnos una foto o un video que haya tomado desde una distancia segura. Nuestro equipo evalúa su aviso y se comunica con usted para aclarar la situación. La gravedad del caso y los recursos disponibles determinan los pasos a seguir, incluida la posibilidad de enviar un equipo."
         }
       ]
+    },
+    {
+      "titre": "Dar aviso no garantiza el envío de un equipo",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Evaluamos cada aviso, así que le animamos a contarnos lo que observa aunque tenga dudas. Por ejemplo, algunos gansos canadienses pasan el invierno en Quebec y el solo hecho de verlos en pleno frío no significa que estén en peligro. Nuestro equipo de rescate está formado exclusivamente por voluntarios y contamos con un número limitado de personas de guardia. Según la gravedad de la situación, la disponibilidad de los voluntarios de guardia y los recursos con que contamos, podemos enviar un equipo, recomendarle que siga observando al animal u orientarlo hacia otro servicio. Gracias a nuestros miembros por el apoyo que hace posibles nuestros rescates. Usted también puede [hacerse miembro](/membre)."
+        }
+      ]
     }
   ]
 }

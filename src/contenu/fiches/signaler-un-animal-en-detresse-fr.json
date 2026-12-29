@@ -1,0 +1,64 @@
+{
+  "titre": "Signaler un animal en détresse",
+  "resume": "Dans votre cour, vous entendez des miaulements. En levant les yeux, vous apercevez un chat roux et blanc qui semble coincé entre deux branches d’un érable.",
+  "sections": [
+    {
+      "titre": "Une photo sur Facebook",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Vous publiez une photo dans un groupe Facebook de secours aux animaux. En quelques minutes, plusieurs personnes la partagent et quelqu’un mentionne Sauvetage Animal Rescue. Est-ce que notre équipe est au courant?"
+        },
+        {
+          "type": "image",
+          "texte": "Une citoyenne au téléphone désigne à distance un chat roux et blanc dans un érable."
+        }
+      ]
+    },
+    {
+      "titre": "Le message est-il rendu?",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Les groupes Facebook sont précieux pour mobiliser un voisinage. Nous ne pouvons toutefois pas surveiller tous les groupes ni vous garantir que nous verrons votre publication. **Pour faire un signalement officiel, communiquez directement avec nous.** Même une publication abondamment partagée peut nous échapper."
+        }
+      ]
+    },
+    {
+      "titre": "Qui devrait appeler?",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Si vous avez vu l’animal, vous êtes la personne la mieux placée pour nous dire où il se trouve et ce qui se passe. Si vous avez simplement lu la publication, invitez son auteur à nous joindre directement. Vous nous aiderez ainsi à garder les lignes libres et à éviter que plusieurs personnes nous transmettent la même information de seconde main."
+        }
+      ]
+    },
+    {
+      "titre": "En cas d’urgence",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Si l’animal est en danger immédiat sur le territoire de la Communauté métropolitaine de Montréal (CMM), appelez-nous au [514-773-3911](tel:+15147733911) ou, sans frais, au [1-833-773-3911](tel:+18337733911). N’attendez pas une réponse sur les réseaux sociaux. Gardez vos distances et évitez toute tentative qui pourrait vous mettre en danger ou effrayer l’animal."
+        }
+      ]
+    },
+    {
+      "titre": "Le message vocal",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Laissez un message vocal détaillé avec votre nom, votre numéro de rappel, la municipalité et l’adresse exacte ou un point de repère précis. Indiquez la date et l’heure de votre dernière observation. Nommez l’espèce ou décrivez l’animal, son état et les circonstances. Précisez les dangers et les accès. Dans le cas du chat, savoir que l’érable se trouve au fond de la cour et que la barrière donne sur la ruelle peut nous être très utile."
+        }
+      ]
+    },
+    {
+      "titre": "Garder le contact",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Vous pouvez aussi nous écrire sur [Messenger](https://m.me/sauvetageanimalrescue), à partir de la page Facebook officielle de Sauvetage Animal Rescue, pour répondre à nos questions ou nous envoyer une photo ou une vidéo prise à distance, en toute sécurité. Notre équipe analyse votre signalement et communique avec vous pour préciser la situation. La gravité du cas et les ressources disponibles déterminent la suite, y compris la possibilité d’envoyer une équipe."
+        }
+      ]
+    }
+  ]
+}

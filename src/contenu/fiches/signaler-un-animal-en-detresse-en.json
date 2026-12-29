@@ -1,0 +1,64 @@
+{
+  "titre": "Report an animal in distress",
+  "resume": "You hear meowing in your backyard. You look up and see an orange and white cat that seems to be stuck between two branches of a maple tree.",
+  "sections": [
+    {
+      "titre": "A photo on Facebook",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "You post a photo in an animal rescue group on Facebook. Within minutes, several people share it and someone tags Sauvetage Animal Rescue. Has our team seen it?"
+        },
+        {
+          "type": "image",
+          "texte": "A woman on the phone points to an orange and white cat in a maple tree from a safe distance."
+        }
+      ]
+    },
+    {
+      "titre": "Did we get the message?",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Facebook groups are a great way to bring neighbours together. We can’t monitor every group, so there’s no guarantee we’ll see your post. **To make an official report, contact us directly.** Even a widely shared post can escape our notice."
+        }
+      ]
+    },
+    {
+      "titre": "Who should call?",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "If you saw the animal yourself, you’re in the best position to tell us where it is and what’s happening. If you’ve only read the post, encourage the person who wrote it to contact us directly. This helps keep our lines open and avoids multiple calls with the same second-hand information."
+        }
+      ]
+    },
+    {
+      "titre": "In an emergency",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "If the animal is in immediate danger within the territory of the Communauté métropolitaine de Montréal (CMM), call us at [514-773-3911](tel:+15147733911) or toll-free at [1-833-773-3911](tel:+18337733911). Don’t wait for a reply on social media. Keep your distance and avoid doing anything that might put you at risk or frighten the animal."
+        }
+      ]
+    },
+    {
+      "titre": "What to include in your voicemail",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Leave a detailed message with your name, callback number, municipality and the exact address or a clear landmark. Give the date and time you last saw the animal. Identify the species or describe the animal, its condition and what happened. Mention any hazards and how to reach the site. In the cat’s case, it would help us to know that the maple tree is at the back of the yard and the gate opens onto the alley."
+        }
+      ]
+    },
+    {
+      "titre": "Staying in touch",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "You can also message us on [Messenger](https://m.me/sauvetageanimalrescue) through the official Sauvetage Animal Rescue Facebook page to answer our questions or send a photo or video taken from a safe distance. Our team reviews your report and contacts you to clarify the situation. What happens next, including whether we can send a team, depends on the severity of the situation and the resources available."
+        }
+      ]
+    }
+  ]
+}

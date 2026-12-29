@@ -1,3 +1,4 @@
+import { TexteRiche } from "./texte-riche";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { Section } from "@/components/ui";
@@ -8,6 +9,11 @@ export function FicheEditoriale({ sections, image }: { sections: PartieEditorial
     <Section key={titre} titre={titre} largeur="carte" fond={index % 2 === 1}>
       <div className="space-y-4">
         {blocs.map(({ type, texte, href, detail, accent, valeurs }, i) => {
+          if (type === "riche") return (
+            <p key={i} className="paragraphe text-base leading-relaxed text-foreground/90 [&_a]:whitespace-nowrap">
+              <TexteRiche texte={texte} />
+            </p>
+          );
           if (type === "image") return (
             <div key={i} className="relative mt-6 aspect-video overflow-hidden rounded-xl">
               <Image src={image} alt={texte} fill sizes="(max-width: 672px) 100vw, 640px" className="object-cover" />

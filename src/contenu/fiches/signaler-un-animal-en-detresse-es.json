@@ -1,0 +1,64 @@
+{
+  "titre": "Cómo avisar si un animal está en peligro",
+  "resume": "Oye maullidos en el patio de su casa. Al levantar la vista, ve un gato anaranjado y blanco que parece estar atrapado entre dos ramas de un arce.",
+  "sections": [
+    {
+      "titre": "Una foto en Facebook",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Publica una foto en un grupo de rescate de animales en Facebook. En pocos minutos, varias personas la comparten y alguien menciona a Sauvetage Animal Rescue. ¿Estará al tanto nuestro equipo?"
+        },
+        {
+          "type": "image",
+          "texte": "Una mujer habla por teléfono y señala desde una distancia segura a un gato anaranjado y blanco en un arce."
+        }
+      ]
+    },
+    {
+      "titre": "¿Nos llegó el mensaje?",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Los grupos de Facebook son muy útiles para movilizar al vecindario. No podemos seguir todos los grupos ni garantizar que veamos su publicación. **Para dar aviso oficialmente, comuníquese directamente con nosotros.** Incluso una publicación muy compartida puede pasarnos inadvertida."
+        }
+      ]
+    },
+    {
+      "titre": "¿Quién debe llamar?",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Si vio al animal, usted es quien mejor puede indicarnos dónde está y qué ocurre. Si solo leyó la publicación, invite a quien la escribió a comunicarse directamente con nosotros. Así nos ayuda a mantener las líneas disponibles y a evitar que varias personas nos transmitan la misma información de segunda mano."
+        }
+      ]
+    },
+    {
+      "titre": "En caso de emergencia",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Si el animal corre peligro inmediato en el territorio de la Communauté métropolitaine de Montréal (CMM), llámenos al [514-773-3911](tel:+15147733911) o al número gratuito [1-833-773-3911](tel:+18337733911). No espere una respuesta en las redes sociales. Mantenga la distancia y evite cualquier acción que pueda ponerlo en peligro o asustar al animal."
+        }
+      ]
+    },
+    {
+      "titre": "El mensaje de voz",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "Deje un mensaje detallado con su nombre, un teléfono de contacto, el municipio y la dirección exacta o un punto de referencia preciso. Indique la fecha y la hora en que vio al animal por última vez. Identifique la especie o describa al animal, su estado y lo ocurrido. Mencione los posibles peligros y cómo acceder al lugar. En el caso del gato, nos sería muy útil saber que el arce está al fondo del patio y que el portón da al callejón."
+        }
+      ]
+    },
+    {
+      "titre": "Seguimiento",
+      "blocs": [
+        {
+          "type": "riche",
+          "texte": "También puede escribirnos por [Messenger](https://m.me/sauvetageanimalrescue) desde la página oficial de Sauvetage Animal Rescue en Facebook para responder a nuestras preguntas o enviarnos una foto o un video que haya tomado desde una distancia segura. Nuestro equipo evalúa su aviso y se comunica con usted para aclarar la situación. La gravedad del caso y los recursos disponibles determinan los pasos a seguir, incluida la posibilidad de enviar un equipo."
+        }
+      ]
+    }
+  ]
+}

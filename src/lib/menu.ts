@@ -110,6 +110,7 @@ export const INFORMATIONS = {
   cle: "fiches",
   href: "/informations",
   liens: [
+    { cle: "ficheSignaler", href: "/informations/signaler-un-animal-en-detresse" },
     { cle: "animalNeige", href: "/informations/animal-dans-la-neige" },
     { cle: "animalGlace", href: "/informations/animal-sur-la-glace" },
     { cle: "bernachesHiver", href: "/informations/bernaches-en-hiver" },
